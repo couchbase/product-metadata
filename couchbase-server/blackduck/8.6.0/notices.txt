@@ -1090,12 +1090,12 @@ com.google.api.grpc:proto-google-iam-v1 1.77.0 : Apache License 2.0
 com.google.cloud.bigdataoss:util 2.2.34 : Apache License 2.0
 combined-stream 1.0.8: https://github.com/felixge/node-combined-stream : MIT License
 command-line-args 6.0.1: https://github.com/75lb/command-line-args : MIT License
-Commander.js 10.0.1: https://github.com/visionmedia/Commander.js : MIT License
-Commander.js 11.1.0: https://github.com/visionmedia/Commander.js : MIT License
-Commander.js 4.1.1: https://github.com/visionmedia/Commander.js : MIT License
-Commander.js 7.2.0: https://github.com/visionmedia/Commander.js : MIT License
-Commander.js 8.3.0: https://github.com/visionmedia/Commander.js : MIT License
-Commander.js v2.20.3: https://github.com/visionmedia/Commander.js : MIT License
+Commander.js 10.0.1: https://github.com/tj/commander.js : MIT License
+Commander.js 11.1.0: https://github.com/tj/commander.js : MIT License
+Commander.js 4.1.1: https://github.com/tj/commander.js : MIT License
+Commander.js 7.2.0: https://github.com/tj/commander.js : MIT License
+Commander.js 8.3.0: https://github.com/tj/commander.js : MIT License
+Commander.js v2.20.3: https://github.com/tj/commander.js : MIT License
 comment-parser 1.4.6: https://github.com/yavorskiy/comment-parser : MIT License
 common-path-prefix 3.0.0: https://github.com/novemberborn/common-path-prefix#readme : ISC License
 common-tags 1.8.2: https://github.com/zspecza/common-tags : MIT License
@@ -1510,6 +1510,7 @@ expect-type 1.2.1: https://github.com/mmkal/ts/tree/master/packages/expect-type#
 expressjs/accepts 1.3.8: https://github.com/expressjs/accepts : MIT License
 expressjs/compressible 2.0.18: https://github.com/expressjs/compressible : MIT License
 expressjs/express 4.21.2: https://expressjs.com : MIT License
+expressjs/mime-types 2.1.35: https://github.com/expressjs/mime-types : MIT License
 facebookhermes 0.25.1: https://hermesengine.dev/ : MIT License
 facette/natsort 20181210-snapshot-2cd4dd1e: https://github.com/facette/natsort : BSD 3-clause "New" or "Revised" License
 Failsafe 3.3.2 : Apache License 2.0
@@ -2593,7 +2594,6 @@ jsesc v2.5.2: http://mths.be/jsesc : MIT License
 JSHTTP's negotiator 0.6.3: https://www.npmjs.com/package/negotiator : MIT License
 jshttp/content-type 1.0.5: https://github.com/jshttp/content-type : MIT License
 jshttp/fresh 0.5.2: https://github.com/jshttp/fresh : MIT License
-jshttp/mime-types 2.1.35: https://github.com/jshttp/mime-types : MIT License
 jsjest 27.5.1: https://jestjs.io : MIT License
 jsjest 29.7.0: https://jestjs.io : MIT License
 JSON for Modern Cpp 3.11.3: https://github.com/nlohmann/json : MIT License
@@ -3489,8 +3489,6 @@ side-channel-list 1.0.0: https://github.com/ljharb/side-channel-list#readme : MI
 side-channel-map 1.0.1: https://github.com/ljharb/side-channel-map#readme : MIT License
 side-channel-weakmap 1.0.2: https://github.com/ljharb/side-channel-weakmap#readme : MIT License
 siginfo 2.0.0: https://github.com/emilbayes/siginfo#readme : ISC License
-signal-exit 3.0.7: https://github.com/bcoe/signal-exit : ISC License
-signal-exit 4.1.0: https://github.com/bcoe/signal-exit : ISC License
 sigs.k8s.io/json 20250730-snapshot-2d320260: https://github.com/kubernetes-sigs/json : Apache License 2.0
 sigs.k8s.io/randfill v1.0.0: https://github.com/kubernetes-sigs/randfill : Apache License 2.0
 sigs.k8s.io/yaml v1.6.0: https://github.com/kubernetes-sigs/yaml : (MIT License AND Apache License 2.0 AND BSD 3-clause "New" or "Revised" License)
@@ -3628,6 +3626,8 @@ tailwindcss 3.4.3: https://github.com/tailwindcss/tailwindcss#readme : MIT Licen
 tapable 1.1.3: https://github.com/webpack/tapable : MIT License
 tapable 2.2.1: https://github.com/webpack/tapable : MIT License
 tapable 2.3.3: https://github.com/webpack/tapable : MIT License
+tapjs/signal-exit 3.0.7: https://github.com/tapjs/signal-exit : ISC License
+tapjs/signal-exit 4.1.0: https://github.com/tapjs/signal-exit : ISC License
 temp-dir 2.0.0: https://github.com/sindresorhus/temp-dir#readme : MIT License
 tempusdominus-bootstrap-4 5.39.2: https://tempusdominus.github.io/bootstrap-4/ : MIT License
 tempusdominus-core 5.19.3: http://eonasdan.github.io/bootstrap-datetimepicker/ : MIT License
@@ -10910,7 +10910,7 @@ THIS SOFTWARE
 ---
 
 ISC License
-(@isaacs/cliui 8.0.2, @ungap/structured-clone 1.2.0, abbrev 2.0.0, anymatch 3.1.3, axios-jsonp 1.0.4, boolbase 1.0.0, cliui 8.0.1, css-declaration-sorter 6.4.1, d3-array 3.2.4, d3-color 3.1.0, d3-hierarchy 3.1.2, d3-path 3.1.0, d3-scale-chromatic 3.1.0, d3-shape 3.2.0, d3-time 3.1.0, electron-to-chromium 1.5.228, electron-to-chromium 1.5.426, electron-to-chromium 1.5.83, eslint-import-resolver-typescript 4.4.4, eslint-plugin-no-relative-import-paths 1.6.1, fastq 1.17.1, fastq 1.19.1, flatted 3.3.1, flatted 3.4.2, foreground-child 3.1.1, foreground-child 3.3.1, jbcrypt 0.4, libsodium 1.0.21, libuv 1.20.3, minimatch 10.2.5, minimatch 3.1.5, minimatch 5.1.6, minimatch 9.0.4, minimatch 9.0.8, minimatch 9.0.9, minipass 7.0.4, minipass 7.1.2, node-glob 10.3.12, node-glob 10.5.0, node-glob 7.2.3, node-graceful-fs 4.2.11, node-lru-cache 10.2.0, node-lru-cache 10.4.3, node-lru-cache 11.0.2, node-lru-cache 11.1.0, node-semver  6.3.1, node-semver  7.7.1, node-semver  7.7.2, node-semver  7.7.3, node-semver  7.8.0, noms 0.0.0, nopt 7.2.1, NPM idb 7.1.1, pbeshai/use-query-params 2.0.4, pbeshai/use-query-params 2.2.2, picocolors 1.1.1, postcss-modules-extract-imports 3.1.0, postcss-modules-scope 3.2.0, rimraf 6.0.1, siginfo 2.0.0, signal-exit 4.1.0, v8-to-istanbul 9.2.0, v8-to-istanbul 9.3.0, write-file-atomic 4.0.2, yaml 2.4.1, yaml 2.8.3, yargs-parser 21.1.1)
+(@isaacs/cliui 8.0.2, @ungap/structured-clone 1.2.0, abbrev 2.0.0, anymatch 3.1.3, axios-jsonp 1.0.4, boolbase 1.0.0, cliui 8.0.1, css-declaration-sorter 6.4.1, d3-array 3.2.4, d3-color 3.1.0, d3-hierarchy 3.1.2, d3-path 3.1.0, d3-scale-chromatic 3.1.0, d3-shape 3.2.0, d3-time 3.1.0, electron-to-chromium 1.5.228, electron-to-chromium 1.5.426, electron-to-chromium 1.5.83, eslint-import-resolver-typescript 4.4.4, eslint-plugin-no-relative-import-paths 1.6.1, fastq 1.17.1, fastq 1.19.1, flatted 3.3.1, flatted 3.4.2, foreground-child 3.1.1, foreground-child 3.3.1, jbcrypt 0.4, libsodium 1.0.21, libuv 1.20.3, minimatch 10.2.5, minimatch 3.1.5, minimatch 5.1.6, minimatch 9.0.4, minimatch 9.0.8, minimatch 9.0.9, minipass 7.0.4, minipass 7.1.2, node-glob 10.3.12, node-glob 10.5.0, node-glob 7.2.3, node-graceful-fs 4.2.11, node-lru-cache 10.2.0, node-lru-cache 10.4.3, node-lru-cache 11.0.2, node-lru-cache 11.1.0, node-semver  6.3.1, node-semver  7.7.1, node-semver  7.7.2, node-semver  7.7.3, node-semver  7.8.0, noms 0.0.0, nopt 7.2.1, NPM idb 7.1.1, pbeshai/use-query-params 2.0.4, pbeshai/use-query-params 2.2.2, picocolors 1.1.1, postcss-modules-extract-imports 3.1.0, postcss-modules-scope 3.2.0, rimraf 6.0.1, siginfo 2.0.0, tapjs/signal-exit 4.1.0, v8-to-istanbul 9.2.0, v8-to-istanbul 9.3.0, write-file-atomic 4.0.2, yaml 2.4.1, yaml 2.8.3, yargs-parser 21.1.1)
 
 ISC License (ISCL)
 ==================
@@ -10952,7 +10952,7 @@ ARISING OUT OF OR IN CONNECTION WITH THE USE OR PERFORMANCE OF THIS SOFTWARE
 ---
 
 ISC License
-(signal-exit 3.0.7)
+(tapjs/signal-exit 3.0.7)
 
 The ISC License
 
@@ -20171,7 +20171,7 @@ SOFTWARE
 ---
 
 MIT License
-(expressjs/accepts 1.3.8, jshttp/mime-types 2.1.35)
+(expressjs/accepts 1.3.8, expressjs/mime-types 2.1.35)
 
 (The MIT License)
 
