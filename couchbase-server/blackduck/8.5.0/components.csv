@@ -368,7 +368,7 @@
 366,Prometheus Java Span Context Supplier - Common,0.16.0,Direct Dependency,Apache License 2.0,PERMISSIVE,NOT_REVIEWED,3209a9b3-3f2a-48fe-b0b5-8bec69e1414e,22710e70-b92f-456f-962d-40630377c253,7cae335f-1193-421e-92f1-8802b4243e93
 367,Prometheus Java Span Context Supplier - OpenTelemetry Agent,0.16.0,Direct Dependency,Apache License 2.0,PERMISSIVE,NOT_REVIEWED,b6f4f568-5a8e-4612-8a30-b7cfa9c2aa76,047c7a65-457f-4f9b-9041-5bc85d740b17,7cae335f-1193-421e-92f1-8802b4243e93
 368,Protobuf,4.31.1,Manually Added,"BSD 3-clause ""New"" or ""Revised"" License",PERMISSIVE,NOT_REVIEWED,1ac59252-efa9-4847-adda-55c704035f0c,9d6ed451-73e6-45f0-84be-ac78e04221da,3d238144-44e6-450e-b523-3defbdaed9dc
-369,Python programming language,3.14.7,Manually Added,Python Software Foundation License 2.0,PERMISSIVE,NOT_REVIEWED,87993177-f099-4a8c-b962-3958dc3e3a3a,315598c3-deed-4acc-ba21-ec2a60927405,ead40028-7962-4fc0-9be5-2b956cd4714a
+369,Python programming language,3.14.10,Manually Added,Python Software Foundation License 2.0,PERMISSIVE,NOT_REVIEWED,87993177-f099-4a8c-b962-3958dc3e3a3a,ae547282-1fb7-41f3-a187-fdf09b6670fe,ead40028-7962-4fc0-9be5-2b956cd4714a
 370,RamdaJs,0.28.0,Direct Dependency,MIT License,PERMISSIVE,NOT_REVIEWED,35601b39-7b72-46ac-ac9a-f69d5ecc94dd,d2d0af72-bc09-411b-93d2-fc28a87ae6c9,ad705c59-6893-4980-bdbf-0837f1823cc4
 371,Raynos/for-each,0.3.3,Transitive Dependency,MIT License,PERMISSIVE,NOT_REVIEWED,a4cdbc7a-f856-4143-95de-6786d4285796,251f19de-09e0-445c-9cb1-081a19c5b05e,ad705c59-6893-4980-bdbf-0837f1823cc4
 372,Raynos/for-each,0.3.5,Transitive Dependency,MIT License,PERMISSIVE,NOT_REVIEWED,a4cdbc7a-f856-4143-95de-6786d4285796,c15578be-f16e-4886-b545-5ace0145f948,ad705c59-6893-4980-bdbf-0837f1823cc4
@@ -1278,7 +1278,7 @@
 1276,pyOpenSSL,26.2.0,Direct Dependency,Apache License 2.0,PERMISSIVE,NOT_REVIEWED,69c65bd6-9d4a-427e-8b35-384c0ce8602e,8fd8efff-00c7-48ca-847b-ac0838520d1c,7cae335f-1193-421e-92f1-8802b4243e93
 1277,pyOpenSSL,26.4.0,Direct Dependency,Apache License 2.0,PERMISSIVE,NOT_REVIEWED,69c65bd6-9d4a-427e-8b35-384c0ce8602e,4fa9bfdf-473a-4a2c-98d1-df5780b6bada,7cae335f-1193-421e-92f1-8802b4243e93
 1278,python cffi,2.1.1,Direct Dependency,MIT License,PERMISSIVE,NOT_REVIEWED,a136afda-2456-41df-a8f4-2d74ef679b21,731fa6f8-b069-477f-ab77-09db939328de,ad705c59-6893-4980-bdbf-0837f1823cc4
-1279,python-certifi,2026.10.23,Direct Dependency,Mozilla Public License 2.0,WEAK_RECIPROCAL,NOT_REVIEWED,f1890115-04dd-4eaf-8ff0-5e2643582990,79b66094-8eec-4c29-b57d-eebe4caa5c7c,ce3dd63e-c569-4cea-986a-46bc5efe9896
+1279,python-certifi,2026.11.20,Direct Dependency,Mozilla Public License 2.0,WEAK_RECIPROCAL,NOT_REVIEWED,f1890115-04dd-4eaf-8ff0-5e2643582990,74c43fde-6f09-4400-8ccb-fa8282aea278,ce3dd63e-c569-4cea-986a-46bc5efe9896
 1280,pyzipper,0.4.0,Direct Dependency,MIT License,PERMISSIVE,NOT_REVIEWED,07fb3281-59de-4775-bd6a-74e805ca1ea6,b0046754-7614-46d0-8cf8-c919374cd7a0,ad705c59-6893-4980-bdbf-0837f1823cc4
 1281,railroad-diagrams,1.0.0,Transitive Dependency,Creative Commons Zero v1.0 Universal,PERMISSIVE,NOT_REVIEWED,661a7b91-e017-4a17-903b-8fa45dd30504,0388b48f-22f0-4bc6-95ee-0623bd231c30,a7c69599-62b6-4d06-9ec6-ea688c041c00
 1282,react-app-polyfill,v3.0.0,Transitive Dependency,MIT License,PERMISSIVE,NOT_REVIEWED,93ee0bfd-3099-4674-9404-2524ec43dc0d,d148fcb6-9d52-4ded-994a-4c1912bf07c3,ad705c59-6893-4980-bdbf-0837f1823cc4
@@ -2865,11 +2865,11 @@
 2863,protobuf-java,4.36.2,Direct Dependency,"BSD 3-clause ""New"" or ""Revised"" License",PERMISSIVE,NOT_REVIEWED,e896bf6b-61ee-4ef6-bd8a-c034d78986b7,11cf53b5-3c70-4acf-ace8-e1f365b66a9c,3d238144-44e6-450e-b523-3defbdaed9dc
 2864,proxy-from-env,2.1.0,Transitive Dependency,MIT License,PERMISSIVE,NOT_REVIEWED,e0255d53-a544-49a8-b0e3-e37f9614efef,f3ae4cb1-6834-4e5d-b0b5-1d1efa17da80,ad705c59-6893-4980-bdbf-0837f1823cc4
 2865,pterm/pterm,v0.12.83,Transitive Dependency,MIT License,PERMISSIVE,NOT_REVIEWED,50f14a04-bfb1-4c35-a38d-86cef122e15f,9497ea71-06ea-42ae-9ff8-ea248969964b,ad705c59-6893-4980-bdbf-0837f1823cc4
-2866,pycryptodome,4.2.0,Direct Dependency,"(MIT License AND BSD 2-clause ""Simplified"" License AND The Unlicense)",PERMISSIVE,NOT_REVIEWED,0262517f-43d2-4243-b451-bb029df9ea11,91b6a540-47a6-46e2-b003-3851f24db0bf,"cc875133-df38-4806-9921-473e0ef01a87,ad705c59-6893-4980-bdbf-0837f1823cc4,57b1f355-a0a0-4f5e-b4dd-019296e4eda6"
-2867,pycryptodomex,3.24.1,Direct Dependency,"(BSD 3-clause ""New"" or ""Revised"" License AND Public Domain)",PERMISSIVE,NOT_REVIEWED,2dd1d027-d324-4b91-93f3-d42c9eca7f2b,f9f94c85-7215-47fb-bc59-cbba4480acf8,"3d238144-44e6-450e-b523-3defbdaed9dc,d26bcb7d-5bc8-4f05-8942-a3a42728a2e4"
+2866,pycryptodome,4.6.0,Direct Dependency,"(MIT License AND BSD 2-clause ""Simplified"" License AND The Unlicense)",PERMISSIVE,NOT_REVIEWED,0262517f-43d2-4243-b451-bb029df9ea11,55a6c3aa-e67c-4d23-a425-d1fa96d69082,"cc875133-df38-4806-9921-473e0ef01a87,ad705c59-6893-4980-bdbf-0837f1823cc4,57b1f355-a0a0-4f5e-b4dd-019296e4eda6"
+2867,pycryptodomex,3.24.2,Direct Dependency,"(BSD 3-clause ""New"" or ""Revised"" License AND Public Domain)",PERMISSIVE,NOT_REVIEWED,2dd1d027-d324-4b91-93f3-d42c9eca7f2b,3328591b-ee21-412d-9a3d-e3f2f7b1c2f1,"3d238144-44e6-450e-b523-3defbdaed9dc,d26bcb7d-5bc8-4f05-8942-a3a42728a2e4"
 2868,python-pem,23.1.0,Direct Dependency,MIT License,PERMISSIVE,NOT_REVIEWED,e116f5a5-2fda-4341-9ce9-88ae369d0620,bdbf78d9-7812-4fd9-826a-92f52d785844,ad705c59-6893-4980-bdbf-0837f1823cc4
 2869,python-snappy,0.7.2,Direct Dependency,"BSD 3-clause ""New"" or ""Revised"" License",PERMISSIVE,NOT_REVIEWED,47724afe-8603-46c1-9bb9-de8bbba8c11f,380a9edd-144a-4b4b-8646-11b530013c49,3d238144-44e6-450e-b523-3defbdaed9dc
-2870,python3-charset-normalizer,3.5.2,Direct Dependency,MIT License,PERMISSIVE,NOT_REVIEWED,961db792-aeb0-450b-ba00-4f9b0afa6dda,b6831ff1-706b-49dc-8111-b83248a1d14b,ad705c59-6893-4980-bdbf-0837f1823cc4
+2870,python3-charset-normalizer,3.5.3,Direct Dependency,MIT License,PERMISSIVE,NOT_REVIEWED,961db792-aeb0-450b-ba00-4f9b0afa6dda,17d29fbe-ccc3-4f5f-8439-611b4578fade,ad705c59-6893-4980-bdbf-0837f1823cc4
 2871,quasilyte/stdinfo,20220114-snapshot-f7386bf0,Transitive Dependency,MIT License,PERMISSIVE,NOT_REVIEWED,04742b8d-d61b-497e-87af-9d71fbf2371c,48d5ab2c-2173-4b37-83be-32b0c89784aa,ad705c59-6893-4980-bdbf-0837f1823cc4
 2872,queue-microtask,1.2.3,Transitive Dependency,MIT License,PERMISSIVE,NOT_REVIEWED,893986d1-c8f1-4e24-aeb2-e4a05a3c3f8b,67433d79-3f66-469c-87c4-614dca02bbb9,ad705c59-6893-4980-bdbf-0837f1823cc4
 2873,queue-microtask,1.2.3,Transitive Dependency,MIT License,PERMISSIVE,NOT_REVIEWED,893986d1-c8f1-4e24-aeb2-e4a05a3c3f8b,67433d79-3f66-469c-87c4-614dca02bbb9,ad705c59-6893-4980-bdbf-0837f1823cc4
@@ -3430,7 +3430,7 @@
 3428,detect-libc,1.0.3,Transitive Dependency,Apache License 2.0,PERMISSIVE,NOT_REVIEWED,c4e411f1-7b53-4c38-a792-020473d9e17f,3729338e-8525-47cd-ace0-f1410d4f6845,7cae335f-1193-421e-92f1-8802b4243e93
 3429,detect-port,1.1.6,Transitive Dependency,MIT License,PERMISSIVE,NOT_REVIEWED,ab5ce503-6ccb-4d35-bb57-fb6d4ccaf436,89885390-6d12-4035-b2ec-f2c238576f34,ad705c59-6893-4980-bdbf-0837f1823cc4
 3430,dnsjava,3.6.0,Direct Dependency,"BSD 3-clause ""New"" or ""Revised"" License",PERMISSIVE,NOT_REVIEWED,8113f295-865c-433c-b675-e76ecb5137f1,786fa73d-c510-41f9-b02e-16a009c72508,3d238144-44e6-450e-b523-3defbdaed9dc
-3431,docker-compose,5.1.2,Transitive Dependency,Apache License 2.0,PERMISSIVE,NOT_REVIEWED,fb5740ec-27df-495d-bff6-31bc70df2fd0,50430725-f52a-40eb-a072-02c0b7ccdad7,7cae335f-1193-421e-92f1-8802b4243e93
+3431,docker-compose,5.1.2,Transitive Dependency,MIT License,PERMISSIVE,NOT_REVIEWED,fb5740ec-27df-495d-bff6-31bc70df2fd0,50430725-f52a-40eb-a072-02c0b7ccdad7,ad705c59-6893-4980-bdbf-0837f1823cc4
 3432,docker-org,v0.9.5,Transitive Dependency,Apache License 2.0,PERMISSIVE,NOT_REVIEWED,89154080-8f98-4dfe-b877-2a21188828cd,723cc2c1-768c-43f4-8403-bae55c11163a,7cae335f-1193-421e-92f1-8802b4243e93
 3433,dom-helpers,3.4.0,Transitive Dependency,MIT License,PERMISSIVE,NOT_REVIEWED,9a258272-577c-43ec-a69f-e7d567cfad9b,41deb79c-e17b-490f-bd61-a5608fa7ad09,ad705c59-6893-4980-bdbf-0837f1823cc4
 3434,dom-helpers,5.2.1,Transitive Dependency,MIT License,PERMISSIVE,NOT_REVIEWED,9a258272-577c-43ec-a69f-e7d567cfad9b,5613cf4b-b52d-4678-bbf9-0e84cf490cb7,ad705c59-6893-4980-bdbf-0837f1823cc4
