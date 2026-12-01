@@ -20,6 +20,10 @@
     {
       "key": "staging_docker",
       "set_by": "Jenkins job https://server.jenkins.couchbase.com/job/create_docker_staging/"
+    },
+    {
+      "key": "staging_docker_gpu",
+      "set_by": "Jenkins job https://server.jenkins.couchbase.com/job/create_docker_staging/"
     }
   ]
 }
