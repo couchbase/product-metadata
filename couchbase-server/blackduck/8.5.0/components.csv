@@ -1014,7 +1014,7 @@
 1012,jWalterWeatherman,v1.1.0,Transitive Dependency,MIT License,PERMISSIVE,NOT_REVIEWED,4a1e7d08-51dc-44ab-92fe-fbb5aa12698c,636b1cb9-5054-4000-b5ae-5ea44bfa31f2,ad705c59-6893-4980-bdbf-0837f1823cc4
 1013,jackson-core,1.9.14-atlassian-6,Direct Dependency,(GNU Lesser General Public License v2.1 or later OR Apache License 2.0),"PERMISSIVE,WEAK_RECIPROCAL",NOT_REVIEWED,4c08d575-40e5-4778-acd6-b76230f3a895,8176df46-d301-4cb9-a771-0aa5a80d32ba,"7cae335f-1193-421e-92f1-8802b4243e93,cff110eb-f85c-445c-9d3b-00a04b7f4cf0"
 1014,jackson-core,2.21.8,Direct Dependency,Apache License 2.0,PERMISSIVE,NOT_REVIEWED,4c08d575-40e5-4778-acd6-b76230f3a895,292dc9e0-8d9a-422b-9659-835f7300727e,7cae335f-1193-421e-92f1-8802b4243e93
-1015,jackson-core,2.22.4,Manually Added,Apache License 2.0,PERMISSIVE,NOT_REVIEWED,4c08d575-40e5-4778-acd6-b76230f3a895,20401e69-7f9f-430d-a1da-6c4b4948699d,7cae335f-1193-421e-92f1-8802b4243e93
+1015,jackson-core,2.23.0,Direct Dependency,Apache License 2.0,PERMISSIVE,NOT_REVIEWED,4c08d575-40e5-4778-acd6-b76230f3a895,1a54f6e4-1925-4309-952d-3f98927bda58,7cae335f-1193-421e-92f1-8802b4243e93
 1016,jackson-dataformat-xml,2.23.0,Direct Dependency,Apache License 2.0,PERMISSIVE,NOT_REVIEWED,cf1cb7a7-c423-49fe-8089-d6be5f6f68c9,6332bf5c-6cf2-44b6-b9b4-d1f329211ad1,7cae335f-1193-421e-92f1-8802b4243e93
 1017,jackspeak,2.3.6,Transitive Dependency,Blue Oak Model License 1.0.0,PERMISSIVE,NOT_REVIEWED,f56b9899-8cb6-4d6b-b609-14a0329f27e9,d9aa75ef-4014-45f6-80c8-ada0718be795,9581ad88-048e-43d1-a7bc-f3675f8f3558
 1018,jackspeak,3.4.3,Transitive Dependency,Blue Oak Model License 1.0.0,PERMISSIVE,NOT_REVIEWED,f56b9899-8cb6-4d6b-b609-14a0329f27e9,360a9d85-7145-4e8e-805f-bfca8542b92c,9581ad88-048e-43d1-a7bc-f3675f8f3558
@@ -2782,7 +2782,7 @@
 2780,optionator,0.9.4,Transitive Dependency,MIT License,PERMISSIVE,NOT_REVIEWED,c5bd6ba0-e308-4493-a7e9-82507b40b213,3affcf8b-d0ab-4d15-bfb8-8778cf279baa,ad705c59-6893-4980-bdbf-0837f1823cc4
 2781,optionator,0.9.4,Transitive Dependency,MIT License,PERMISSIVE,NOT_REVIEWED,c5bd6ba0-e308-4493-a7e9-82507b40b213,3affcf8b-d0ab-4d15-bfb8-8778cf279baa,ad705c59-6893-4980-bdbf-0837f1823cc4
 2782,oracle/oci-go-sdk,v65.121.1,Transitive Dependency,(Universal Permissive License v1.0 OR Apache License 2.0),PERMISSIVE,NOT_REVIEWED,054cf17e-045d-42cb-8cf6-3252f035b133,140171cb-ece9-47b8-b2c0-9dfeb1ae9fcd,"7cae335f-1193-421e-92f1-8802b4243e93,bf4428db-83ae-41b0-8055-d62e5ff55bb4"
-2783,org.conscrypt:conscrypt-openjdk-uber,2.9.0,Manually Added,Apache License 2.0,PERMISSIVE,NOT_REVIEWED,950651bc-983a-4f3a-aab4-32e3ab47533b,648495ee-1c87-4fc9-ad23-126390ac14a4,7cae335f-1193-421e-92f1-8802b4243e93
+2783,org.conscrypt:conscrypt-openjdk-uber,2.10.0,Direct Dependency,Unknown License,UNKNOWN,NOT_REVIEWED,950651bc-983a-4f3a-aab4-32e3ab47533b,03270aad-07e1-47be-93ce-ea07c7955cbc,00000000-0010-0000-0000-000000000000
 2784,ovh/go-ovh,v1.9.0,Transitive Dependency,"BSD 3-clause ""New"" or ""Revised"" License",PERMISSIVE,NOT_REVIEWED,4bc3b672-f955-42b2-bcf3-d63608492ac1,9e0c871d-5b73-4bbc-bc69-6de22446c01a,3d238144-44e6-450e-b523-3defbdaed9dc
 2785,own-keys,1.0.1,Transitive Dependency,MIT License,PERMISSIVE,NOT_REVIEWED,f68f9995-e5a6-445a-89c8-85356d3ffe1e,c4b41fc8-3d12-4a39-a8f6-f139393dd7a3,ad705c59-6893-4980-bdbf-0837f1823cc4
 2786,p-locate,3.0.0,Transitive Dependency,MIT License,PERMISSIVE,NOT_REVIEWED,ed5c945e-540b-48ee-82c8-3cd0c2269ddb,2394d3a0-be1c-4222-bd86-3ad295f400e7,ad705c59-6893-4980-bdbf-0837f1823cc4
@@ -3246,7 +3246,7 @@
 3244,ARG,5.0.2,Transitive Dependency,MIT License,PERMISSIVE,NOT_REVIEWED,4b913b75-8ea8-4d81-bdf9-a93939829839,19d228ef-98bd-4977-803b-8441ebc15b5f,ad705c59-6893-4980-bdbf-0837f1823cc4
 3245,ARG,5.0.2,Transitive Dependency,MIT License,PERMISSIVE,NOT_REVIEWED,4b913b75-8ea8-4d81-bdf9-a93939829839,19d228ef-98bd-4977-803b-8441ebc15b5f,ad705c59-6893-4980-bdbf-0837f1823cc4
 3246,ASM,9.11.1,Direct Dependency,"BSD 3-clause ""New"" or ""Revised"" License",PERMISSIVE,NOT_REVIEWED,a5ce5718-168c-4a89-976c-245a004c4397,2b6adcd4-45f5-409f-be7a-d1e830b6c291,3d238144-44e6-450e-b523-3defbdaed9dc
-3247,ASM based accessors helper used by json-smart,2.6.0,Manually Added,Apache License 2.0,PERMISSIVE,NOT_REVIEWED,2adb126c-35e3-42d9-9e6e-ec0ab2fb0285,f148f7ad-cd10-41e4-aaeb-3125d0a10a02,7cae335f-1193-421e-92f1-8802b4243e93
+3247,ASM based accessors helper used by json-smart,2.6.1,Direct Dependency,Unknown License,UNKNOWN,NOT_REVIEWED,2adb126c-35e3-42d9-9e6e-ec0ab2fb0285,7e6eda0c-286c-4cdc-ae38-c6b5bc09f95d,00000000-0010-0000-0000-000000000000
 3248,AWS Java SDK :: AWS CRT Core,2.59.7,Direct Dependency,Apache License 2.0,PERMISSIVE,NOT_REVIEWED,38eb0a5f-7330-418d-9046-70e2cdb5d923,f26cb371-f116-4edd-ba52-c089d4b8620b,7cae335f-1193-421e-92f1-8802b4243e93
 3249,AWS Java SDK :: Checksums,2.59.7,Direct Dependency,Apache License 2.0,PERMISSIVE,NOT_REVIEWED,862850b7-4a76-4275-add3-753fa5ffc7e2,57ddb1f7-3a5d-408d-8c17-97f29d9c3822,7cae335f-1193-421e-92f1-8802b4243e93
 3250,AWS Java SDK :: Core :: Protocols :: AWS Xml Protocol,2.59.7,Direct Dependency,Apache License 2.0,PERMISSIVE,NOT_REVIEWED,98015486-f5da-4918-937b-bd9d32555cf4,925caae2-9562-4523-af9c-8021f8585cc1,7cae335f-1193-421e-92f1-8802b4243e93
@@ -3842,7 +3842,7 @@
 3840,is-symbol,1.1.1,Transitive Dependency,MIT License,PERMISSIVE,NOT_REVIEWED,b2516a3b-3ef6-4bb1-baf4-7fadc1e2a7c0,d353b978-f0bb-4983-81b7-6720139e03be,ad705c59-6893-4980-bdbf-0837f1823cc4
 3841,istanbul-reports,3.1.7,Transitive Dependency,"BSD 3-clause ""New"" or ""Revised"" License",PERMISSIVE,NOT_REVIEWED,9405db9a-3c52-43ea-8460-10b39740400d,dede1f8a-a088-40c7-9226-9f6ef284d62e,3d238144-44e6-450e-b523-3defbdaed9dc
 3842,jackson-databind,2.21.8,Direct Dependency,Apache License 2.0,PERMISSIVE,NOT_REVIEWED,ce7ad18a-6e02-4565-a51c-4fc2c5bc7c47,53f9a3cf-b1db-4813-a64b-9f519608b0ec,7cae335f-1193-421e-92f1-8802b4243e93
-3843,jackson-databind,2.22.4,Manually Added,Apache License 2.0,PERMISSIVE,NOT_REVIEWED,ce7ad18a-6e02-4565-a51c-4fc2c5bc7c47,9df85d29-58b6-4214-a54c-532b24fa1e72,7cae335f-1193-421e-92f1-8802b4243e93
+3843,jackson-databind,2.23.0,Direct Dependency,Apache License 2.0,PERMISSIVE,NOT_REVIEWED,ce7ad18a-6e02-4565-a51c-4fc2c5bc7c47,ab430978-c2ea-48a4-9d9a-1d8a17307251,7cae335f-1193-421e-92f1-8802b4243e93
 3844,jackson-dataformat-binary,2.23.0,Direct Dependency,Apache License 2.0,PERMISSIVE,NOT_REVIEWED,d216126e-9670-4663-9027-49bc98e24754,86d5b86a-9c49-4113-957c-23ee1c08731c,7cae335f-1193-421e-92f1-8802b4243e93
 3845,jest-changed-files,27.5.1,Transitive Dependency,MIT License,PERMISSIVE,NOT_REVIEWED,d1cbd2c0-bb0c-4182-aea0-1f923de37666,46495724-babd-4be7-b74b-acb95132e234,ad705c59-6893-4980-bdbf-0837f1823cc4
 3846,jest-changed-files,29.7.0,Transitive Dependency,MIT License,PERMISSIVE,NOT_REVIEWED,d1cbd2c0-bb0c-4182-aea0-1f923de37666,00ce9eca-dd4c-44ea-a170-c8505eccac26,ad705c59-6893-4980-bdbf-0837f1823cc4
