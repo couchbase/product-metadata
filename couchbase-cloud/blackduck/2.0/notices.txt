@@ -4278,6 +4278,8 @@ buger/jsonparser v1.1.2 github:buger/jsonparser:v1.1.2: https://github.com/buger
 	Copyright (c) 2016 Leonid Bugaev
 bundle-name 4.1.0 npmjs:bundle-name/4.1.0: https://github.com/sindresorhus/bundle-name
 	Copyright (c) Sindre Sorhus <sindresorhus@gmail.com> (https://sindresorhus.com)
+BurntSushi/toml 20240526-snapshot-a339e1f7 github:burntsushi/toml:a339e1f7089ced06bae1eaf374cdfb950e92d2e8: https://github.com/BurntSushi/toml
+	No Copyrights found
 bytedance/gopkg v0.1.4 github:bytedance/gopkg:v0.1.4
 	Copyright (c) 2016 Uber Technologies, Inc.
 	Copyright 2009 The Go Authors.
@@ -4674,10 +4676,6 @@ colorette 2.0.20 npmjs:colorette/2.0.20: https://github.com/jorgebucaran/coloret
 colors.js 1.0.3 npmjs:colors/1.0.3: https://github.com/Marak/colors.js
 	Copyright (c) Marak Squires
 
-Additional Functionality
-
-	Copyright (c) Marak Squires
-
 Additional functionality
 
 	Copyright (c) Marak Squires
@@ -4687,6 +4685,10 @@ Additional Functionality
 	Copyright (c) Marak Squires
 
 Additional functionality
+
+	Copyright (c) Marak Squires
+
+Additional Functionality
 
 	Copyright (c) Sindre Sorhus <sindresorhus@gmail.com> (sindresorhus.com)
 
@@ -4695,11 +4697,11 @@ Additional functionality
 colors.js 1.4.0 npmjs:colors/1.4.0: https://github.com/Marak/colors.js
 	Copyright (c) Marak Squires
 
-Additional Functionality
+Additional functionality
 
 	Copyright (c) Marak Squires
 
-Additional functionality
+Additional Functionality
 
 	Copyright (c) Sindre Sorhus <sindresorhus@gmail.com> (sindresorhus.com)
 
@@ -5918,8 +5920,8 @@ DataDog/dd-trace-go v2.3.0 github:datadog/dd-trace-go:v2.3.0: https://docs.datad
 	Copyright 2015 gRPC authors.
 	Copyright 2016 Datadog, Inc.
 	Copyright 2016-2017 The OpenTracing Authors
-	Copyright 2016-present Datadog, Inc.
 	Copyright 2016-Present Datadog, Inc.
+	Copyright 2016-present Datadog, Inc.
 	Copyright 2021 Datadog, Inc.
 	Copyright 2022 Datadog, Inc.
 	Copyright 2022-present Datadog, Inc.
@@ -5968,6 +5970,141 @@ DataDog/gostackparse v0.7.0 github:DataDog/gostackparse:v0.7.0: https://github.c
 	Copyright (c) 2021-Present, Datadog <info@datadoghq.com>
 	Copyright 2016 Datadog, Inc.
 	Copyright 2021 Datadog, Inc.
+DataDog/zstd v1.5.7 github:datadog/zstd:v1.5.7: https://github.com/DataDog/zstd
+	(c)   assert(c)
+#else
+#  if defined(__INTEL_COMPILER)
+
+	(c)   XXH_ASSUME((unsigned char) (c))
+#  else
+
+	(c)   XXH_ASSUME(c)
+#  endif
+#endif
+
+/* note: use after variable declarations */
+#ifndef XXH_STATIC_ASSERT
+#  if defined(__STDC_VERSION__) && (__STDC_VERSION__ >= 201112L)    /* C11 */
+#    define XXH_STATIC_ASSERT_WITH_MESSAGE(c,m) do { _Static_assert((c),m); } while(0)
+#  elif defined(__cplusplus) && (__cplusplus >= 201103L)            /* C++11 */
+#    define XXH_STATIC_ASSERT_WITH_MESSAGE(c,m) do { static_assert((c),m); } while(0)
+#  else
+
+	(c) & 1)
+
+	(c) & 2)
+      *(a) = ~*(a);\
+    }\
+
+	(c) & 4)
+      *(b) = ~*(b);\
+    }\
+  } while(0)
+  struct { int *a, *b, *c; int d; } stack[STACK_SIZE];
+  int *l, *r, *lm, *rm;
+  int m, len, half;
+  int ssize;
+  int check, next;
+
+	(c) (void)sizeof(char
+	(c) ? 1 : -1
+
+
+	(c) ? 1 : -1
+#  endif
+
+	(c) __builtin_assume(c)
+#else
+
+	(c) DEBUG_STATIC_ASSERT(c)
+#define ZSTD_isError ERR_isError   /* for inlining */
+#define FSE_isError  ERR_isError
+#define HUF_isError  ERR_isError
+
+
+	(c) DEBUG_STATIC_ASSERT(c)   /
+
+
+	(c) if (
+#endif
+
+
+	(c) XXH_STATIC_ASSERT_WITH_MESSAGE((c),
+#endif
+
+
+	Copyright (c) 2003-2008 Yuta Mori All Rights Reserved.
+
+	Copyright (C) 2013-2015, Yann Collet
+
+	Copyright (C) 2013-2015, Yann Collet.
+
+	Copyright (C) 2013-2016, Yann Collet
+
+	Copyright (C) 2013-2016, Yann Collet.
+
+	Copyright (C) 2014-2015, Yann Collet.
+
+	Copyright (C) 2014-2016, Yann Collet.
+
+	Copyright (C) 2015, Yann Collet.
+
+	Copyright (C) 2015-2016, Yann Collet.
+
+	Copyright (c) 2016 Tino Reichardt
+ * All rights reserved.
+ *
+ * You can contact the author at:
+
+	Copyright (c) 2016, Datadog <info@datadoghq.com>
+All rights reserved.
+
+Redistribution and use in source and binary forms, with or without
+modification, are permitted provided that the following conditions are met:
+
+    * Redistributions of source code must retain the above copyright notice,
+      this list of conditions and the following disclaimer.
+    * Redistributions in binary form must reproduce the above copyright notice,
+      this list of conditions and the following disclaimer in the documentation
+      and/or other materials provided with the distribution.
+    * Neither the name of the copyright holder nor the names of its contributors
+      may be used to endorse or promote products derived from this software
+      without specific prior written permission.
+
+
+	Copyright (C) 2016, Yann Collet.
+
+	Copyright (c) Meta Platforms, Inc. and affiliates.
+
+	Copyright (c) Meta Platforms, Inc. and affiliates.
+ *
+ *  You can contact the author at :
+
+	Copyright (c) Meta Platforms, Inc. and affiliates.
+ *
+ * You can contact the author at :
+
+	Copyright (c) Meta Platforms, Inc. and affiliates. All rights reserved.
+
+Redistribution and use in source and binary forms, with or without modification,
+are permitted provided that the following conditions are met:
+
+ * Redistributions of source code must retain the above copyright notice, this
+   list of conditions and the following disclaimer.
+
+ * Redistributions in binary form must reproduce the above copyright notice,
+   this list of conditions and the following disclaimer in the documentation
+   and/or other materials provided with the distribution.
+
+ * Neither the name Facebook, nor Meta, nor the names of its contributors may
+   be used to endorse or promote products derived from this software without
+   specific prior written permission.
+
+
+	Copyright (c) Yann Collet - Meta Platforms, Inc
+
+	Copyright (c) Yann Collet, Meta Platforms, Inc. and affiliates.
+
 date-fns/date-fns 2.30.0 npmjs:date-fns/2.30.0: https://github.com/date-fns/date-fns
 	Copyright (c) 2021 Sasha Koss and Lesha Koss
 	© Sasha Koss
@@ -6121,8 +6258,8 @@ decred-dcrd crypto/blake256/v1.1.0 github:decred/dcrd:crypto/blake256/v1.1.0: ht
 	Copyright (c) 2020-2021 The Decred developers
 	Copyright (c) 2020-2022 The Decred developers
 	Copyright (c) 2020-2023 The Decred developers
-	Copyright (c) 2020-2024 The decred developers
 	Copyright (c) 2020-2024 The Decred developers
+	Copyright (c) 2020-2024 The decred developers
 	Copyright (c) 2021 The Decred developers
 	Copyright (c) 2021-2022 The Decred developers
 	Copyright (c) 2021-2023 The Decred developers
@@ -6203,8 +6340,8 @@ decred-dcrd dcrec/secp256k1/v4.4.0 github:decred/dcrd:dcrec/secp256k1/v4.4.0: ht
 	Copyright (c) 2020-2021 The Decred developers
 	Copyright (c) 2020-2022 The Decred developers
 	Copyright (c) 2020-2023 The Decred developers
-	Copyright (c) 2020-2024 The Decred developers
 	Copyright (c) 2020-2024 The decred developers
+	Copyright (c) 2020-2024 The Decred developers
 	Copyright (c) 2021 The Decred developers
 	Copyright (c) 2021-2022 The Decred developers
 	Copyright (c) 2021-2023 The Decred developers
@@ -9645,19 +9782,23 @@ golang.org/x/time v0.16.0 long_tail:go.googlesource.com/time#v0.16.0: https://pk
 	No Copyrights found
 golang.org/x/tools 0.53.0 long_tail:go.googlesource.com/tools#v0.53.0: https://pkg.go.dev/golang.org/x/tools
 	No Copyrights found
+golang.org/x/tools v0.1.0-deprecated unknown: https://pkg.go.dev/golang.org/x/tools
+	No Copyrights found
+golang.org/x/tools v0.1.1-deprecated unknown: https://pkg.go.dev/golang.org/x/tools
+	No Copyrights found
 golang.org/x/xerrors 20240902-snapshot-7835f813 long_tail:go.googlesource.com/xerrors#7835f813f4da395c9a1f7c0fe732a63d1c79d331
 	No Copyrights found
 golang/appengine v1.6.8 github:golang/appengine:v1.6.8: http://google.golang.org/appengine
-	Copyright 2011 Google Inc. All Rights Reserved.
 	Copyright 2011 Google Inc. All rights reserved.
+	Copyright 2011 Google Inc. All Rights Reserved.
 	Copyright 2011 The Go Authors. All rights reserved.
 	Copyright 2012 Google Inc. All rights reserved.
 	Copyright 2012 Google Inc. All Rights Reserved.
 	Copyright 2013 Google Inc. All rights reserved.
 	Copyright 2014 Google Inc. All rights reserved.
 	Copyright 2015 Google Inc. All rights reserved.
-	Copyright 2016 Google Inc. All Rights Reserved.
 	Copyright 2016 Google Inc. All rights reserved.
+	Copyright 2016 Google Inc. All Rights Reserved.
 	Copyright 2018 Google LLC. All rights reserved.
 	Copyright 2019 Google Inc. All rights reserved.
 	Copyright 2019 Google Inc. All Rights Reserved.
@@ -10066,6 +10207,20 @@ googleapis/go-genproto 20261123-snapshot-1e707ab9 github:googleapis/go-genproto:
 	No Copyrights found
 googleapis/google-api-go-client v0.317.0 github:googleapis/google-api-go-client:v0.317.0: https://github.com/googleapis/google-api-go-client
 	No Copyrights found
+GoogleCloudPlatform/opentelemetry-operations-go detectors/gcp/v1.35.0 github:googlecloudplatform/opentelemetry-operations-go:detectors/gcp/v1.35.0: https://github.com/GoogleCloudPlatform/opentelemetry-operations-go
+	Copyright 2019 OpenTelemetry Authors
+	Copyright 2020 Google LLC
+	Copyright 2020-2021 Google LLC
+	Copyright 2021 Google LLC
+	Copyright 2021 OpenTelemetry Authors
+	Copyright 2022 Google LLC
+	Copyright 2022 OpenTelemetry Authors
+	Copyright 2023 Google LLC
+	Copyright 2024 Google LLC
+	Copyright 2025 Google LLC
+	Copyright 2026 Google LLC
+	N/A
+	The OpenTelemetry Authors
 GoogleCloudPlatform/opentelemetry-operations-go v0.63.0 github:googlecloudplatform/opentelemetry-operations-go:v0.63.0: https://github.com/GoogleCloudPlatform/opentelemetry-operations-go
 	No Copyrights found
 Googleuuid v1.6.0 github:google/uuid:v1.6.0: https://github.com/google/uuid
@@ -10185,6 +10340,8 @@ gopsutil v4.26.6 github:shirou/gopsutil:v4.26.6: https://github.com/shirou/gopsu
 	Copyright (c) 2014, WAKAYAMA Shirou
 	Copyright 2009 The Go Authors. All rights reserved.
 	N/A
+goquery v1.14.0 github:puerkitobio/goquery:v1.14.0: https://github.com/PuerkitoBio/goquery
+	No Copyrights found
 gorilla/css v1.0.1 github:gorilla/css:v1.0.1: https://github.com/gorilla/css
 	Copyright (c) 2023 The Gorilla Authors. All rights reserved.
 	Copyright 2012 The Gorilla Authors. All rights reserved.
@@ -14463,6 +14620,8 @@ micromatch/braces 3.0.3 npmjs:braces/3.0.3: https://github.com/micromatch/braces
 Microsoft Graph v1.4.1 github:microsoftgraph/msgraph-sdk-go-core:v1.4.1: https://github.com/microsoftgraph
 	Copyright (c) 2021 Microsoft Graph
 	Copyright (c) Microsoft Corporation. All Rights Reserved.
+Microsoft-go-winio v0.6.4 github:microsoft/go-winio:v0.6.4: https://github.com/Microsoft/go-winio/
+	No Copyrights found
 microsoft/go-mssqldb v0.21.0 github:microsoft/go-mssqldb:v0.21.0
 	Copyright (c) 2012 The Go Authors. All rights reserved.
 	Copyright (c) Microsoft Corporation.
@@ -14833,9 +14992,9 @@ mssola/user_agent v0.6.0 github:mssola/user_agent:v0.6.0: https://github.com/mss
 						return
 					}
 
-	Copyright (c) 2012-2023 Miquel Sabat
-
 	Copyright (C) 2012-2023 Miquel Sabat
+
+	Copyright (c) 2012-2023 Miquel Sabat
 
 	Copyright (C) 2014-2023 Miquel Sabat
 
@@ -18845,8 +19004,8 @@ ruff 0.1.0 pypi:ruff/0.1.0: https://github.com/charliermarsh/ruff
 	Copyright (c) 2022 Anthony Shaw
 	Copyright (c) 2022 Charles Marsh
 	Copyright (c) 2022 Cooper Lees
-	Copyright (C) 2023
 	COPYRIGHT (C) 2023
+	Copyright (C) 2023
 	Copyright (c) 2023 Adam Johnson
 	Copyright (c) 2023 Jelle Zijlstra
 	Copyright (c) 2023 Korijn van Golen
@@ -21330,8 +21489,8 @@ All rights reserved.
 vmihailenco/tagparser v2.0.0 github:vmihailenco/tagparser:v2.0.0: https://github.com/vmihailenco/tagparser
 	Copyright (c) 2019 The github.com/vmihailenco/tagparser Authors.
 vmware-labs/yaml-jsonpath v0.3.2 github:vmware-labs/yaml-jsonpath:v0.3.2
-	Copyright (c) 2020 VMware, Inc. All Rights Reserved.
 	Copyright (c) 2020 VMware, Inc. All rights reserved.
+	Copyright (c) 2020 VMware, Inc. All Rights Reserved.
 	Copyright 2020 VMware, Inc.
 	N/A
 vscode-jsonrpc 8.2.0 npmjs:vscode-jsonrpc/8.2.0: https://github.com/Microsoft/vscode-languageserver-node#readme
@@ -21413,8 +21572,8 @@ webidl-conversions 7.0.0 npmjs:webidl-conversions/7.0.0: https://github.com/dome
 Webpack 5.107.2 npmjs:webpack/5.107.2: http://github.com/webpack/webpack
 	Copyright JS Foundation and other contributors
 	N/A
-	©","COPY;":
 	©","copy;":
+	©","COPY;":
 Webpack 5.109.2 npmjs:webpack/5.109.2: http://github.com/webpack/webpack
 	No Copyrights found
 webpack-bundle-analyzer 5.3.0 npmjs:webpack-bundle-analyzer/5.3.0: https://github.com/th0r/webpack-bundle-analyzer
