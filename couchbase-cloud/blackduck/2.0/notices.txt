@@ -4273,13 +4273,13 @@ Azure/azure-sdk-for-go v2.2.0-beta github:Azure/azure-sdk-for-go:v2.2.0-beta: ht
 	cnt := randContainer()
 
 	c.Assert(cli.CreateContainer(cnt, ContainerAccessTypePrivate), chk.IsNil)
-	defer cli.deleteContainer(cnt)
+	defer cli.DeleteContainer(cnt)
 
 	(c)
 	cnt := randContainer()
 
 	c.Assert(cli.CreateContainer(cnt, ContainerAccessTypePrivate), chk.IsNil)
-	defer cli.DeleteContainer(cnt)
+	defer cli.deleteContainer(cnt)
 
 	(c)
 	defer cli.DeleteContainer(cnt)
@@ -19387,6 +19387,8 @@ repeat-string 1.6.1 npmjs:repeat-string/1.6.1: https://github.com/jonschlinkert/
 
 	Copyright (c) 2014-2016, Jon Schlinkert.
 
+request/tunnel-agent 0.6.0 npmjs:tunnel-agent/0.6.0: https://github.com/request/tunnel-agent
+	No Copyrights found
 require-and-forget 1.0.1 npmjs:require-and-forget/1.0.1: https://github.com/bahmutov/require-and-forget#readme
 	Copyright (c) 2017 Gleb Bahmutov
 require-directory 2.1.1 npmjs:require-directory/2.1.1: https://github.com/troygoode/node-require-directory/
@@ -19582,8 +19584,8 @@ ruff 0.1.0 pypi:ruff/0.1.0: https://github.com/charliermarsh/ruff
 	Copyright (c) 2022 Anthony Shaw
 	Copyright (c) 2022 Charles Marsh
 	Copyright (c) 2022 Cooper Lees
-	COPYRIGHT (C) 2023
 	Copyright (C) 2023
+	COPYRIGHT (C) 2023
 	Copyright (c) 2023 Adam Johnson
 	Copyright (c) 2023 Jelle Zijlstra
 	Copyright (c) 2023 Korijn van Golen
@@ -19787,8 +19789,8 @@ this software without specific prior written permission.
 sebdah/goldie v2.8.0 github:sebdah/goldie:v2.8.0: https://github.com/sebdah/goldie
 	Copyright (c) 2006 Google Inc.
 	Copyright (c) 2012-2016 Dave Collins <dave@davec.name>
-	Copyright (c) 2012-2016 The go-diff Authors. All rights reserved.
 	Copyright (c) 2012-2016 The go-diff authors. All rights reserved.
+	Copyright (c) 2012-2016 The go-diff Authors. All rights reserved.
 	Copyright (c) 2012-2018 Mat Ryer and Tyler Bunnell
 	Copyright (c) 2013, Patrick Mezard
 	Copyright (c) 2013-2016 Dave Collins <dave@davec.name>
@@ -19836,12 +19838,12 @@ select-hose 2.0.0 npmjs:select-hose/2.0.0: https://github.com/indutny/select-hos
 	Copyright Fedor Indutny, 2015.
 selfsigned 2.4.1 npmjs:selfsigned/2.4.1: https://github.com/jfromaniello/selfsigned
 	Copyright (c) 2013 Jos
-Send for Node.js 0.19.2 npmjs:send/0.19.2: https://github.com/pillarjs/send
+send 0.19.2 npmjs:send/0.19.2: https://github.com/visionmedia/send
 	Copyright (c) 2012 TJ Holowaychuk
 	Copyright (c) 2014-2022 Douglas Christopher Wilson
 	Copyright(c) 2012 TJ Holowaychuk
 	Copyright(c) 2014-2022 Douglas Christopher Wilson
-Send for Node.js 1.2.1 npmjs:send/1.2.1: https://github.com/pillarjs/send
+send 1.2.1 npmjs:send/1.2.1: https://github.com/visionmedia/send
 	Copyright (c) 2012 TJ Holowaychuk
 	Copyright (c) 2014-2022 Douglas Christopher Wilson
 	Copyright(c) 2012 TJ Holowaychuk
@@ -21136,8 +21138,6 @@ func (b *Bot) Respond(c *Callback, resp ...*CallbackResponse) error {
 
 	Copyright (c) 2015 llya Kowalewski
 
-tunnel-agent 0.6.0 npmjs:tunnel-agent/0.6.0: https://github.com/request/tunnel-agent
-	No Copyrights found
 Turfjs/turf 7.1.0 npmjs:@turf/area/7.1.0: https://github.com/Turfjs/turf
 	Copyright (c) 2017 TurfJS
 
