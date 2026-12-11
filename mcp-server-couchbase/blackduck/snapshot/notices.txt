@@ -17,7 +17,7 @@ backports.tarfile 1.2.0: https://github.com/jaraco/backports.tarfile : MIT Licen
 beartype 0.23.1: https://github.com/beartype/beartype : MIT License
 boto3 1.44.17: http://aws.amazon.com/sdk-for-python/ : 
 botocore 1.44.17: https://github.com/boto/botocore : 
-cachetools 8.0.4: https://pypi.python.org/pypi/cachetools : 
+cachetools 8.0.5: https://pypi.python.org/pypi/cachetools : MIT License
 caio 0.12.10: https://pypi.org/project/caio/ : Apache License 2.0
 Click - Python Command Line Utility 8.5.1: http://click.pocoo.org/ : BSD 3-clause "New" or "Revised" License
 couchbase-operational-insights 1.0.0 : Apache License 2.0
@@ -27,8 +27,8 @@ dnspython 2.9.2: http://www.dnspython.org : ISC License
 docstring-parser 0.18.0: https://github.com/rr-/docstring_parser : MIT License
 encode/uvicorn 0.55.0: https://github.com/encode/uvicorn/ : 
 exceptiongroup 1.3.2: https://github.com/python-trio/exceptiongroup : MIT License
-fastmcp 3.4.11 : Apache License 2.0
-fastmcp-slim 3.4.11 : Apache License 2.0
+fastmcp 3.4.12 : Apache License 2.0
+fastmcp-slim 3.4.12 : Apache License 2.0
 googleapis-common-protos 1.76.0: https://github.com/googleapis/python-api-common-protos : Apache License 2.0
 griffelib 2.4.1 : ISC License
 grpc 1.86.0: https://github.com/grpc/grpc : 
@@ -61,13 +61,14 @@ markdown-it-py 4.3.0: https://github.com/executablebooks/markdown-it-py : MIT Li
 mcp 1.30.0 : MIT License
 mdurl 0.1.2: https://pypi.org/project/mdurl/ : MIT License
 more-itertools 11.2.1: https://github.com/erikrose/more-itertools : MIT License
-openai 3.61.0: https://github.com/openai/openai-python : 
+openai 3.62.2: https://github.com/openai/openai-python : (Apache License 2.0 AND BSD 3-clause "New" or "Revised" License)
 openapi-pydantic 0.6.0: https://github.com/mike-oakley/openapi-pydantic : MIT License
 opentelemetry-python 1.45.3: https://opentelemetry.io : 
 Packaging 26.4: https://github.com/pypa/packaging : (BSD 2-clause "Simplified" License OR Apache License 2.0)
 pathable 0.6.0: https://github.com/p1c2u/pathable : Apache License 2.0
 platformdirs 4.14.9: https://platformdirs.readthedocs.io : 
 py-key-value-aio 0.4.6: https://pypi.org/project/py-key-value-aio/ : Apache License 2.0
+pyca/cryptography 51.0.0: https://github.com/pyca/cryptography : (Apache License 2.0 AND BSD 3-clause "New" or "Revised" License)
 pycparser 3.12: https://github.com/eliben/pycparser : BSD 3-clause "New" or "Revised" License
 pydantic 2.14.4: https://pydantic-docs.helpmanual.io/ : MIT License
 pydantic-core 2.50.5: https://github.com/pydantic/pydantic-core : MIT License
@@ -113,7 +114,7 @@ zipp 4.1.2: https://github.com/jaraco/zipp : MIT License
 Licenses: 
 
 Apache License 2.0
-(aiofile 3.12.3, caio 0.12.10, couchbase-operational-insights 1.0.0, couchbase-python-client 4.7.0, fastmcp 3.4.11, fastmcp-slim 3.4.11, googleapis-common-protos 1.76.0, importlib_metadata 10.2.0, jsonschema-path 0.5.0, lazy-importer 0.1.0, Packaging 26.4, pathable 0.6.0, py-key-value-aio 0.4.6, python-dateutil 2.9.0.post0, python-multipart 0.0.34, s3transfer 0.19.3, sniffio 1.3.1)
+(aiofile 3.12.3, caio 0.12.10, couchbase-operational-insights 1.0.0, couchbase-python-client 4.7.0, fastmcp 3.4.12, fastmcp-slim 3.4.12, googleapis-common-protos 1.76.0, importlib_metadata 10.2.0, jsonschema-path 0.5.0, lazy-importer 0.1.0, openai 3.62.2, Packaging 26.4, pathable 0.6.0, py-key-value-aio 0.4.6, pyca/cryptography 51.0.0, python-dateutil 2.9.0.post0, python-multipart 0.0.34, s3transfer 0.19.3, sniffio 1.3.1)
 
 Apache License
 Version 2.0, January 2004
@@ -329,7 +330,7 @@ DAMAGE.
 ---
 
 BSD 3-clause "New" or "Revised" License
-(Authlib 1.9.10, Click - Python Command Line Utility 8.5.1, httpcore 1.0.9, httpx 0.29.0, httpx2-jsfetch 1.0, idna 3.20, ijson 3.6.0, joserfc 1.8.0, pycparser 3.12, pyperclip 1.11.0, python-dateutil 2.9.0.post0, python-dotenv 1.2.4, python-protobuf 7.36.2, pywin32-ctypes 0.2.3, SecretStorage 3.5.0, sse-starlette 3.7.1, Starlette 1.10.0, websockets 17.4)
+(Authlib 1.9.10, Click - Python Command Line Utility 8.5.1, httpcore 1.0.9, httpx 0.29.0, httpx2-jsfetch 1.0, idna 3.20, ijson 3.6.0, joserfc 1.8.0, openai 3.62.2, pyca/cryptography 51.0.0, pycparser 3.12, pyperclip 1.11.0, python-dateutil 2.9.0.post0, python-dotenv 1.2.4, python-protobuf 7.36.2, pywin32-ctypes 0.2.3, SecretStorage 3.5.0, sse-starlette 3.7.1, Starlette 1.10.0, websockets 17.4)
 
 Copyright (c) <YEAR>, <OWNER>
 All rights reserved.
@@ -385,7 +386,7 @@ THIS SOFTWARE.
 ---
 
 MIT License
-(annotated-types 0.8.0, anyio 4.16.0, backports.tarfile 1.2.0, beartype 0.23.1, docstring-parser 0.18.0, exceptiongroup 1.3.2, h11 0.16.0, httptools 0.9.0, httpx-sse 0.4.3, jaraco.context 6.1.2, jaraco.functools 4.6.0, jaracoclasses 3.4.0, jeepney 0.9.0, jiter 0.19.0, jmespath.py 1.1.0, jsonschema-specifications 2025.9.1, keyringpython 25.7.0, lark 1.3.1, lark-sqlpp 0.3.1, markdown-it-py 4.3.0, mcp 1.30.0, mdurl 0.1.2, more-itertools 11.2.1, openapi-pydantic 0.6.0, pydantic 2.14.4, pydantic-core 2.50.5, pydantic-settings 2.16.3, PyJWT 2.15.1, python cffi 2.1.1, Python six 1.17.0, python-attrs 26.1.0, python-jsonref 1.1.0, python-jsonschema 4.26.0, PyYAML 6.0.4, RapidFuzz 3.14.7, rapidfuzz 3.9.7, referencing 0.37.0, reo-census 0.2.0, rich-rst 2.2.0, rpds 2026.9.1, Textualize_rich 15.0.0, truststore 0.10.5, typing-inspection 0.4.5, urllib3 2.8.0, uvloop 0.23.0, watchfiles 1.3.0, zipp 4.1.2)
+(annotated-types 0.8.0, anyio 4.16.0, backports.tarfile 1.2.0, beartype 0.23.1, cachetools 8.0.5, docstring-parser 0.18.0, exceptiongroup 1.3.2, h11 0.16.0, httptools 0.9.0, httpx-sse 0.4.3, jaraco.context 6.1.2, jaraco.functools 4.6.0, jaracoclasses 3.4.0, jeepney 0.9.0, jiter 0.19.0, jmespath.py 1.1.0, jsonschema-specifications 2025.9.1, keyringpython 25.7.0, lark 1.3.1, lark-sqlpp 0.3.1, markdown-it-py 4.3.0, mcp 1.30.0, mdurl 0.1.2, more-itertools 11.2.1, openapi-pydantic 0.6.0, pydantic 2.14.4, pydantic-core 2.50.5, pydantic-settings 2.16.3, PyJWT 2.15.1, python cffi 2.1.1, Python six 1.17.0, python-attrs 26.1.0, python-jsonref 1.1.0, python-jsonschema 4.26.0, PyYAML 6.0.4, RapidFuzz 3.14.7, rapidfuzz 3.9.7, referencing 0.37.0, reo-census 0.2.0, rich-rst 2.2.0, rpds 2026.9.1, Textualize_rich 15.0.0, truststore 0.10.5, typing-inspection 0.4.5, urllib3 2.8.0, uvloop 0.23.0, watchfiles 1.3.0, zipp 4.1.2)
 
 The MIT License
 ===============
