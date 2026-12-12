@@ -19,7 +19,7 @@
 17,couchbase-go-couchbase,v0.1.1,Transitive Dependency,MIT License,PERMISSIVE,NOT_REVIEWED,28cd6692-6f63-4375-82b8-c699bb41e1fa,f5f3aaea-1352-4717-ba8d-f71af8db7644,ad705c59-6893-4980-bdbf-0837f1823cc4
 18,couchbase-gomemcached,v0.3.3,Direct Dependency,MIT License,PERMISSIVE,NOT_REVIEWED,d56f2d33-f6c1-4183-8f79-b98b55cfed9a,e908d658-8f67-47e5-bc98-96cb9a714267,ad705c59-6893-4980-bdbf-0837f1823cc4
 19,couchbase-goutils,v0.3.0,Transitive Dependency,Apache License 2.0,PERMISSIVE,NOT_REVIEWED,4ac8a2b3-4807-4dff-907c-05fc8ffe6d4e,f927374a-c63b-4c55-ac08-42e8a42b3547,7cae335f-1193-421e-92f1-8802b4243e93
-20,couchbase/gocbcore,v10.10.0,Direct Dependency,Apache License 2.0,PERMISSIVE,NOT_REVIEWED,d74b4726-df61-4f98-b160-94352519917b,b30c0339-35f7-45db-9b8c-61f7429a90a9,7cae335f-1193-421e-92f1-8802b4243e93
+20,couchbase/gocbcore,v10.10.1,Direct Dependency,Apache License 2.0,PERMISSIVE,NOT_REVIEWED,d74b4726-df61-4f98-b160-94352519917b,322a3072-c149-46e3-9689-e52dbc85c236,7cae335f-1193-421e-92f1-8802b4243e93
 21,couchbase/goprotostellar,20261005-snapshot-13bdd85c,Transitive Dependency,Apache License 2.0,PERMISSIVE,NOT_REVIEWED,24e0c1ff-0ab0-4a61-824f-4e1e14328d7d,bbb3a2ff-7442-4f89-9a24-41bd1795d143,7cae335f-1193-421e-92f1-8802b4243e93
 22,couchbase/tools-common,cloud/v8.1.4,Transitive Dependency,Unknown License,UNKNOWN,NOT_REVIEWED,431f0b3c-070d-40f0-8f1d-604d56cdb6f9,3d31def0-9cc7-4b9c-8b5f-fe222f791eb6,00000000-0010-0000-0000-000000000000
 23,couchbase/tools-common,fs/v1.0.3,Transitive Dependency,Unknown License,UNKNOWN,NOT_REVIEWED,431f0b3c-070d-40f0-8f1d-604d56cdb6f9,80cd9dab-5d0b-4d4b-95d7-64f86facc684,00000000-0010-0000-0000-000000000000
@@ -51,7 +51,7 @@
 49,go.uber.org/multierr,v1.11.0,Transitive Dependency,MIT License,PERMISSIVE,NOT_REVIEWED,2aea5277-bf2d-4cd6-b47c-dc19ae3ebf1d,9f39e91b-7b6b-4f33-b633-7c5e94d8fefb,ad705c59-6893-4980-bdbf-0837f1823cc4
 50,go.yaml.in/yaml/v2,v2.4.4,Transitive Dependency,Apache License 2.0,PERMISSIVE,NOT_REVIEWED,0f9cced4-b4d5-48ed-9d5e-cbb93c013e11,67500aaa-a39c-4f51-ab5d-bf6ad253ea08,7cae335f-1193-421e-92f1-8802b4243e93
 51,go.yaml.in/yaml/v2,v3.0.5,Transitive Dependency,Apache License 2.0,PERMISSIVE,NOT_REVIEWED,0f9cced4-b4d5-48ed-9d5e-cbb93c013e11,a09b7939-b945-4e9d-8745-30382135d1a6,7cae335f-1193-421e-92f1-8802b4243e93
-52,gocb,v2.13.0,Direct Dependency,Apache License 2.0,PERMISSIVE,NOT_REVIEWED,681d6892-f7b8-4463-ad2f-f46c4c173643,54bb4482-e814-422a-b116-be1e71ea4aab,7cae335f-1193-421e-92f1-8802b4243e93
+52,gocb,v2.13.1,Direct Dependency,Apache License 2.0,PERMISSIVE,NOT_REVIEWED,681d6892-f7b8-4463-ad2f-f46c4c173643,d3aefadd-2e26-412c-90cc-c19fd7e530fe,7cae335f-1193-421e-92f1-8802b4243e93
 53,godebug,v1.1.0,Transitive Dependency,Apache License 2.0,PERMISSIVE,NOT_REVIEWED,ce5cf31e-a962-46f6-a762-f24c5ebe130c,2f24b50d-8fc7-488f-8972-9c6db9d4bac6,7cae335f-1193-421e-92f1-8802b4243e93
 54,golang-snappy-go-dev,v1.0.0,Transitive Dependency,"BSD 3-clause ""New"" or ""Revised"" License",PERMISSIVE,NOT_REVIEWED,b4466511-21ef-4990-bddb-70fdbe9cddc1,6a42c381-3334-4049-bc56-b50d0811b561,3d238144-44e6-450e-b523-3defbdaed9dc
 55,golang.org/x/crypto,v0.60.0,Direct Dependency,"BSD 3-clause ""New"" or ""Revised"" License",PERMISSIVE,NOT_REVIEWED,f70a2589-da78-4d33-bc69-7a92c6b4eb4c,f58f5ac8-3795-4e11-b256-5ae5734f9c75,3d238144-44e6-450e-b523-3defbdaed9dc
@@ -76,10 +76,10 @@
 74,gotest.tools,v3.5.2,Transitive Dependency,Apache License 2.0,PERMISSIVE,NOT_REVIEWED,f9374fc5-bb7b-4f06-b58c-a71a37867f9d,439500b2-6587-4a69-8971-43c353cfbdcc,7cae335f-1193-421e-92f1-8802b4243e93
 75,gotestyourself/gotestsum,1.13.0,Direct Dependency,Apache License 2.0,PERMISSIVE,NOT_REVIEWED,9562cc0e-8baa-41c4-99bd-619bfd615392,fc010777-7184-4509-b370-a0b5e9473c22,7cae335f-1193-421e-92f1-8802b4243e93
 76,goveralls,v0.0.12,Direct Dependency,MIT License,PERMISSIVE,NOT_REVIEWED,914d6bb9-cca2-4764-8f87-fc6e886b4da3,a762711d-b83f-46cc-b6b4-9798c8650416,ad705c59-6893-4980-bdbf-0837f1823cc4
-77,grpc-go,v1.84.0,Transitive Dependency,Apache License 2.0,PERMISSIVE,NOT_REVIEWED,dd4726fa-fe56-484c-95c8-14a2ca3431ad,06acfd93-2cfa-42bd-a55e-67c2fb29e07b,7cae335f-1193-421e-92f1-8802b4243e93
+77,grpc-go,v1.85.0,Transitive Dependency,Apache License 2.0,PERMISSIVE,NOT_REVIEWED,dd4726fa-fe56-484c-95c8-14a2ca3431ad,ba3d4658-0be4-42a8-885c-1c0f9c8044f7,7cae335f-1193-421e-92f1-8802b4243e93
 78,jsoniter-go,v1.1.12,Direct Dependency,MIT License,PERMISSIVE,NOT_REVIEWED,7773904d-6f03-42e5-9ce5-3ef396562e35,09b8a499-cf56-4399-b387-6972c1cfcf44,ad705c59-6893-4980-bdbf-0837f1823cc4
 79,kardianos-service,v1.3.0,Direct Dependency,zlib License,PERMISSIVE,NOT_REVIEWED,7bb8fa01-5a9a-4927-9959-80c9009560c0,ab4e8733-9c3c-4915-9498-a25aff091e5e,7bf4506f-7531-4655-a4bf-e9deb4d2cc8e
-80,klauspost-compress,v1.20.1,Transitive Dependency,"BSD 3-clause ""New"" or ""Revised"" License",PERMISSIVE,NOT_REVIEWED,84c00881-4da6-4b06-b722-1277dc503364,ab1753f1-4722-425d-89bc-e446078bcc5a,3d238144-44e6-450e-b523-3defbdaed9dc
+80,klauspost-compress,v1.20.2,Transitive Dependency,"BSD 3-clause ""New"" or ""Revised"" License",PERMISSIVE,NOT_REVIEWED,84c00881-4da6-4b06-b722-1277dc503364,9a04c1af-8f80-4570-8e4a-238fbfeec85f,3d238144-44e6-450e-b523-3defbdaed9dc
 81,mattn-go-colorable,0.1.13,Transitive Dependency,"(MIT License AND BSD 3-clause ""New"" or ""Revised"" License)",PERMISSIVE,NOT_REVIEWED,e51e4421-2f5c-4406-af01-828f8285538a,02e08057-cb28-41f7-a811-6a90619e0bd7,"3d238144-44e6-450e-b523-3defbdaed9dc,ad705c59-6893-4980-bdbf-0837f1823cc4"
 82,mattn-go-isatty,v0.0.20,Transitive Dependency,MIT License,PERMISSIVE,NOT_REVIEWED,c53535a5-8ae4-41fa-bc0f-bfe6f831e3b1,92f7a5f3-d755-4daa-b306-c61acac27e11,ad705c59-6893-4980-bdbf-0837f1823cc4
 83,mattn-go-sqlite3,v1.14.52,Transitive Dependency,MIT License,PERMISSIVE,NOT_REVIEWED,63e43e1f-20d9-47ce-bc41-e1ba2f1573dc,ae48a25a-6025-4d57-8e7f-8cb4613f4aed,ad705c59-6893-4980-bdbf-0837f1823cc4
