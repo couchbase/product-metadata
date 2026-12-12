@@ -459,9 +459,9 @@ alabaster 1.0.0: https://pypi.python.org/pypi/alabaster : BSD 3-clause "New" or 
 annotated-doc 0.0.5 : MIT License
 annotated-types 0.8.0: https://github.com/annotated-types/annotated-types : MIT License
 ansi-escapes 6.0.0: https://github.com/sindresorhus/ansi-escapes : MIT License
-ansi-styles 3.2.1: https://github.com/chalk/ansi-styles : MIT License
-ansi-styles 6.2.1: https://github.com/chalk/ansi-styles : MIT License
-ansi-styles v4.3.0: https://github.com/chalk/ansi-styles : MIT License
+ansi-styles 3.2.1: https://github.com/sindresorhus/ansi-styles : MIT License
+ansi-styles 6.2.1: https://github.com/sindresorhus/ansi-styles : MIT License
+ansi-styles v4.3.0: https://github.com/sindresorhus/ansi-styles : MIT License
 anyio 4.14.2: https://pypi.org/project/anyio/ : MIT License
 anymatch 3.1.3: https://github.com/es128/anymatch : ISC License
 apache-md5 1.1.8: https://github.com/gevorg/apache-md5 : MIT License
@@ -713,7 +713,6 @@ express-rate-limit 5.5.1: https://github.com/nfriedly/express-rate-limit : MIT L
 expressjs/accepts 1.3.8: https://github.com/expressjs/accepts : MIT License
 expressjs/compressible 2.0.18: https://github.com/expressjs/compressible : MIT License
 expressjs/express 4.22.1: https://expressjs.com : MIT License
-expressjs/mime-types 2.1.35: https://github.com/expressjs/mime-types : MIT License
 extend 3.0.2: https://github.com/justmoon/node-extend : MIT License
 extra-platforms 13.6.0 : Apache License 2.0
 extsprintf 1.3.0: https://github.com/davepacheco/node-extsprintf : MIT License
@@ -827,7 +826,7 @@ Inquirer.js 9.1.4: https://github.com/SBoudrias/Inquirer.js : MIT License
 internmap 1.0.1: https://github.com/mbostock/internmap/ : ISC License
 ipykernel 7.3.0: http://ipython.org : BSD 3-clause "New" or "Revised" License
 IPython 9.16.1: http://ipython.org/ : BSD 3-clause "New" or "Revised" License
-ipython-pygments-lexers 1.1.1: https://pypi.org/project/ipython-pygments-lexers/ : BSD 3-clause "New" or "Revised" License
+ipython-pygments-lexers 1.1.1 : BSD 3-clause "New" or "Revised" License
 ipywidgets 5.0.12: https://ipywidgets.readthedocs.io : BSD 3-clause "New" or "Revised" License
 ipywidgets 6.0.11: https://ipywidgets.readthedocs.io : BSD 3-clause "New" or "Revised" License
 ipywidgets 8.1.8: http://ipython.org : BSD 3-clause "New" or "Revised" License
@@ -874,6 +873,7 @@ JSHTTP's negotiator 0.6.3: https://www.npmjs.com/package/negotiator : MIT Licens
 JSHTTP's negotiator 0.6.4: https://www.npmjs.com/package/negotiator : MIT License
 jshttp/content-type 1.0.5: https://github.com/jshttp/content-type : MIT License
 jshttp/fresh 0.5.2: https://github.com/jshttp/fresh : MIT License
+jshttp/mime-types 2.1.35: https://github.com/jshttp/mime-types : MIT License
 jsocol's bleach 6.4.0: http://github.com/jsocol/bleach : Apache License 2.0
 json-buffer 3.0.1: https://github.com/dominictarr/json-buffer : MIT License
 JSON-Patch 3.1.1: https://github.com/Starcounter-Jack/JSON-Patch : MIT License
@@ -11529,7 +11529,7 @@ THE SOFTWARE
 ---
 
 MIT License
-(expressjs/accepts 1.3.8, expressjs/mime-types 2.1.35)
+(expressjs/accepts 1.3.8, jshttp/mime-types 2.1.35)
 
 (The MIT License)
 
