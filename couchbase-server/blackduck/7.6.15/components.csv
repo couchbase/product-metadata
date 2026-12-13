@@ -320,7 +320,7 @@
 318,JSON for Modern Cpp,3.11.2,Manually Added,MIT License,PERMISSIVE,NOT_REVIEWED,7355d1e8-3e81-447c-a726-fa23a3541ac2,82589e73-67ca-4a69-8664-86b741bb433d,ad705c59-6893-4980-bdbf-0837f1823cc4
 319,JSpecify annotations,1.0.0,Direct Dependency,Apache License 2.0,PERMISSIVE,NOT_REVIEWED,7e7f9b3b-83a6-4496-8182-b45538f9d5a8,49a188b8-b059-404b-9cab-b27b48e65f06,7cae335f-1193-421e-92f1-8802b4243e93
 320,Jackson 2 extensions to the Google HTTP Client Library for Java.,2.2.0,Manually Added,Apache License 2.0,PERMISSIVE,NOT_REVIEWED,46122256-f4a9-45c9-a091-8ccee2262276,058c1f54-01e7-4990-9927-c3bef0df37af,7cae335f-1193-421e-92f1-8802b4243e93
-321,Jackson-Datatype-JSR310,2.23.0,Direct Dependency,Apache License 2.0,PERMISSIVE,NOT_REVIEWED,69a1f40e-2423-412c-98e3-869fa0919e37,7b10395c-9c58-4b02-b32c-b9bae4f7c3d1,7cae335f-1193-421e-92f1-8802b4243e93
+321,Jackson-Datatype-JSR310,2.23.0,Manually Added,Apache License 2.0,PERMISSIVE,NOT_REVIEWED,69a1f40e-2423-412c-98e3-869fa0919e37,7b10395c-9c58-4b02-b32c-b9bae4f7c3d1,7cae335f-1193-421e-92f1-8802b4243e93
 322,Jackson-module-Afterburner,2.21.9,Direct Dependency,Apache License 2.0,PERMISSIVE,NOT_REVIEWED,eea33624-c4cb-4c71-8ef7-767642d1d611,8620c836-49fc-476d-b626-4b89effa9eef,7cae335f-1193-421e-92f1-8802b4243e93
 323,Jakarta Activation API,1.2.1,Direct Dependency,"BSD 3-clause ""New"" or ""Revised"" License",PERMISSIVE,NOT_REVIEWED,fcc6905e-b4c4-4e41-ae1e-0ed870ba706b,f3146f1e-1432-41c7-9bb9-9c82375cec5c,3d238144-44e6-450e-b523-3defbdaed9dc
 324,Java Native Access (JNA),5.19.1,Direct Dependency,(GNU Lesser General Public License v2.1 or later OR Apache License 2.0),"PERMISSIVE,WEAK_RECIPROCAL",NOT_REVIEWED,7e64c5f7-ceb0-4a7c-85e7-d9c840b5ee6e,78b8261c-65f4-4ecc-a51c-e91df7672630,"7cae335f-1193-421e-92f1-8802b4243e93,cff110eb-f85c-445c-9d3b-00a04b7f4cf0"
@@ -1042,8 +1042,8 @@
 1040,jQuery,3.7.1,Direct Dependency,MIT License,PERMISSIVE,NOT_REVIEWED,286bed55-3d70-4402-b41f-efbec8daf3b6,7566661d-5a0d-4b21-9f57-5fa8912e3e9f,ad705c59-6893-4980-bdbf-0837f1823cc4
 1041,jackson-core,1.9.14-atlassian-6,Direct Dependency,(GNU Lesser General Public License v2.1 or later OR Apache License 2.0),"PERMISSIVE,WEAK_RECIPROCAL",NOT_REVIEWED,4c08d575-40e5-4778-acd6-b76230f3a895,8176df46-d301-4cb9-a771-0aa5a80d32ba,"7cae335f-1193-421e-92f1-8802b4243e93,cff110eb-f85c-445c-9d3b-00a04b7f4cf0"
 1042,jackson-core,2.21.9,Direct Dependency,Apache License 2.0,PERMISSIVE,NOT_REVIEWED,4c08d575-40e5-4778-acd6-b76230f3a895,41428c73-4282-4c19-b0f8-b3d86556fe41,7cae335f-1193-421e-92f1-8802b4243e93
-1043,jackson-core,2.23.0,Direct Dependency,Apache License 2.0,PERMISSIVE,NOT_REVIEWED,4c08d575-40e5-4778-acd6-b76230f3a895,1a54f6e4-1925-4309-952d-3f98927bda58,7cae335f-1193-421e-92f1-8802b4243e93
-1044,jackson-dataformat-xml,2.23.0,Direct Dependency,Apache License 2.0,PERMISSIVE,NOT_REVIEWED,cf1cb7a7-c423-49fe-8089-d6be5f6f68c9,6332bf5c-6cf2-44b6-b9b4-d1f329211ad1,7cae335f-1193-421e-92f1-8802b4243e93
+1043,jackson-core,2.23.0,Manually Added,Apache License 2.0,PERMISSIVE,NOT_REVIEWED,4c08d575-40e5-4778-acd6-b76230f3a895,1a54f6e4-1925-4309-952d-3f98927bda58,7cae335f-1193-421e-92f1-8802b4243e93
+1044,jackson-dataformat-xml,2.23.0,Manually Added,Apache License 2.0,PERMISSIVE,NOT_REVIEWED,cf1cb7a7-c423-49fe-8089-d6be5f6f68c9,6332bf5c-6cf2-44b6-b9b4-d1f329211ad1,7cae335f-1193-421e-92f1-8802b4243e93
 1045,jake,10.8.5,Transitive Dependency,Apache License 2.0,PERMISSIVE,NOT_REVIEWED,213c6ce1-fd64-42e3-aea5-97510ebd2cdc,17c86258-8045-4111-afde-53f5400815c2,7cae335f-1193-421e-92f1-8802b4243e93
 1046,jbcrypt,0.4,Direct Dependency,ISC License,PERMISSIVE,NOT_REVIEWED,0e605e55-53f9-475e-8b41-ea157d93ebd2,397e90b8-134b-42bb-a0f5-19e0675ab52d,14b0b50b-acd2-4fc8-ac65-3b15f9e58260
 1047,jemalloc,5.2.1,Manually Added,"BSD 2-clause ""Simplified"" License",PERMISSIVE,NOT_REVIEWED,2504dce9-b1c9-4037-9b03-8a222d9a1570,97f943a4-ce54-4be8-a057-0dc21278248c,cc875133-df38-4806-9921-473e0ef01a87
@@ -2601,8 +2601,8 @@
 2599,jackson-annotations,2.21,Direct Dependency,Apache License 2.0,PERMISSIVE,NOT_REVIEWED,d5b90213-52f8-4429-b3c7-ed582af929d2,3fe8426d-3814-4d68-b9f0-e24ff4e3a0be,7cae335f-1193-421e-92f1-8802b4243e93
 2600,jackson-annotations,2.23,Direct Dependency,Apache License 2.0,PERMISSIVE,NOT_REVIEWED,d5b90213-52f8-4429-b3c7-ed582af929d2,5e30f0fc-1245-4108-a7a6-769abe018ddc,7cae335f-1193-421e-92f1-8802b4243e93
 2601,jackson-databind,2.21.9,Direct Dependency,Apache License 2.0,PERMISSIVE,NOT_REVIEWED,ce7ad18a-6e02-4565-a51c-4fc2c5bc7c47,8d75f96d-f6c7-4931-9cb1-66c34ee01e6e,7cae335f-1193-421e-92f1-8802b4243e93
-2602,jackson-databind,2.23.0,Direct Dependency,Apache License 2.0,PERMISSIVE,NOT_REVIEWED,ce7ad18a-6e02-4565-a51c-4fc2c5bc7c47,ab430978-c2ea-48a4-9d9a-1d8a17307251,7cae335f-1193-421e-92f1-8802b4243e93
-2603,jackson-dataformat-binary,2.23.0,Direct Dependency,Apache License 2.0,PERMISSIVE,NOT_REVIEWED,d216126e-9670-4663-9027-49bc98e24754,86d5b86a-9c49-4113-957c-23ee1c08731c,7cae335f-1193-421e-92f1-8802b4243e93
+2602,jackson-databind,2.23.0,Manually Added,Apache License 2.0,PERMISSIVE,NOT_REVIEWED,ce7ad18a-6e02-4565-a51c-4fc2c5bc7c47,ab430978-c2ea-48a4-9d9a-1d8a17307251,7cae335f-1193-421e-92f1-8802b4243e93
+2603,jackson-dataformat-binary,2.23.0,Manually Added,Apache License 2.0,PERMISSIVE,NOT_REVIEWED,d216126e-9670-4663-9027-49bc98e24754,86d5b86a-9c49-4113-957c-23ee1c08731c,7cae335f-1193-421e-92f1-8802b4243e93
 2604,jarcoal/httpmock,v1.3.1,Transitive Dependency,MIT License,PERMISSIVE,NOT_REVIEWED,0c7e10a7-7060-4813-a4a3-5e6a3853c8b3,74e5c44b-55d7-4c26-826a-5ba9a64baffa,ad705c59-6893-4980-bdbf-0837f1823cc4
 2605,javax.annotation API,1.3.2,Direct Dependency,(GNU General Public License v2.0 w/Classpath exception OR Common Development and Distribution License 1.1),"WEAK_RECIPROCAL,RECIPROCAL",REVIEWED,917f4125-99a8-47f1-aeb7-202cc0dfb4f3,12ac545f-b06c-44c8-add4-e7f5098dd069,"dd002c7d-e70a-479f-8af4-798e1b2bbd2d,9b7eb3ce-d64b-4e3e-a6b7-55d4dc798e68"
 2606,jefflau/jest-fetch-mock,3.0.3,Direct Dependency,MIT License,PERMISSIVE,NOT_REVIEWED,8ca045cb-b2b7-4f40-b6d7-c2a6af408304,4ce88fbd-8bcb-4087-b416-37d2f4d8f8df,ad705c59-6893-4980-bdbf-0837f1823cc4
