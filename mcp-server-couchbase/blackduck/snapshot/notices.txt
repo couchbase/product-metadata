@@ -34,11 +34,11 @@ griffelib 2.4.1 : ISC License
 grpc 1.86.0: https://github.com/grpc/grpc : 
 h11 0.16.0: https://github.com/njsmith/h11 : MIT License
 httpcore 1.0.9: https://github.com/encode/httpcore : BSD 3-clause "New" or "Revised" License
-httpcore2 2.17.0 : 
+httpcore2 2.17.0 : BSD 3-clause "New" or "Revised" License
 httptools 0.9.0 : MIT License
 httpx 0.29.0: https://www.python-httpx.org/ : BSD 3-clause "New" or "Revised" License
 httpx-sse 0.4.3: https://pypi.org/project/httpx-sse/ : MIT License
-httpx2 2.17.0 : 
+httpx2 2.17.0 : BSD 3-clause "New" or "Revised" License
 httpx2-jsfetch 1.0: https://pypi.org/project/httpx2-jsfetch/ : BSD 3-clause "New" or "Revised" License
 idna 3.20: https://github.com/kjd/idna : BSD 3-clause "New" or "Revised" License
 ijson 3.6.0: http://pypi.python.org/pypi/ijson/ : (ISC License AND BSD 3-clause "New" or "Revised" License)
@@ -66,7 +66,7 @@ openapi-pydantic 0.6.0: https://github.com/mike-oakley/openapi-pydantic : MIT Li
 opentelemetry-python 1.45.3: https://opentelemetry.io : 
 Packaging 26.4: https://github.com/pypa/packaging : (BSD 2-clause "Simplified" License OR Apache License 2.0)
 pathable 0.6.0: https://github.com/p1c2u/pathable : Apache License 2.0
-platformdirs 4.14.9: https://platformdirs.readthedocs.io : 
+platformdirs 4.14.9: https://platformdirs.readthedocs.io : MIT License
 py-key-value-aio 0.4.6: https://pypi.org/project/py-key-value-aio/ : Apache License 2.0
 pyca/cryptography 51.0.0: https://github.com/pyca/cryptography : (Apache License 2.0 AND BSD 3-clause "New" or "Revised" License)
 pycparser 3.12: https://github.com/eliben/pycparser : BSD 3-clause "New" or "Revised" License
@@ -330,7 +330,7 @@ DAMAGE.
 ---
 
 BSD 3-clause "New" or "Revised" License
-(Authlib 1.9.10, Click - Python Command Line Utility 8.5.1, httpcore 1.0.9, httpx 0.29.0, httpx2-jsfetch 1.0, idna 3.20, ijson 3.6.0, joserfc 1.8.0, openai 3.62.2, pyca/cryptography 51.0.0, pycparser 3.12, pyperclip 1.11.0, python-dateutil 2.9.0.post0, python-dotenv 1.2.4, python-protobuf 7.36.2, pywin32-ctypes 0.2.3, SecretStorage 3.5.0, sse-starlette 3.7.1, Starlette 1.10.0, websockets 17.4)
+(Authlib 1.9.10, Click - Python Command Line Utility 8.5.1, httpcore 1.0.9, httpcore2 2.17.0, httpx 0.29.0, httpx2 2.17.0, httpx2-jsfetch 1.0, idna 3.20, ijson 3.6.0, joserfc 1.8.0, openai 3.62.2, pyca/cryptography 51.0.0, pycparser 3.12, pyperclip 1.11.0, python-dateutil 2.9.0.post0, python-dotenv 1.2.4, python-protobuf 7.36.2, pywin32-ctypes 0.2.3, SecretStorage 3.5.0, sse-starlette 3.7.1, Starlette 1.10.0, websockets 17.4)
 
 Copyright (c) <YEAR>, <OWNER>
 All rights reserved.
@@ -386,7 +386,7 @@ THIS SOFTWARE.
 ---
 
 MIT License
-(annotated-types 0.8.0, anyio 4.16.0, backports.tarfile 1.2.0, beartype 0.23.1, cachetools 8.0.5, docstring-parser 0.18.0, exceptiongroup 1.3.2, h11 0.16.0, httptools 0.9.0, httpx-sse 0.4.3, jaraco.context 6.1.2, jaraco.functools 4.6.0, jaracoclasses 3.4.0, jeepney 0.9.0, jiter 0.19.0, jmespath.py 1.1.0, jsonschema-specifications 2025.9.1, keyringpython 25.7.0, lark 1.3.1, lark-sqlpp 0.3.1, markdown-it-py 4.3.0, mcp 1.30.0, mdurl 0.1.2, more-itertools 11.2.1, openapi-pydantic 0.6.0, pydantic 2.14.4, pydantic-core 2.50.5, pydantic-settings 2.16.3, PyJWT 2.15.1, python cffi 2.1.1, Python six 1.17.0, python-attrs 26.1.0, python-jsonref 1.1.0, python-jsonschema 4.26.0, PyYAML 6.0.4, RapidFuzz 3.14.7, rapidfuzz 3.9.7, referencing 0.37.0, reo-census 0.2.0, rich-rst 2.2.0, rpds 2026.9.1, Textualize_rich 15.0.0, truststore 0.10.5, typing-inspection 0.4.5, urllib3 2.8.0, uvloop 0.23.0, watchfiles 1.3.0, zipp 4.1.2)
+(annotated-types 0.8.0, anyio 4.16.0, backports.tarfile 1.2.0, beartype 0.23.1, cachetools 8.0.5, docstring-parser 0.18.0, exceptiongroup 1.3.2, h11 0.16.0, httptools 0.9.0, httpx-sse 0.4.3, jaraco.context 6.1.2, jaraco.functools 4.6.0, jaracoclasses 3.4.0, jeepney 0.9.0, jiter 0.19.0, jmespath.py 1.1.0, jsonschema-specifications 2025.9.1, keyringpython 25.7.0, lark 1.3.1, lark-sqlpp 0.3.1, markdown-it-py 4.3.0, mcp 1.30.0, mdurl 0.1.2, more-itertools 11.2.1, openapi-pydantic 0.6.0, platformdirs 4.14.9, pydantic 2.14.4, pydantic-core 2.50.5, pydantic-settings 2.16.3, PyJWT 2.15.1, python cffi 2.1.1, Python six 1.17.0, python-attrs 26.1.0, python-jsonref 1.1.0, python-jsonschema 4.26.0, PyYAML 6.0.4, RapidFuzz 3.14.7, rapidfuzz 3.9.7, referencing 0.37.0, reo-census 0.2.0, rich-rst 2.2.0, rpds 2026.9.1, Textualize_rich 15.0.0, truststore 0.10.5, typing-inspection 0.4.5, urllib3 2.8.0, uvloop 0.23.0, watchfiles 1.3.0, zipp 4.1.2)
 
 The MIT License
 ===============
