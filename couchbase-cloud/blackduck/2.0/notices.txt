@@ -3343,6 +3343,9 @@ AWS SDK for Go v1.55.8 github:aws/aws-sdk-go:v1.55.8: http://aws.amazon.com/sdk-
 	N/A
 aws-lambda-go v1.55.1 github:aws/aws-lambda-go:v1.55.1: https://github.com/aws/aws-lambda-go
 	No Copyrights found
+aws-sign 0.7.0 npmjs:aws-sign2/0.7.0: https://github.com/request/aws-sign
+	Copyright 2010 LearnBoost <dev@learnboost.com>
+
 aws/aws-sdk-go-v2 internal/ini/v1.8.0 github:aws/aws-sdk-go-v2:internal/ini/v1.8.0: http://github.com/aws/aws-sdk-go-v2/
 	(C)
 	Copyright (c) 2009 The Go Authors. All rights reserved.
@@ -4199,13 +4202,13 @@ Azure/azure-sdk-for-go v2.2.0-beta github:Azure/azure-sdk-for-go:v2.2.0-beta: ht
 	cnt := randContainer()
 
 	c.Assert(cli.CreateContainer(cnt, ContainerAccessTypePrivate), chk.IsNil)
-	defer cli.DeleteContainer(cnt)
+	defer cli.deleteContainer(cnt)
 
 	(c)
 	cnt := randContainer()
 
 	c.Assert(cli.CreateContainer(cnt, ContainerAccessTypePrivate), chk.IsNil)
-	defer cli.deleteContainer(cnt)
+	defer cli.DeleteContainer(cnt)
 
 	(c)
 	defer cli.DeleteContainer(cnt)
@@ -5166,11 +5169,11 @@ Additional functionality
 
 	Copyright (c) Marak Squires
 
-Additional functionality
+Additional Functionality
 
 	Copyright (c) Marak Squires
 
-Additional Functionality
+Additional functionality
 
 	Copyright (c) Sindre Sorhus <sindresorhus@gmail.com> (sindresorhus.com)
 
@@ -6402,8 +6405,8 @@ DataDog/dd-trace-go v2.3.0 github:datadog/dd-trace-go:v2.3.0: https://docs.datad
 	Copyright 2015 gRPC authors.
 	Copyright 2016 Datadog, Inc.
 	Copyright 2016-2017 The OpenTracing Authors
-	Copyright 2016-Present Datadog, Inc.
 	Copyright 2016-present Datadog, Inc.
+	Copyright 2016-Present Datadog, Inc.
 	Copyright 2021 Datadog, Inc.
 	Copyright 2022 Datadog, Inc.
 	Copyright 2022-present Datadog, Inc.
@@ -6423,8 +6426,8 @@ DataDog/dd-trace-go v2.9.1 github:datadog/dd-trace-go:v2.9.1: https://docs.datad
 	Copyright 2015 gRPC authors.
 	Copyright 2016 Datadog, Inc.
 	Copyright 2016-2017 The OpenTracing Authors
-	Copyright 2016-present Datadog, Inc.
 	Copyright 2016-Present Datadog, Inc.
+	Copyright 2016-present Datadog, Inc.
 	Copyright 2019, OpenTelemetry Authors
 	Copyright 2021 Datadog, Inc.
 	Copyright 2022 Datadog, Inc.
@@ -6822,8 +6825,8 @@ decred-dcrd dcrec/secp256k1/v4.4.0 github:decred/dcrd:dcrec/secp256k1/v4.4.0: ht
 	Copyright (c) 2020-2021 The Decred developers
 	Copyright (c) 2020-2022 The Decred developers
 	Copyright (c) 2020-2023 The Decred developers
-	Copyright (c) 2020-2024 The decred developers
 	Copyright (c) 2020-2024 The Decred developers
+	Copyright (c) 2020-2024 The decred developers
 	Copyright (c) 2021 The Decred developers
 	Copyright (c) 2021-2022 The Decred developers
 	Copyright (c) 2021-2023 The Decred developers
@@ -10257,8 +10260,8 @@ golang/appengine v1.6.8 github:golang/appengine:v1.6.8: http://google.golang.org
 	Copyright 2013 Google Inc. All rights reserved.
 	Copyright 2014 Google Inc. All rights reserved.
 	Copyright 2015 Google Inc. All rights reserved.
-	Copyright 2016 Google Inc. All Rights Reserved.
 	Copyright 2016 Google Inc. All rights reserved.
+	Copyright 2016 Google Inc. All Rights Reserved.
 	Copyright 2018 Google LLC. All rights reserved.
 	Copyright 2019 Google Inc. All Rights Reserved.
 	Copyright 2019 Google Inc. All rights reserved.
@@ -14917,9 +14920,6 @@ Microsofttslib 2.9.1 npmjs:tslib/2.9.1: http://github.com/Microsoft/tslib/
 	No Copyrights found
 miekg/dns v1.1.73 github:miekg/dns:v1.1.73: https://github.com/miekg/dns
 	No Copyrights found
-mikeal/aws-sign 0.7.0 npmjs:aws-sign2/0.7.0: https://github.com/mikeal/aws-sign
-	Copyright 2010 LearnBoost <dev@learnboost.com>
-
 mime 1.6.0 npmjs:mime/1.6.0: https://github.com/broofa/node-mime
 	Copyright (c) 2010 Benjamin Thomas, Robert Kieffer
 
@@ -18269,6 +18269,13 @@ quickselect 3.0.0 npmjs:quickselect/3.0.0: https://github.com/mourner/quickselec
 	Copyright (c) 2024, Vladimir Agafonkin
 quote-unquote 1.0.0 npmjs:quote-unquote/1.0.0: https://github.com/dominictarr/quote-unquote
 	Copyright (c) 2015 Dominic Tarr
+rackt/react-router 7.15.0 npmjs:react-router/7.15.0: https://github.com/reacttraining/react-router
+	Copyright (c) React Training LLC 2015-2019
+	Copyright (c) Remix Software Inc.
+	Copyright (c) Remix Software Inc. 2020-2021
+	Copyright (c) Shopify Inc. 2022-2023
+rackt/react-router 7.18.2 npmjs:react-router/7.18.2: https://github.com/reacttraining/react-router
+	No Copyrights found
 radash 12.1.1 npmjs:radash/12.1.1: https://github.com/rayepps/radash#readme
 	Copyright (c) 2022 radash
 radix-ui 1.4.3 npmjs:radix-ui/1.4.3: https://radix-ui.com/primitives
@@ -18807,13 +18814,6 @@ ReactiveX RxJS 7.8.1 npmjs:rxjs/7.8.1: https://rxjs.dev/
 	Copyright (c) Microsoft Corporation.
 	N/A
 reactredux 9.3.1 npmjs:react-redux/9.3.1: https://react-redux.js.org
-	No Copyrights found
-reacttraining/react-router 7.15.0 npmjs:react-router/7.15.0: https://github.com/rackt/react-router
-	Copyright (c) React Training LLC 2015-2019
-	Copyright (c) Remix Software Inc.
-	Copyright (c) Remix Software Inc. 2020-2021
-	Copyright (c) Shopify Inc. 2022-2023
-reacttraining/react-router 7.18.2 npmjs:react-router/7.18.2: https://github.com/rackt/react-router
 	No Copyrights found
 read-cache 1.0.0 npmjs:read-cache/1.0.0: https://github.com/TrySound/read-cache#readme
 	Copyright 2016 Bogdan Chadkin <trysound@yandex.ru>
