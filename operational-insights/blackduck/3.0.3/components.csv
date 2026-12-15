@@ -356,7 +356,7 @@
 354,OpenCensus,0.31.1,Direct Dependency,Apache License 2.0,PERMISSIVE,NOT_REVIEWED,c8e4da14-a9e0-41ec-aa33-c772f83937aa,52f16f00-5dd5-4b66-9ae0-229a1a61f11e,7cae335f-1193-421e-92f1-8802b4243e93
 355,OpenCensus,0.31.1,Direct Dependency,Apache License 2.0,PERMISSIVE,NOT_REVIEWED,3a13183f-88db-4c07-bc73-e705124fac06,7597efe8-6533-46dd-bac0-3f63168f229c,7cae335f-1193-421e-92f1-8802b4243e93
 356,OpenCensus,0.31.1,Direct Dependency,Apache License 2.0,PERMISSIVE,NOT_REVIEWED,8ce12de4-e840-474d-813b-e98c5e7b8cb1,38771fa1-566a-4263-a5e9-8948ef6ebac7,7cae335f-1193-421e-92f1-8802b4243e93
-357,OpenJDK,jdk-25.0.5.1-ga,Manually Added,GNU General Public License v2.0 only,RECIPROCAL,NOT_REVIEWED,324fb534-b708-4c94-95d0-25335b546471,15dee32f-e77a-4c54-829a-4e426c4f17b9,0289ba34-8fe7-41db-82e0-49c28b9c2414
+357,OpenJDK,jdk-25.0.5.1-ga,Manually Added,GNU General Public License v2.0 only,RECIPROCAL,REVIEWED,324fb534-b708-4c94-95d0-25335b546471,15dee32f-e77a-4c54-829a-4e426c4f17b9,0289ba34-8fe7-41db-82e0-49c28b9c2414
 358,OpenSSL,3.5.9,Manually Added,Apache License 2.0,PERMISSIVE,NOT_REVIEWED,cd7c0bf1-7757-4ce9-bcc0-46332273dc27,4a24bc88-c1f8-41ee-b712-3e1c51db4989,7cae335f-1193-421e-92f1-8802b4243e93
 359,OpenTelemetry,1.68.0,Direct Dependency,Apache License 2.0,PERMISSIVE,NOT_REVIEWED,36fc993c-49f2-4758-83e1-78346922d243,d4396574-0b71-418e-8490-76f7e85b122c,7cae335f-1193-421e-92f1-8802b4243e93
 360,OpenTelemetry Java - io.opentelemetry:opentelemetry-sdk-metrics,1.68.0,Direct Dependency,Apache License 2.0,PERMISSIVE,NOT_REVIEWED,7905cd03-8d30-42ac-9f4d-ab87161c8378,a16d63aa-953b-44ce-98ad-71b53c1cb0ee,7cae335f-1193-421e-92f1-8802b4243e93
@@ -940,7 +940,7 @@
 938,language-tags,1.0.5,Transitive Dependency,MIT License,PERMISSIVE,NOT_REVIEWED,4d9f7140-e624-449f-9158-280661c680ac,bbf5181d-5bb2-405c-987d-0c5ca318173c,ad705c59-6893-4980-bdbf-0837f1823cc4
 939,launch-editor,2.10.0,Transitive Dependency,MIT License,PERMISSIVE,NOT_REVIEWED,863ce72d-a1e1-491c-9ae8-412b3ac4f9a7,f9562743-de5c-4e12-9804-1d277a75d990,ad705c59-6893-4980-bdbf-0837f1823cc4
 940,lib/pq,v1.12.0,Transitive Dependency,MIT License,PERMISSIVE,NOT_REVIEWED,4af0a345-7c20-4993-804c-e546946f1c0b,88d4b7ea-4f2d-4814-8927-a2901ac6fcc4,ad705c59-6893-4980-bdbf-0837f1823cc4
-941,libgcc,13.2.0,Manually Added,"BSD 3-clause ""New"" or ""Revised"" License",PERMISSIVE,NOT_REVIEWED,e12b8d28-cc06-4ffe-9393-21982b677571,9fc60e6f-112c-47d5-9715-2c7df6805857,3d238144-44e6-450e-b523-3defbdaed9dc
+941,libgcc,13.2.0,Manually Added,"BSD 3-clause ""New"" or ""Revised"" License",PERMISSIVE,REVIEWED,e12b8d28-cc06-4ffe-9393-21982b677571,9fc60e6f-112c-47d5-9715-2c7df6805857,3d238144-44e6-450e-b523-3defbdaed9dc
 942,liburing,0.6,Manually Added,MIT License,PERMISSIVE,NOT_REVIEWED,b37c3c42-04f2-4ac7-b52c-dc98252e0875,6d17962e-df36-42bd-8bee-2c246371788c,ad705c59-6893-4980-bdbf-0837f1823cc4
 943,libuv,1.20.3,Manually Added,"(MIT License AND ISC License AND BSD 3-clause ""New"" or ""Revised"" License)",PERMISSIVE,NOT_REVIEWED,ecefe33e-be8d-47b7-b02a-ee0cfe7ab2f2,32941257-9dcd-4e23-9558-62996e879aa6,"3d238144-44e6-450e-b523-3defbdaed9dc,ad705c59-6893-4980-bdbf-0837f1823cc4,14b0b50b-acd2-4fc8-ac65-3b15f9e58260"
 944,lightstep/lightstep-tracer-common,20190605-snapshot-bc2310a0,Direct Dependency,MIT License,PERMISSIVE,NOT_REVIEWED,d265c37d-e401-43e0-bfa9-44b4a84b68c7,86c46325-3bf2-4d82-a053-17a52494cfa6,ad705c59-6893-4980-bdbf-0837f1823cc4
@@ -1643,7 +1643,7 @@
 1641,Esprima,4.0.1,Transitive Dependency,"BSD 2-clause ""Simplified"" License",PERMISSIVE,NOT_REVIEWED,930ff051-071e-42df-8486-a96100d2f071,2f9f8b70-2b26-430d-85c1-1d9fac0338b2,cc875133-df38-4806-9921-473e0ef01a87
 1642,Flogger System Backend,0.7.1,Direct Dependency,Apache License 2.0,PERMISSIVE,NOT_REVIEWED,484ba09e-2c27-41be-979c-feec2871f77b,519e7e61-dfaa-4188-a61f-0103a1aa362f,7cae335f-1193-421e-92f1-8802b4243e93
 1643,GAX (Google Api eXtensions),2.91.0,Direct Dependency,"BSD 3-clause ""New"" or ""Revised"" License",PERMISSIVE,NOT_REVIEWED,4570c08f-13cc-4e18-822e-d824c2958f7d,a3c6bd82-e53e-4a70-846a-e4d48f0b4dd2,3d238144-44e6-450e-b523-3defbdaed9dc
-1644,GNU Objective-C++ Compiler,13.2.0,Manually Added,GNU General Public License v3.0 w/GCC Runtime Library exception,RECIPROCAL,NOT_REVIEWED,044f7df2-dcec-4354-b11c-b8c5798f2fa1,58cbd2b5-a003-49fd-ada9-d2cbbb767d15,3a5d4424-557d-49fa-9416-71c06026fe07
+1644,GNU Objective-C++ Compiler,13.2.0,Manually Added,GNU General Public License v3.0 w/GCC Runtime Library exception,RECIPROCAL,REVIEWED,044f7df2-dcec-4354-b11c-b8c5798f2fa1,58cbd2b5-a003-49fd-ada9-d2cbbb767d15,3a5d4424-557d-49fa-9416-71c06026fe07
 1645,Go Testify,v1.10.0,Direct Dependency,MIT License,PERMISSIVE,NOT_REVIEWED,5271cd46-d193-4af5-b2c2-50a07751f580,a38ebf4c-4f3a-43eb-97db-bc15d0a76224,ad705c59-6893-4980-bdbf-0837f1823cc4
 1646,Go Testify,v1.11.1,Transitive Dependency,MIT License,PERMISSIVE,NOT_REVIEWED,5271cd46-d193-4af5-b2c2-50a07751f580,c42f85e0-6129-469d-9469-b152982010c2,ad705c59-6893-4980-bdbf-0837f1823cc4
 1647,Go Testify,v1.12.1,Transitive Dependency,MIT License,PERMISSIVE,NOT_REVIEWED,5271cd46-d193-4af5-b2c2-50a07751f580,4915ba1e-2878-407e-a8c5-3fe19d0e7686,ad705c59-6893-4980-bdbf-0837f1823cc4
@@ -2337,7 +2337,7 @@
 2335,levn,0.4.1,Transitive Dependency,MIT License,PERMISSIVE,NOT_REVIEWED,15e06d30-55ae-461a-adaa-a1bfb6c7c02d,66a91287-3069-4b7c-af2f-304e01f25c81,ad705c59-6893-4980-bdbf-0837f1823cc4
 2336,libevent,2.1.13,Manually Added,"BSD 3-clause ""New"" or ""Revised"" License",PERMISSIVE,NOT_REVIEWED,3164e153-3508-415c-af53-443dea356811,ba1dba33-2c37-4c76-9162-02de551f2de6,3d238144-44e6-450e-b523-3defbdaed9dc
 2337,libicu,71.1,Manually Added,(MIT License AND Public Domain AND Unicode Character Database Terms Of Use),PERMISSIVE,NOT_REVIEWED,a7441c50-9be3-493b-82ed-19666236acef,8c226365-ab65-43f9-943a-2c52ec080b58,"d26bcb7d-5bc8-4f05-8942-a3a42728a2e4,ad705c59-6893-4980-bdbf-0837f1823cc4,92b7564a-4a43-4679-83cf-89261e16de72"
-2338,libnuma1,2.0.11,Manually Added,(GNU Lesser General Public License v2.1 or later OR GNU General Public License v2.0 or later),"WEAK_RECIPROCAL,RECIPROCAL",NOT_REVIEWED,fe3e8b96-6c8e-411f-991f-697ecfed5605,3ad40a1f-6637-474f-a6b0-3f57f1549dc0,"39692bc6-4d1c-4466-a02c-fa6f21170587,cff110eb-f85c-445c-9d3b-00a04b7f4cf0"
+2338,libnuma1,2.0.11,Manually Added,(GNU Lesser General Public License v2.1 or later OR GNU General Public License v2.0 or later),"WEAK_RECIPROCAL,RECIPROCAL",REVIEWED,fe3e8b96-6c8e-411f-991f-697ecfed5605,3ad40a1f-6637-474f-a6b0-3f57f1549dc0,"39692bc6-4d1c-4466-a02c-fa6f21170587,cff110eb-f85c-445c-9d3b-00a04b7f4cf0"
 2339,libsodium,1.0.21,Manually Added,ISC License,PERMISSIVE,NOT_REVIEWED,ef66948e-fcea-4a1a-8936-bb64c3866ec3,7b07de20-5d9e-4378-b784-5a1728aecb0f,14b0b50b-acd2-4fc8-ac65-3b15f9e58260
 2340,lightstep/lightstep-tracer-go,v0.18.1,Direct Dependency,MIT License,PERMISSIVE,NOT_REVIEWED,8e4e4cef-2954-4bc5-9bbd-45f95c154baf,8fe6449e-972f-423d-9719-6734bdd2489a,ad705c59-6893-4980-bdbf-0837f1823cc4
 2341,lilconfig,2.0.6,Transitive Dependency,MIT License,PERMISSIVE,NOT_REVIEWED,9b3dc627-6cdb-4c0e-8ba6-85aba256d95d,a0871940-ebcb-4e88-bdd5-9dd044e5c86d,ad705c59-6893-4980-bdbf-0837f1823cc4
