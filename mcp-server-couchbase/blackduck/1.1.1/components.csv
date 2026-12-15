@@ -25,20 +25,20 @@
 23,cyclopts,5.6.0,Transitive Dependency,Unknown License,UNKNOWN,NOT_REVIEWED,807981b0-7027-4280-93eb-fa79fb0d4c13,e92a9e96-6751-4196-a1da-ef13e63b8e3c,00000000-0010-0000-0000-000000000000
 24,dnspython,2.9.2,Transitive Dependency,ISC License,PERMISSIVE,NOT_REVIEWED,d7a84207-c027-40aa-893c-aa3d30b9e0b4,14506999-0a63-4826-9280-23cc7fefd88f,14b0b50b-acd2-4fc8-ac65-3b15f9e58260
 25,docstring-parser,0.18.0,Transitive Dependency,MIT License,PERMISSIVE,NOT_REVIEWED,5bbf4a78-7492-4ade-be7f-c0ac33a4982c,374cad4e-ea9a-4a5e-b0a4-6cf619c60938,ad705c59-6893-4980-bdbf-0837f1823cc4
-26,encode/uvicorn,0.55.0,Direct Dependency,Unknown License,UNKNOWN,NOT_REVIEWED,ce10b944-d3ca-4fe5-b9cf-2ba0938711c8,a7bbb631-3d29-4ba5-8294-bcc177e748de,00000000-0010-0000-0000-000000000000
+26,encode/uvicorn,0.55.0,Direct Dependency,"BSD 3-clause ""New"" or ""Revised"" License",PERMISSIVE,NOT_REVIEWED,ce10b944-d3ca-4fe5-b9cf-2ba0938711c8,a7bbb631-3d29-4ba5-8294-bcc177e748de,3d238144-44e6-450e-b523-3defbdaed9dc
 27,exceptiongroup,1.3.2,Transitive Dependency,MIT License,PERMISSIVE,NOT_REVIEWED,18c0b6d1-8426-4bc1-9dc1-3993c12ee6dc,2a3223d4-d934-44dc-93be-da2ed9fa28eb,ad705c59-6893-4980-bdbf-0837f1823cc4
 28,fastmcp,3.4.12,Direct Dependency,Apache License 2.0,PERMISSIVE,NOT_REVIEWED,0d0d1353-2edd-4461-bb1f-2b4d808b55a8,bca8f1d2-bb86-4358-9ed8-bf91ad037df7,7cae335f-1193-421e-92f1-8802b4243e93
 29,fastmcp-slim,3.4.12,Transitive Dependency,Apache License 2.0,PERMISSIVE,NOT_REVIEWED,2118d346-2e15-432d-83fd-e549225bb590,5ee4ce31-33fe-453a-8f4f-2e13af6968b1,7cae335f-1193-421e-92f1-8802b4243e93
 30,googleapis-common-protos,1.76.0,Transitive Dependency,Apache License 2.0,PERMISSIVE,NOT_REVIEWED,2f1439db-2ff5-4420-ba78-8d11d8ecc021,aceebfb2-5a7b-4ccd-a001-7e276dd2eed9,7cae335f-1193-421e-92f1-8802b4243e93
 31,griffelib,2.4.1,Transitive Dependency,ISC License,PERMISSIVE,NOT_REVIEWED,15e33025-41f2-4267-b53e-026dda1824c8,b629a606-52f1-460b-8188-84b25a3d0ecd,14b0b50b-acd2-4fc8-ac65-3b15f9e58260
-32,grpc,1.86.0,Transitive Dependency,Unknown License,UNKNOWN,NOT_REVIEWED,f706d0f9-963f-4464-a69e-9e4647131897,346f2922-3753-4fa4-8179-86bb6fd31c71,00000000-0010-0000-0000-000000000000
+32,grpc,1.86.0,Transitive Dependency,Apache License 2.0,PERMISSIVE,NOT_REVIEWED,f706d0f9-963f-4464-a69e-9e4647131897,346f2922-3753-4fa4-8179-86bb6fd31c71,7cae335f-1193-421e-92f1-8802b4243e93
 33,h11,0.16.0,Transitive Dependency,MIT License,PERMISSIVE,NOT_REVIEWED,766677f1-994a-408d-9bcc-d38833e832ee,e066bd77-1404-4145-bbc2-209faac2daa6,ad705c59-6893-4980-bdbf-0837f1823cc4
 34,httpcore,1.0.9,Transitive Dependency,"BSD 3-clause ""New"" or ""Revised"" License",PERMISSIVE,NOT_REVIEWED,c9abf028-6c50-4592-8161-ff34a2aa2968,35ac4e18-5486-4ef0-bcf8-ef34d9ca8700,3d238144-44e6-450e-b523-3defbdaed9dc
-35,httpcore2,2.17.0,Transitive Dependency,Unknown License,UNKNOWN,NOT_REVIEWED,670a9a13-7efe-43cb-bc3f-19be0c5447da,ae539ae9-ac3f-4dbd-8037-69789dfc59ee,00000000-0010-0000-0000-000000000000
+35,httpcore2,2.17.0,Transitive Dependency,"BSD 3-clause ""New"" or ""Revised"" License",PERMISSIVE,NOT_REVIEWED,670a9a13-7efe-43cb-bc3f-19be0c5447da,ae539ae9-ac3f-4dbd-8037-69789dfc59ee,3d238144-44e6-450e-b523-3defbdaed9dc
 36,httptools,0.9.0,Direct Dependency,MIT License,PERMISSIVE,NOT_REVIEWED,3c18fd52-0ae3-4c95-bb24-39234fc1f327,800d0825-a2a3-4ffb-ae3f-98f06ab10f2e,ad705c59-6893-4980-bdbf-0837f1823cc4
 37,httpx,0.29.0,Transitive Dependency,"BSD 3-clause ""New"" or ""Revised"" License",PERMISSIVE,NOT_REVIEWED,f3eb45a6-82ec-4dad-8c23-1910b4403aff,9e611a2e-2ee9-4256-988d-abbc37e6e6d8,3d238144-44e6-450e-b523-3defbdaed9dc
 38,httpx-sse,0.4.3,Transitive Dependency,MIT License,PERMISSIVE,NOT_REVIEWED,b47174fd-ffe4-4c02-a6d3-ab105029a344,e2679312-e788-4857-b631-a50d19c8d5a8,ad705c59-6893-4980-bdbf-0837f1823cc4
-39,httpx2,2.17.0,Transitive Dependency,Unknown License,UNKNOWN,NOT_REVIEWED,0c266919-ff61-41f1-94a4-db6e3bc824e9,c75b47a3-a196-4708-824a-1fa6471a60b9,00000000-0010-0000-0000-000000000000
+39,httpx2,2.17.0,Transitive Dependency,"BSD 3-clause ""New"" or ""Revised"" License",PERMISSIVE,NOT_REVIEWED,0c266919-ff61-41f1-94a4-db6e3bc824e9,c75b47a3-a196-4708-824a-1fa6471a60b9,3d238144-44e6-450e-b523-3defbdaed9dc
 40,httpx2-jsfetch,1.0,Transitive Dependency,"BSD 3-clause ""New"" or ""Revised"" License",PERMISSIVE,NOT_REVIEWED,7b52ca88-818c-4a67-9aaa-1d77f9d1472f,e5ecb248-5ee7-4ca9-abe2-0e6099eb132e,3d238144-44e6-450e-b523-3defbdaed9dc
 41,idna,3.20,Transitive Dependency,"BSD 3-clause ""New"" or ""Revised"" License",PERMISSIVE,NOT_REVIEWED,a072b9e7-c0a3-447b-abe6-fa74c8869fb1,227ec961-4594-41b0-88ba-60c25e040bf4,3d238144-44e6-450e-b523-3defbdaed9dc
 42,ijson,3.6.0,Transitive Dependency,"(ISC License AND BSD 3-clause ""New"" or ""Revised"" License)",PERMISSIVE,NOT_REVIEWED,96d3a535-d4a9-429c-8027-584932d8cb27,65b305d2-6c53-4f3d-939e-327d1efd53e5,"3d238144-44e6-450e-b523-3defbdaed9dc,14b0b50b-acd2-4fc8-ac65-3b15f9e58260"
@@ -62,9 +62,9 @@
 60,more-itertools,11.2.1,Transitive Dependency,MIT License,PERMISSIVE,NOT_REVIEWED,92613d58-6fc4-46d8-a484-8a4e6f671710,a53157a4-f2c7-498b-a00e-0633d20030f9,ad705c59-6893-4980-bdbf-0837f1823cc4
 61,openai,3.62.2,Direct Dependency,"(Apache License 2.0 AND BSD 3-clause ""New"" or ""Revised"" License)",PERMISSIVE,NOT_REVIEWED,e848b348-013a-499d-8a06-ac1b79fa494e,c7bdf515-f60d-4c08-98b0-86b39ea437f6,"3d238144-44e6-450e-b523-3defbdaed9dc,7cae335f-1193-421e-92f1-8802b4243e93"
 62,openapi-pydantic,0.6.0,Transitive Dependency,MIT License,PERMISSIVE,NOT_REVIEWED,d2825e30-1462-481a-a6ca-2204fdc2b154,a4b8870b-e50f-4f42-afd7-c5cd00cc1f81,ad705c59-6893-4980-bdbf-0837f1823cc4
-63,opentelemetry-python,1.45.3,Transitive Dependency,Unknown License,UNKNOWN,NOT_REVIEWED,53f54b42-c0fd-49f3-9ec4-23e456911894,1ba3f703-375d-445a-8932-dee86e0b03e2,00000000-0010-0000-0000-000000000000
+63,opentelemetry-python,1.45.3,Transitive Dependency,Apache License 2.0,PERMISSIVE,NOT_REVIEWED,53f54b42-c0fd-49f3-9ec4-23e456911894,1ba3f703-375d-445a-8932-dee86e0b03e2,7cae335f-1193-421e-92f1-8802b4243e93
 64,pathable,0.6.0,Transitive Dependency,Apache License 2.0,PERMISSIVE,NOT_REVIEWED,8e195edb-5ff3-4917-b8a0-c41726f3361f,e6ae5100-130b-4683-b4f8-8a67dca2f417,7cae335f-1193-421e-92f1-8802b4243e93
-65,platformdirs,4.14.9,Transitive Dependency,Unknown License,UNKNOWN,NOT_REVIEWED,2b68c73b-0a1a-47eb-a501-861d1966af21,2428ca16-49b6-41b9-b088-c59b53bca953,00000000-0010-0000-0000-000000000000
+65,platformdirs,4.14.9,Transitive Dependency,MIT License,PERMISSIVE,NOT_REVIEWED,2b68c73b-0a1a-47eb-a501-861d1966af21,2428ca16-49b6-41b9-b088-c59b53bca953,ad705c59-6893-4980-bdbf-0837f1823cc4
 66,py-key-value-aio,0.4.6,Transitive Dependency,Apache License 2.0,PERMISSIVE,NOT_REVIEWED,b8bfacee-b2eb-43e9-9503-e46099a84e9f,966dc82e-a9e4-4539-9ed8-6c719a0c2fdf,7cae335f-1193-421e-92f1-8802b4243e93
 67,pyca/cryptography,51.0.0,Transitive Dependency,"(Apache License 2.0 AND BSD 3-clause ""New"" or ""Revised"" License)",PERMISSIVE,NOT_REVIEWED,f09c05ab-0954-400d-94e9-4de512ed42fa,c6c94af8-2bc9-4937-a889-5de80ed85587,"3d238144-44e6-450e-b523-3defbdaed9dc,7cae335f-1193-421e-92f1-8802b4243e93"
 68,pycparser,3.12,Transitive Dependency,"BSD 3-clause ""New"" or ""Revised"" License",PERMISSIVE,NOT_REVIEWED,d4148456-5d7e-49b5-8ffe-c65d67ee52a6,2233aa1d-b89c-4089-a660-253f6b48e6a8,3d238144-44e6-450e-b523-3defbdaed9dc
