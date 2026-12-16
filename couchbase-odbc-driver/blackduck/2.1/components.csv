@@ -1,2 +1,39 @@
 ,Component name,Component version name,Match type,License names,License families,Review Status,Component id,Version id,License ids
-0,POCO C++ Libraries,1.9.4,Manually Added,Boost Software License 1.0,PERMISSIVE,NOT_REVIEWED,20f2def5-7976-452c-adcc-10f70751a804,7a410565-e01b-4b36-b465-5ffde284fe48,26b23233-77bd-4cc2-8977-f312abd57327
+0,@actions/core,1.10.0,Direct Dependency,MIT License,PERMISSIVE,NOT_REVIEWED,a8ca984e-a487-4246-853a-9b5bcd9398b4,2c73150f-27d8-4c97-a7b4-7804abac1a21,ad705c59-6893-4980-bdbf-0837f1823cc4
+1,@commitlint/utils,16.2.1,Direct Dependency,MIT License,PERMISSIVE,NOT_REVIEWED,a6d12228-71cb-45c5-925c-855d1754511a,c535104d-d523-4601-91eb-e37ddcb1e014,ad705c59-6893-4980-bdbf-0837f1823cc4
+2,@commitlint/utils,16.2.3,Direct Dependency,MIT License,PERMISSIVE,NOT_REVIEWED,a6d12228-71cb-45c5-925c-855d1754511a,8fd3698c-d64b-4d99-af93-c53790b83968,ad705c59-6893-4980-bdbf-0837f1823cc4
+3,@semantic-release/changelog,6.0.1,Direct Dependency,MIT License,PERMISSIVE,NOT_REVIEWED,30a09f90-fe4c-4d57-8d9c-8c5fc8670b09,1305f576-bcee-4ad1-a090-3834a5771c0d,ad705c59-6893-4980-bdbf-0837f1823cc4
+4,@semantic-release/git,10.0.1,Direct Dependency,MIT License,PERMISSIVE,NOT_REVIEWED,50e9b415-6390-41f1-a0a3-6db486ed8a26,373a15f6-fe40-4a5f-ab92-b3adfc752dd6,ad705c59-6893-4980-bdbf-0837f1823cc4
+5,@types/babel-generator,6.25.7,Direct Dependency,MIT License,PERMISSIVE,NOT_REVIEWED,abe7c587-7009-4362-a46f-d88b5c7cbefe,9bf23065-6621-475d-8139-b809edeef93e,ad705c59-6893-4980-bdbf-0837f1823cc4
+6,@types/jest,28.1.6,Direct Dependency,MIT License,PERMISSIVE,NOT_REVIEWED,dd6e8b08-1468-4e58-9469-858a756a62f7,3d0c3820-524f-4abd-9a0f-9ff1f6618375,ad705c59-6893-4980-bdbf-0837f1823cc4
+7,@types/milliseconds,0.0.30,Direct Dependency,MIT License,PERMISSIVE,NOT_REVIEWED,a12df1af-70ff-44e3-851b-26d758dd1785,61817ad6-24e4-49d2-a02a-d00e64812cd8,ad705c59-6893-4980-bdbf-0837f1823cc4
+8,@types/node,20.11.24,Direct Dependency,MIT License,PERMISSIVE,NOT_REVIEWED,89521250-97db-4e76-996b-ac3110a10928,eeb7e66a-23ef-4a21-9322-e64f63d0e3de,ad705c59-6893-4980-bdbf-0837f1823cc4
+9,@typescript-eslint/eslint-plugin,5.32.0,Direct Dependency,MIT License,PERMISSIVE,NOT_REVIEWED,b1bd6bd6-37d9-414a-84b3-9b57b90b51bb,90aebffa-abb2-4c0c-929f-7b51f4a3d2da,ad705c59-6893-4980-bdbf-0837f1823cc4
+10,@typescript-eslint/parser,5.32.0,Direct Dependency,"BSD 2-clause ""Simplified"" License",PERMISSIVE,NOT_REVIEWED,7ff86676-152f-4b1e-96b1-8362013208b8,71b626be-ef89-44a0-9286-647b1b0c35f5,cc875133-df38-4806-9921-473e0ef01a87
+11,@vercel/ncc,0.38.1,Direct Dependency,MIT License,PERMISSIVE,NOT_REVIEWED,65e879b8-212a-48ac-9087-71102892b69b,f231f056-e12c-4ff7-9d43-f7a8856a284c,ad705c59-6893-4980-bdbf-0837f1823cc4
+12,ESLint,8.21.0,Direct Dependency,MIT License,PERMISSIVE,NOT_REVIEWED,b902e892-d858-43dd-a6f5-f8c186847571,711d90f5-e668-4183-96d6-f47fb8957689,ad705c59-6893-4980-bdbf-0837f1823cc4
+13,Jest from Facebook,28.1.3,Direct Dependency,MIT License,PERMISSIVE,NOT_REVIEWED,ed0149fa-e6fd-4fc8-8b31-0ae442a7f63f,a59669f3-f57c-4773-a7b1-1ec47007e64a,ad705c59-6893-4980-bdbf-0837f1823cc4
+14,JsonCpp,0.10.5,Manually Added,(Public Domain OR Expat License),"PERMISSIVE,UNKNOWN",NOT_REVIEWED,64ea8a91-0dad-40fd-9eb7-c48816434ee6,a1839dd3-0374-4dfb-8eca-65a780b2632b,"00000000-0100-0000-0000-000000000000,d26bcb7d-5bc8-4f05-8942-a3a42728a2e4,19bd4215-a4d4-4ffe-8e54-fcd9558d4e96"
+15,OpenSSL,3.5.10,Manually Added,Apache License 2.0,PERMISSIVE,NOT_REVIEWED,cd7c0bf1-7757-4ce9-bcc0-46332273dc27,62008196-b3b7-425f-acce-eb25a8d0193a,7cae335f-1193-421e-92f1-8802b4243e93
+16,PCRE2,10.48,Manually Added,"BSD 3-clause ""New"" or ""Revised"" License",PERMISSIVE,NOT_REVIEWED,565c5c35-a350-4c78-bd4c-6a9d66778e9b,456dea56-ebe2-4a34-b20a-48c2f33c52ab,3d238144-44e6-450e-b523-3defbdaed9dc
+17,POCO C++ Libraries,1.15.4,Manually Added,Boost Software License 1.0,PERMISSIVE,NOT_REVIEWED,20f2def5-7976-452c-adcc-10f70751a804,76635ec5-f96f-4cbe-b304-f746399bd529,26b23233-77bd-4cc2-8977-f312abd57327
+18,Prettier IO,2.7.1,Direct Dependency,MIT License,PERMISSIVE,NOT_REVIEWED,b9c90673-858a-42b5-9d49-2a46821537bf,f10eec4d-89de-4e0b-a5f4-648c354f1226,ad705c59-6893-4980-bdbf-0837f1823cc4
+19,TypeScript,4.7.4,Direct Dependency,Apache License 2.0,PERMISSIVE,NOT_REVIEWED,cfc67ea3-d5d1-49c3-93a5-cabeff6c80d6,034d55e1-efda-4f9d-a465-7df5cf2a73a5,7cae335f-1193-421e-92f1-8802b4243e93
+20,cJSON,20150213,Manually Added,MIT License,PERMISSIVE,NOT_REVIEWED,30e3b582-302d-4c6e-9f3b-9263035bbd09,25f2c2e2-cbc3-4dc4-a4f7-7a1c99d4f876,ad705c59-6893-4980-bdbf-0837f1823cc4
+21,double-conversion,v3.4.0,Manually Added,"BSD 3-clause ""New"" or ""Revised"" License",PERMISSIVE,NOT_REVIEWED,7f59c14e-52c9-440b-bee8-2427850c3e90,4165296f-df31-4436-a0f6-f698973f2653,3d238144-44e6-450e-b523-3defbdaed9dc
+22,eslint-config-prettier,8.5.0,Direct Dependency,MIT License,PERMISSIVE,NOT_REVIEWED,864adaa5-d0ae-422f-8eeb-efa6c13132df,2bd68cf7-a552-44b4-b212-86417760f878,ad705c59-6893-4980-bdbf-0837f1823cc4
+23,google-snappy,1.1.8,Manually Added,"BSD 3-clause ""New"" or ""Revised"" License",PERMISSIVE,NOT_REVIEWED,fd5e5c60-2c67-4d20-8be9-b7648156cef3,6b89a02e-7147-49f1-95bd-5f3b281d0d02,3d238144-44e6-450e-b523-3defbdaed9dc
+24,jsonsl,20170706-snapshot-b204cc05,Manually Added,MIT License,PERMISSIVE,NOT_REVIEWED,945f9005-9509-40f6-b912-c0b69a8f2ef1,c1988aff-a3a8-4e03-9cb0-38e70c03bf32,ad705c59-6893-4980-bdbf-0837f1823cc4
+25,lint-staged,13.0.3,Direct Dependency,MIT License,PERMISSIVE,NOT_REVIEWED,7b0aabec-4dca-4a14-8af7-802609607bdd,9c817b75-0c51-440c-bca8-4b637df64228,ad705c59-6893-4980-bdbf-0837f1823cc4
+26,milliseconds,1.0.3,Direct Dependency,MIT License,PERMISSIVE,NOT_REVIEWED,a1318d2c-e10d-4c6e-88f8-b48f8c05b45e,24ccf270-d1ab-4f6e-94d5-12b214bc2119,ad705c59-6893-4980-bdbf-0837f1823cc4
+27,nodejs/http-parser,20120227-snapshot-36808f4f,Manually Added,MIT License,PERMISSIVE,NOT_REVIEWED,8f493c86-8333-48ec-9e74-2438790b7ad0,459c57cf-df54-4e5d-9bae-f82b52f91e89,ad705c59-6893-4980-bdbf-0837f1823cc4
+28,piscisaureus/wepoll,v1.5.8,Manually Added,"BSD 2-clause ""Simplified"" License",PERMISSIVE,NOT_REVIEWED,2ca1cd0e-49a9-46f4-9813-40f576c61dea,c595d217-dd8a-4da7-a79e-2987a6b96d47,cc875133-df38-4806-9921-473e0ef01a87
+29,scottmotte/dotenv,8.2.0,Direct Dependency,"BSD 2-clause ""Simplified"" License",PERMISSIVE,NOT_REVIEWED,0bca58eb-fe54-4191-a266-3e8de5d5c6b3,7bd1b619-2ca4-4b58-a56f-b302e4f904da,cc875133-df38-4806-9921-473e0ef01a87
+30,semantic-release,19.0.3,Direct Dependency,MIT License,PERMISSIVE,NOT_REVIEWED,de14376d-6548-4bea-bb76-f49fbb977d2c,99209b44-f9be-49f3-b959-eb9fbfa73965,ad705c59-6893-4980-bdbf-0837f1823cc4
+31,tree-kill,v1.2.2,Direct Dependency,MIT License,PERMISSIVE,NOT_REVIEWED,d881c9cf-1cd5-466b-a890-4edbb3b34e8f,8e9d94d4-704e-4be3-8f79-674cb4869f79,ad705c59-6893-4980-bdbf-0837f1823cc4
+32,ts-jest,28.0.7,Direct Dependency,MIT License,PERMISSIVE,NOT_REVIEWED,87beae03-7c38-4e67-ab7c-edce22191314,a334e5b9-b4bd-4b82-bd10-176bb94a3aa2,ad705c59-6893-4980-bdbf-0837f1823cc4
+33,ts-node,9.0.0,Direct Dependency,MIT License,PERMISSIVE,NOT_REVIEWED,8e14ba48-c5fa-442a-8da7-df29d8a761d9,3c70f2a4-87e3-4843-804b-0b1dd571fb6c,ad705c59-6893-4980-bdbf-0837f1823cc4
+34,typicode/husky,8.0.1,Direct Dependency,MIT License,PERMISSIVE,NOT_REVIEWED,e33ec66f-bd3d-4de6-912d-731ba67f4654,c56bda25-bf0b-4f13-a73e-90d5f94bf480,ad705c59-6893-4980-bdbf-0837f1823cc4
+35,utf8proc,2.11.3,Manually Added,MIT License,PERMISSIVE,NOT_REVIEWED,9f0dba29-fe2d-4db5-bf40-9fedd8c99a98,fd6eb34e-361b-448d-bbbd-e297d9d82655,ad705c59-6893-4980-bdbf-0837f1823cc4
+36,yaml-lint,1.7.0,Direct Dependency,MIT License,PERMISSIVE,NOT_REVIEWED,ae0d2c9c-d87a-46ab-b784-27d9a39353d0,23c6c63a-2382-48bc-8b86-9f633cb116e7,ad705c59-6893-4980-bdbf-0837f1823cc4
+37,zlib,1.3.2,Manually Added,zlib License,PERMISSIVE,NOT_REVIEWED,b9185555-6e31-401e-b373-bfec7955a8ab,7ca45dd5-25e9-4aaf-83ad-c18ee58c2e98,7bf4506f-7531-4655-a4bf-e9deb4d2cc8e
