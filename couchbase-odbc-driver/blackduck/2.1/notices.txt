@@ -9,49 +9,23 @@ Notices Report Content
 
 Components: 
 
-@actions/core 1.10.0: https://github.com/actions/toolkit/tree/master/packages/core : MIT License
-@commitlint/utils 16.2.1: https://github.com/marionebl/commitlint#readme : MIT License
-@commitlint/utils 16.2.3: https://github.com/marionebl/commitlint#readme : MIT License
-@semantic-release/changelog 6.0.1: https://github.com/semantic-release/changelog#readme : MIT License
-@semantic-release/git 10.0.1: https://github.com/semantic-release/git#readme : MIT License
-@types/babel-generator 6.25.7: https://github.com/DefinitelyTyped/DefinitelyTyped/tree/master/types/babel-generator : MIT License
-@types/jest 28.1.6: https://github.com/DefinitelyTyped/DefinitelyTyped/tree/master/types/jest : MIT License
-@types/milliseconds 0.0.30: https://github.com/DefinitelyTyped/DefinitelyTyped/tree/master/types/milliseconds : MIT License
-@types/node 20.11.24: https://github.com/DefinitelyTyped/DefinitelyTyped/tree/master/types/node : MIT License
-@typescript-eslint/eslint-plugin 5.32.0: https://github.com/typescript-eslint/typescript-eslint#readme : MIT License
-@typescript-eslint/parser 5.32.0: https://github.com/typescript-eslint/typescript-eslint#readme : BSD 2-clause "Simplified" License
-@vercel/ncc 0.38.1: https://github.com/vercel/ncc#readme : MIT License
 cJSON 20150213: https://github.com/DaveGamble/cJSON : MIT License
 double-conversion v3.4.0: https://github.com/google/double-conversion : BSD 3-clause "New" or "Revised" License
-ESLint 8.21.0: http://eslint.org/ : MIT License
-eslint-config-prettier 8.5.0: https://github.com/lydell/eslint-config-prettier#readme : MIT License
 google-snappy 1.1.8: http://google.github.io/snappy/ : BSD 3-clause "New" or "Revised" License
-Jest from Facebook 28.1.3: https://jestjs.io : MIT License
 JsonCpp 0.10.5: https://github.com/open-source-parsers/jsoncpp : (Public Domain OR Expat License)
 jsonsl 20170706-snapshot-b204cc05: https://github.com/mnunberg/jsonsl : MIT License
-lint-staged 13.0.3: https://github.com/okonet/lint-staged#readme : MIT License
-milliseconds 1.0.3: https://github.com/henrikjoreteg/milliseconds : MIT License
 nodejs/http-parser 20120227-snapshot-36808f4f: https://github.com/nodejs/http-parser : MIT License
 OpenSSL 3.5.10: https://www.openssl.org : Apache License 2.0
 PCRE2 10.48: https://github.com/PCRE2Project/pcre2 : BSD 3-clause "New" or "Revised" License
 piscisaureus/wepoll v1.5.8: https://github.com/piscisaureus/wepoll : BSD 2-clause "Simplified" License
 POCO C++ Libraries 1.15.4: https://sourceforge.net/projects/poco/ : Boost Software License 1.0
-Prettier IO 2.7.1: https://prettier.io : MIT License
-scottmotte/dotenv 8.2.0: https://github.com/scottmotte/dotenv : BSD 2-clause "Simplified" License
-semantic-release 19.0.3: https://github.com/boennemann/semantic-release : MIT License
-tree-kill v1.2.2: https://github.com/pkrumins/node-tree-kill : MIT License
-ts-jest 28.0.7: https://github.com/kulshekhar/ts-jest : MIT License
-ts-node 9.0.0: https://github.com/blakeembrey/ts-node : MIT License
-TypeScript 4.7.4: http://www.typescriptlang.org/ : Apache License 2.0
-typicode/husky 8.0.1: https://github.com/typicode/husky : MIT License
 utf8proc 2.11.3: http://julialang.org/utf8proc : MIT License
-yaml-lint 1.7.0: https://github.com/rasshofer/yaml-lint#readme : MIT License
 zlib 1.3.2: http://www.zlib.net/ : zlib License
 
 Licenses: 
 
 Apache License 2.0
-(OpenSSL 3.5.10, TypeScript 4.7.4)
+(OpenSSL 3.5.10)
 
 Apache License
 Version 2.0, January 2004
@@ -238,36 +212,7 @@ third-party archives.
 ---
 
 BSD 2-clause "Simplified" License
-(scottmotte/dotenv 8.2.0)
-
-Copyright (c) 2015, Scott Motte
-All rights reserved.
-
-Redistribution and use in source and binary forms, with or without
-modification, are permitted provided that the following conditions are met:
-
-* Redistributions of source code must retain the above copyright notice, this
-  list of conditions and the following disclaimer.
-
-* Redistributions in binary form must reproduce the above copyright notice,
-  this list of conditions and the following disclaimer in the documentation
-  and/or other materials provided with the distribution.
-
-THIS SOFTWARE IS PROVIDED BY THE COPYRIGHT HOLDERS AND CONTRIBUTORS "AS IS"
-AND ANY EXPRESS OR IMPLIED WARRANTIES, INCLUDING, BUT NOT LIMITED TO, THE
-IMPLIED WARRANTIES OF MERCHANTABILITY AND FITNESS FOR A PARTICULAR PURPOSE ARE
-DISCLAIMED. IN NO EVENT SHALL THE COPYRIGHT HOLDER OR CONTRIBUTORS BE LIABLE
-FOR ANY DIRECT, INDIRECT, INCIDENTAL, SPECIAL, EXEMPLARY, OR CONSEQUENTIAL
-DAMAGES (INCLUDING, BUT NOT LIMITED TO, PROCUREMENT OF SUBSTITUTE GOODS OR
-SERVICES; LOSS OF USE, DATA, OR PROFITS; OR BUSINESS INTERRUPTION) HOWEVER
-CAUSED AND ON ANY THEORY OF LIABILITY, WHETHER IN CONTRACT, STRICT LIABILITY,
-OR TORT (INCLUDING NEGLIGENCE OR OTHERWISE) ARISING IN ANY WAY OUT OF THE USE
-OF THIS SOFTWARE, EVEN IF ADVISED OF THE POSSIBILITY OF SUCH DAMAGE
-
----
-
-BSD 2-clause "Simplified" License
-(@typescript-eslint/parser 5.32.0, piscisaureus/wepoll v1.5.8)
+(piscisaureus/wepoll v1.5.8)
 
 BSD Two Clause License
 ======================
@@ -423,60 +368,6 @@ WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE SOFTWARE.
 ---
 
 MIT License
-(ts-node 9.0.0)
-
-The MIT License (MIT)
-
-Copyright (c) 2014 Blake Embrey (hello@blakeembrey.com)
-
-Permission is hereby granted, free of charge, to any person obtaining a copy
-of this software and associated documentation files (the "Software"), to deal
-in the Software without restriction, including without limitation the rights
-to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
-copies of the Software, and to permit persons to whom the Software is
-furnished to do so, subject to the following conditions:
-
-The above copyright notice and this permission notice shall be included in
-all copies or substantial portions of the Software.
-
-THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
-IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
-FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
-AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
-LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
-OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN
-THE SOFTWARE
-
----
-
-MIT License
-(@semantic-release/git 10.0.1)
-
-MIT License
-
-Copyright (c) 2017 Pierre-Denis Vanduynslager
-
-Permission is hereby granted, free of charge, to any person obtaining a copy
-of this software and associated documentation files (the "Software"), to deal
-in the Software without restriction, including without limitation the rights
-to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
-copies of the Software, and to permit persons to whom the Software is
-furnished to do so, subject to the following conditions:
-
-The above copyright notice and this permission notice shall be included in all
-copies or substantial portions of the Software.
-
-THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
-IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
-FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
-AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
-LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
-OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
-SOFTWARE
-
----
-
-MIT License
 (cJSON 20150213)
 
 Copyright (c) 2009 Dave Gamble
@@ -504,34 +395,7 @@ Permission is hereby granted, free of charge, to any person obtaining a copy
 ---
 
 MIT License
-(eslint-config-prettier 8.5.0)
-
-The MIT License (MIT)
-
-Copyright (c) 2017, 2018, 2019, 2020, 2021, 2022 Simon Lydell and contributors
-
-Permission is hereby granted, free of charge, to any person obtaining a copy
-of this software and associated documentation files (the "Software"), to deal
-in the Software without restriction, including without limitation the rights
-to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
-copies of the Software, and to permit persons to whom the Software is
-furnished to do so, subject to the following conditions:
-
-The above copyright notice and this permission notice shall be included in
-all copies or substantial portions of the Software.
-
-THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
-IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
-FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
-AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
-LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
-OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN
-THE SOFTWARE
-
----
-
-MIT License
-(@actions/core 1.10.0, @semantic-release/changelog 6.0.1, @types/babel-generator 6.25.7, @types/jest 28.1.6, @types/milliseconds 0.0.30, @types/node 20.11.24, @typescript-eslint/eslint-plugin 5.32.0, @vercel/ncc 0.38.1, ESLint 8.21.0, Jest from Facebook 28.1.3, jsonsl 20170706-snapshot-b204cc05, lint-staged 13.0.3, milliseconds 1.0.3, nodejs/http-parser 20120227-snapshot-36808f4f, Prettier IO 2.7.1, semantic-release 19.0.3, ts-jest 28.0.7, typicode/husky 8.0.1, utf8proc 2.11.3, yaml-lint 1.7.0)
+(jsonsl 20170706-snapshot-b204cc05, nodejs/http-parser 20120227-snapshot-36808f4f, utf8proc 2.11.3)
 
 The MIT License
 ===============
@@ -554,60 +418,6 @@ FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE AUTHORS OR
 COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER LIABILITY, WHETHER IN
 AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM, OUT OF OR IN CONNECTION
 WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE SOFTWARE.
-
----
-
-MIT License
-(tree-kill v1.2.2)
-
-MIT License
-
-Copyright (c) 2018 Peter Krumins
-
-Permission is hereby granted, free of charge, to any person obtaining a copy
-of this software and associated documentation files (the "Software"), to deal
-in the Software without restriction, including without limitation the rights
-to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
-copies of the Software, and to permit persons to whom the Software is
-furnished to do so, subject to the following conditions:
-
-The above copyright notice and this permission notice shall be included in all
-copies or substantial portions of the Software.
-
-THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
-IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
-FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
-AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
-LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
-OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
-SOFTWARE
-
----
-
-MIT License
-(@commitlint/utils 16.2.1, @commitlint/utils 16.2.3)
-
-The MIT License (MIT)
-
-Copyright (c) 2016 - present Mario Nebl
-
-Permission is hereby granted, free of charge, to any person obtaining a copy
-of this software and associated documentation files (the "Software"), to deal
-in the Software without restriction, including without limitation the rights
-to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
-copies of the Software, and to permit persons to whom the Software is
-furnished to do so, subject to the following conditions:
-
-The above copyright notice and this permission notice shall be included in all
-copies or substantial portions of the Software.
-
-THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
-IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
-FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
-AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
-LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
-OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
-SOFTWARE
 
 ---
 
