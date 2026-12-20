@@ -208,12 +208,12 @@
 206,AWS Java SDK :: HTTP Auth Event Stream,2.61.1,Manually Added,Apache License 2.0,PERMISSIVE,NOT_REVIEWED,ad998329-f04b-45eb-a7bf-85b68f59a535,fbad05dc-5349-4a85-81c3-4217251199ac,7cae335f-1193-421e-92f1-8802b4243e93
 207,AWS Java SDK :: HTTP Auth SPI,2.60.4,Manually Added,Apache License 2.0,PERMISSIVE,NOT_REVIEWED,d47ea2c5-9f8b-49ef-9e51-f8e262fe5324,a810e670-a1f4-400b-8b3e-64b73fc46239,7cae335f-1193-421e-92f1-8802b4243e93
 208,AWS Java SDK :: HTTP Clients :: Apache5,2.60.4,Manually Added,Apache License 2.0,PERMISSIVE,NOT_REVIEWED,44a02f16-cbff-4941-8c42-840ac2f2f318,9a6defa0-1875-47c9-80bb-17593983388b,7cae335f-1193-421e-92f1-8802b4243e93
-209,AWS Java SDK :: HTTP Clients :: URL Connection,2.60.4,Manually Added,Apache License 2.0,PERMISSIVE,NOT_REVIEWED,9d9632ac-7048-4fd4-9ab3-825844280232,08914619-3ac4-4ebe-b330-2276c9e257b6,7cae335f-1193-421e-92f1-8802b4243e93
+209,AWS Java SDK :: HTTP Clients :: URL Connection,2.61.4,Direct Dependency,Apache License 2.0,PERMISSIVE,NOT_REVIEWED,9d9632ac-7048-4fd4-9ab3-825844280232,ce3a1ba2-755c-4215-aa1c-09b1c29ebf1a,7cae335f-1193-421e-92f1-8802b4243e93
 210,AWS Java SDK :: Retries API,2.60.4,Manually Added,Apache License 2.0,PERMISSIVE,NOT_REVIEWED,a76c02c8-edcb-4bf4-81f5-8a7b8b399259,4fe44fdd-dcae-4624-9715-a29708778aef,7cae335f-1193-421e-92f1-8802b4243e93
 211,AWS Java SDK :: Services :: AWS Glue,2.60.4,Manually Added,Apache License 2.0,PERMISSIVE,NOT_REVIEWED,cb5b6151-f946-40a4-a725-7cb6052b2793,d809d37e-fbfb-4b3f-80e9-94db6617f9a1,7cae335f-1193-421e-92f1-8802b4243e93
 212,AWS Java SDK :: Services :: Amazon DynamoDB,2.60.4,Manually Added,Apache License 2.0,PERMISSIVE,NOT_REVIEWED,8fe5eb09-3c76-46b5-bfc7-1b5cd028d6ba,acd51144-945d-4dc7-a785-d423c80a5569,7cae335f-1193-421e-92f1-8802b4243e93
 213,AWS Java SDK :: Services :: Amazon S3,2.60.4,Manually Added,Apache License 2.0,PERMISSIVE,NOT_REVIEWED,5376fe3b-cd89-4f05-adb3-6746070617ca,1250e0c7-83fd-4998-8fb1-c899e5c7862a,7cae335f-1193-421e-92f1-8802b4243e93
-214,AWS Java SDK :: Services :: SSO,2.60.4,Manually Added,Apache License 2.0,PERMISSIVE,NOT_REVIEWED,1495e5c9-129b-4c2f-99d7-2ab85a0f9989,19e6ba40-dcf6-48c5-ae20-2d7ff5c269bb,7cae335f-1193-421e-92f1-8802b4243e93
+214,AWS Java SDK :: Services :: SSO,2.61.4,Direct Dependency,Apache License 2.0,PERMISSIVE,NOT_REVIEWED,1495e5c9-129b-4c2f-99d7-2ab85a0f9989,e95354a5-0def-48a6-8b75-2c38dfe363b3,7cae335f-1193-421e-92f1-8802b4243e93
 215,AWS SDK for C++,1.11.450,Manually Added,Apache License 2.0,PERMISSIVE,NOT_REVIEWED,fd6e7844-7e25-4df0-af14-fcdb4b0bfe8d,976b6cff-1708-4e3c-9574-6e574befbd44,7cae335f-1193-421e-92f1-8802b4243e93
 216,AWS SDK for Go,v1.50.36,Transitive Dependency,Apache License 2.0,PERMISSIVE,NOT_REVIEWED,cf387cd9-100d-43f4-9424-ba60bbfa3ba7,3e94f290-42c4-4705-a0bc-2e9a3efa86e6,7cae335f-1193-421e-92f1-8802b4243e93
 217,AWS SDK for Go,v1.55.5,Transitive Dependency,Apache License 2.0,PERMISSIVE,NOT_REVIEWED,cf387cd9-100d-43f4-9424-ba60bbfa3ba7,6038dd11-39c9-4f84-8c69-3726e7a626d1,7cae335f-1193-421e-92f1-8802b4243e93
@@ -222,7 +222,7 @@
 220,Abseil,20250512.1,Manually Added,Apache License 2.0,PERMISSIVE,NOT_REVIEWED,48190a0a-604d-41eb-aadc-9c942ecdb6fd,88e42f04-f9ec-40b2-8175-439228c211e7,7cae335f-1193-421e-92f1-8802b4243e93
 221,Acorn-JSX,5.3.2,Transitive Dependency,MIT License,PERMISSIVE,NOT_REVIEWED,8474d809-ef0e-4f07-a797-35c1a8663481,682ad642-5c7b-4bd3-9d23-b5f81284776f,ad705c59-6893-4980-bdbf-0837f1823cc4
 222,Acorn-JSX,5.3.2,Transitive Dependency,MIT License,PERMISSIVE,NOT_REVIEWED,8474d809-ef0e-4f07-a797-35c1a8663481,682ad642-5c7b-4bd3-9d23-b5f81284776f,ad705c59-6893-4980-bdbf-0837f1823cc4
-223,Amazon MSK Library for AWS Identity and Access Management,2.4.0,Manually Added,Apache License 2.0,PERMISSIVE,NOT_REVIEWED,b240c364-dc70-420f-8df8-86d5db0fac2b,2d1edc50-4b3a-4aa8-aa90-f13fbf693e12,7cae335f-1193-421e-92f1-8802b4243e93
+223,Amazon MSK Library for AWS Identity and Access Management,2.4.1,Direct Dependency,Apache License 2.0,PERMISSIVE,NOT_REVIEWED,b240c364-dc70-420f-8df8-86d5db0fac2b,35133124-5ffc-4872-b0ad-f4a167b4e586,7cae335f-1193-421e-92f1-8802b4243e93
 224,Animal Sniffer Annotations,1.27,Direct Dependency,MIT License,PERMISSIVE,NOT_REVIEWED,07731f32-a0f0-4485-8d90-1f0bbdc8185d,80fd483e-4f37-4203-a584-e98dc3cff622,ad705c59-6893-4980-bdbf-0837f1823cc4
 225,Aopalliance Version 1.0 Repackaged As A Module,2.6.1,Direct Dependency,(GNU General Public License v2.0 w/Classpath exception OR Eclipse Public License 2.0),"WEAK_RECIPROCAL,RECIPROCAL",NOT_REVIEWED,79868ead-8b7a-466e-b4aa-8ee26205213f,dce9de03-a97f-485e-811e-9b7149113085,"9b7eb3ce-d64b-4e3e-a6b7-55d4dc798e68,8f64c451-7777-4762-903b-605797caef38"
 226,Apache Avro,1.12.2,Direct Dependency,Apache License 2.0,PERMISSIVE,NOT_REVIEWED,e83a5bc1-2e1d-4b6c-a8ef-7b15cb1eddd9,ac4493ac-e6aa-4b46-8b6f-16231c01642c,7cae335f-1193-421e-92f1-8802b4243e93
@@ -1719,8 +1719,8 @@
 1717,AWS Java SDK :: Metrics Interface,2.60.4,Manually Added,Apache License 2.0,PERMISSIVE,NOT_REVIEWED,1422d3d9-dd49-4454-855a-0ebf84abadcd,d980829f-2f6d-45e1-bc3b-ca2457aba0a4,7cae335f-1193-421e-92f1-8802b4243e93
 1718,AWS Java SDK :: Retries,2.60.4,Manually Added,Apache License 2.0,PERMISSIVE,NOT_REVIEWED,b2964a02-91d9-4dbe-8dc3-1ffedfd3c668,b40fae52-a4b7-416a-b8ee-ff800b43923b,7cae335f-1193-421e-92f1-8802b4243e93
 1719,AWS Java SDK :: S3 :: Transfer Manager,2.60.4,Manually Added,Apache License 2.0,PERMISSIVE,NOT_REVIEWED,7e82b42f-e474-4388-88e9-be0691978cac,2d48371f-c474-41b9-baa3-238bf3d0f106,7cae335f-1193-421e-92f1-8802b4243e93
-1720,AWS Java SDK :: Services :: SSO OIDC,2.60.4,Manually Added,Apache License 2.0,PERMISSIVE,NOT_REVIEWED,f1303b5b-3a1e-48f1-aaa7-44128869d8ca,6992cd05-1e9f-41b8-bbd7-c610bf6f904b,7cae335f-1193-421e-92f1-8802b4243e93
-1721,AWS Java SDK :: Utils Lite,2.60.4,Manually Added,Apache License 2.0,PERMISSIVE,NOT_REVIEWED,0223fbc1-8d02-47ac-b6c9-68c8bbc49c76,c6d94f99-ab1c-4d9e-9732-d76c4e67b7fb,7cae335f-1193-421e-92f1-8802b4243e93
+1720,AWS Java SDK :: Services :: SSO OIDC,2.61.4,Direct Dependency,Apache License 2.0,PERMISSIVE,NOT_REVIEWED,f1303b5b-3a1e-48f1-aaa7-44128869d8ca,312e8a5b-2100-4002-ba9b-25ac9fcf677a,7cae335f-1193-421e-92f1-8802b4243e93
+1721,AWS Java SDK :: Utils Lite,2.61.4,Direct Dependency,Apache License 2.0,PERMISSIVE,NOT_REVIEWED,0223fbc1-8d02-47ac-b6c9-68c8bbc49c76,d389a50f-d544-460f-9a3c-74666979eb6a,7cae335f-1193-421e-92f1-8802b4243e93
 1722,Acorn,7.4.1,Transitive Dependency,MIT License,PERMISSIVE,NOT_REVIEWED,72333964-634b-42d8-b31f-8d083f301bf3,1cbb3d21-1088-41ed-8d29-24e1cd219a19,ad705c59-6893-4980-bdbf-0837f1823cc4
 1723,Acorn,7.4.1,Transitive Dependency,MIT License,PERMISSIVE,NOT_REVIEWED,72333964-634b-42d8-b31f-8d083f301bf3,1cbb3d21-1088-41ed-8d29-24e1cd219a19,ad705c59-6893-4980-bdbf-0837f1823cc4
 1724,Acorn,8.15.0,Transitive Dependency,MIT License,PERMISSIVE,NOT_REVIEWED,72333964-634b-42d8-b31f-8d083f301bf3,ba25605f-10eb-47fc-b791-ff5ff13bc504,ad705c59-6893-4980-bdbf-0837f1823cc4
@@ -2837,7 +2837,7 @@
 2835,picocolors,1.1.1,Transitive Dependency,ISC License,PERMISSIVE,NOT_REVIEWED,5b843241-8399-4eb5-8b2d-337a95c0f3c7,06ab421b-aafb-4185-9130-ad1ea0cdda70,14b0b50b-acd2-4fc8-ac65-3b15f9e58260
 2836,pierrec-lz4,v2.0.5,Direct Dependency,"BSD 3-clause ""New"" or ""Revised"" License",PERMISSIVE,NOT_REVIEWED,e81916e7-9234-4fd1-9785-4abe53877ffb,79c1eb8c-a6be-415d-a8bd-a9cc963654a5,3d238144-44e6-450e-b523-3defbdaed9dc
 2837,pierrec-lz4,v4.1.15,Transitive Dependency,"BSD 3-clause ""New"" or ""Revised"" License",PERMISSIVE,NOT_REVIEWED,e81916e7-9234-4fd1-9785-4abe53877ffb,15d7c02f-f2fa-4fab-aa49-0534b5144058,3d238144-44e6-450e-b523-3defbdaed9dc
-2838,pierrec-lz4,v4.1.35,Transitive Dependency,"BSD 3-clause ""New"" or ""Revised"" License",PERMISSIVE,NOT_REVIEWED,e81916e7-9234-4fd1-9785-4abe53877ffb,3e327ef1-61e4-4cf5-a617-a53f88b7c94c,3d238144-44e6-450e-b523-3defbdaed9dc
+2838,pierrec-lz4,v4.2.0,Transitive Dependency,"BSD 3-clause ""New"" or ""Revised"" License",PERMISSIVE,NOT_REVIEWED,e81916e7-9234-4fd1-9785-4abe53877ffb,a80179fd-5b2e-48b6-83a0-a058093547fa,3d238144-44e6-450e-b523-3defbdaed9dc
 2839,pingcap/go-ycsb,v1.0.3,Direct Dependency,Apache License 2.0,PERMISSIVE,NOT_REVIEWED,70efc5f9-99fd-4de9-ac45-d20238827035,68876367-e6b4-436b-b5f9-573e26c1c24f,7cae335f-1193-421e-92f1-8802b4243e93
 2840,pingcap/log,20211214-snapshot-e024ba4e,Transitive Dependency,Apache License 2.0,PERMISSIVE,NOT_REVIEWED,19bae88f-8736-4fbc-be70-f982bd1520f3,dba68b7a-a720-4b8a-ab6f-ac5b1eaaf3b3,7cae335f-1193-421e-92f1-8802b4243e93
 2841,pkg-profile,v1.2.1,Direct Dependency,"BSD 2-clause ""Simplified"" License",PERMISSIVE,NOT_REVIEWED,4e2121ec-c26a-48ad-80dc-ae0265aaee2a,a854eeeb-4004-4ef3-9ec9-e7648b5338a6,cc875133-df38-4806-9921-473e0ef01a87
@@ -3206,9 +3206,9 @@
 3204,AWS Java SDK :: AWS CRT Core,2.60.4,Manually Added,Apache License 2.0,PERMISSIVE,NOT_REVIEWED,38eb0a5f-7330-418d-9046-70e2cdb5d923,2dd1f956-6b4f-467c-bc0f-0dc2a9ebfce3,7cae335f-1193-421e-92f1-8802b4243e93
 3205,AWS Java SDK :: Checksums,2.60.4,Manually Added,Apache License 2.0,PERMISSIVE,NOT_REVIEWED,862850b7-4a76-4275-add3-753fa5ffc7e2,eba77b40-ddfb-4df3-8fc9-8ec16fc0af3f,7cae335f-1193-421e-92f1-8802b4243e93
 3206,AWS Java SDK :: Services :: AWS KMS,2.60.4,Manually Added,Apache License 2.0,PERMISSIVE,NOT_REVIEWED,b2036b80-afe6-4131-a03d-34d9c9a0511f,a82a7fec-1009-4fcd-a975-15b5ff93f75c,7cae335f-1193-421e-92f1-8802b4243e93
-3207,AWS Java SDK :: Third Party :: Jackson-core,2.60.4,Manually Added,Apache License 2.0,PERMISSIVE,NOT_REVIEWED,c51d855b-b910-4a58-9781-ad1ea34b8765,d04df7d1-f214-4b28-9aea-101ae3582550,7cae335f-1193-421e-92f1-8802b4243e93
+3207,AWS Java SDK :: Third Party :: Jackson-core,2.61.4,Direct Dependency,Apache License 2.0,PERMISSIVE,NOT_REVIEWED,c51d855b-b910-4a58-9781-ad1ea34b8765,5cfda413-ea8e-4060-8ab7-cb40e30cce56,7cae335f-1193-421e-92f1-8802b4243e93
 3208,AWS SDK for Java,1.12.797,Direct Dependency,Apache License 2.0,PERMISSIVE,NOT_REVIEWED,1945a1a8-833c-4250-8bf7-8f0e965c8d87,df14f199-ed13-4893-a4a5-7f7c471e8cec,7cae335f-1193-421e-92f1-8802b4243e93
-3209,AWS SDK for Java,2.60.4,Manually Added,Apache License 2.0,PERMISSIVE,NOT_REVIEWED,1945a1a8-833c-4250-8bf7-8f0e965c8d87,b515e99b-c217-48cd-8972-9a953699b62f,7cae335f-1193-421e-92f1-8802b4243e93
+3209,AWS SDK for Java,2.61.4,Direct Dependency,Apache License 2.0,PERMISSIVE,NOT_REVIEWED,1945a1a8-833c-4250-8bf7-8f0e965c8d87,4171f7c5-452b-4c9b-80b5-9683f1a2ac1b,7cae335f-1193-421e-92f1-8802b4243e93
 3210,Angular,8.2.14,Direct Dependency,MIT License,PERMISSIVE,NOT_REVIEWED,32e4e7ed-b742-40a1-933c-827a9d1028b1,429b3beb-11be-4246-a2e8-c28f50e1a7dc,ad705c59-6893-4980-bdbf-0837f1823cc4
 3211,Apache Commons IO,2.22.0,Direct Dependency,Apache License 2.0,PERMISSIVE,NOT_REVIEWED,96dc9f7b-73e3-4dc2-b0bb-b6bba56b535d,ce6304e8-3284-4d0d-a76b-423158a72077,7cae335f-1193-421e-92f1-8802b4243e93
 3212,Apache Commons Pool,1.6,Direct Dependency,Apache License 2.0,PERMISSIVE,NOT_REVIEWED,d1c5ea27-714e-430e-bd52-cd1a37cd4e9b,f2fc93e1-ba29-4617-b607-29007867ee33,7cae335f-1193-421e-92f1-8802b4243e93
