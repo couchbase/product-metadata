@@ -353,8 +353,8 @@
 351,OpenJDK,jdk-25.0.5.1-ga,Manually Added,GNU General Public License v2.0 only,RECIPROCAL,REVIEWED,324fb534-b708-4c94-95d0-25335b546471,15dee32f-e77a-4c54-829a-4e426c4f17b9,0289ba34-8fe7-41db-82e0-49c28b9c2414
 352,OpenSSL,3.5.10,Manually Added,Apache License 2.0,PERMISSIVE,NOT_REVIEWED,cd7c0bf1-7757-4ce9-bcc0-46332273dc27,62008196-b3b7-425f-acce-eb25a8d0193a,7cae335f-1193-421e-92f1-8802b4243e93
 353,OpenSSL,3.5.9,Manually Added,Apache License 2.0,PERMISSIVE,NOT_REVIEWED,cd7c0bf1-7757-4ce9-bcc0-46332273dc27,4a24bc88-c1f8-41ee-b712-3e1c51db4989,7cae335f-1193-421e-92f1-8802b4243e93
-354,OpenTelemetry,1.68.0,Manually Added,Apache License 2.0,PERMISSIVE,NOT_REVIEWED,36fc993c-49f2-4758-83e1-78346922d243,d4396574-0b71-418e-8490-76f7e85b122c,7cae335f-1193-421e-92f1-8802b4243e93
-355,OpenTelemetry Java - io.opentelemetry:opentelemetry-sdk-metrics,1.68.0,Manually Added,Apache License 2.0,PERMISSIVE,NOT_REVIEWED,7905cd03-8d30-42ac-9f4d-ab87161c8378,a16d63aa-953b-44ce-98ad-71b53c1cb0ee,7cae335f-1193-421e-92f1-8802b4243e93
+354,OpenTelemetry,1.69.1,Direct Dependency,Apache License 2.0,PERMISSIVE,NOT_REVIEWED,36fc993c-49f2-4758-83e1-78346922d243,3c1ca447-e316-4cf4-b1ce-d7b5eae06b52,7cae335f-1193-421e-92f1-8802b4243e93
+355,OpenTelemetry Java - io.opentelemetry:opentelemetry-sdk-metrics,1.69.1,Direct Dependency,Apache License 2.0,PERMISSIVE,NOT_REVIEWED,7905cd03-8d30-42ac-9f4d-ab87161c8378,165b10d0-0a5e-4bde-a943-2b8da4a0312f,7cae335f-1193-421e-92f1-8802b4243e93
 356,OpenTelemetry Java Contrib,1.37.0-alpha,Direct Dependency,Apache License 2.0,PERMISSIVE,NOT_REVIEWED,d436d1fe-71f2-4906-96d4-0faf3ad59cff,df7dc829-6390-4478-b60f-d2031e3178e8,7cae335f-1193-421e-92f1-8802b4243e93
 357,OpenTelemetry Operations Java,0.37.0,Direct Dependency,Apache License 2.0,PERMISSIVE,NOT_REVIEWED,5bb6efb0-d88d-48ac-a1a7-37a39d6477a9,c42b3cee-e5d7-4e39-94d3-bff69fb159e8,7cae335f-1193-421e-92f1-8802b4243e93
 358,OpenTelemetry Semantic Conventions Java,1.41.0-alpha,Direct Dependency,Apache License 2.0,PERMISSIVE,NOT_REVIEWED,a309cb37-ef04-4c19-a41f-31ba2091d9a7,3696ebbb-187b-4274-9fda-ee0ca63fd5fe,7cae335f-1193-421e-92f1-8802b4243e93
@@ -1297,7 +1297,7 @@
 1295,react-style-singleton,2.2.3,Transitive Dependency,MIT License,PERMISSIVE,NOT_REVIEWED,25a4cfd9-078b-44f4-af47-94e17fcc4580,d4423d7b-15e8-4194-a9a8-9d9f62dd2e3c,ad705c59-6893-4980-bdbf-0837f1823cc4
 1296,react-test-renderer,17.0.2,Direct Dependency,MIT License,PERMISSIVE,NOT_REVIEWED,0e8b3662-9001-4363-8fd1-c8e5a9b5743b,fed15f58-d147-4105-8e9c-d92613ae23ae,ad705c59-6893-4980-bdbf-0837f1823cc4
 1297,react-textarea-autosize,8.5.9,Transitive Dependency,MIT License,PERMISSIVE,NOT_REVIEWED,bb714488-7636-4d4e-b50d-c765408e2e80,cbde0d4b-e9ce-4d00-abb9-baad07dfa63f,ad705c59-6893-4980-bdbf-0837f1823cc4
-1298,reactor-core,3.9.0,Manually Added,Apache License 2.0,PERMISSIVE,NOT_REVIEWED,57acb49f-c5f5-4081-adbb-90099c4307d7,481fd737-d84b-41a6-8c3f-c93083863961,7cae335f-1193-421e-92f1-8802b4243e93
+1298,reactor-core,3.9.1,Direct Dependency,Apache License 2.0,PERMISSIVE,NOT_REVIEWED,57acb49f-c5f5-4081-adbb-90099c4307d7,6f16d025-c9eb-4fa7-9a46-d6f2873cdc18,7cae335f-1193-421e-92f1-8802b4243e93
 1299,reactstrap,8.10.1,Direct Dependency,MIT License,PERMISSIVE,NOT_REVIEWED,0b03bd37-2e71-4722-9e9d-9cc8c19274bf,0ac51b35-69b5-4859-a6ae-69bcbcca8651,ad705c59-6893-4980-bdbf-0837f1823cc4
 1300,reacttraining/react-router,5.3.4,Transitive Dependency,MIT License,PERMISSIVE,NOT_REVIEWED,aad13d25-9938-4078-a8b7-7a2bdd4a685e,583c473c-ea14-41d8-a8ef-297a0c1f2178,ad705c59-6893-4980-bdbf-0837f1823cc4
 1301,reacttraining/react-router,7.13.2,Transitive Dependency,MIT License,PERMISSIVE,NOT_REVIEWED,aad13d25-9938-4078-a8b7-7a2bdd4a685e,757c31eb-9af2-4424-9f42-54a43a42204a,ad705c59-6893-4980-bdbf-0837f1823cc4
@@ -3321,7 +3321,7 @@
 3319,NPM idb,7.1.1,Transitive Dependency,ISC License,PERMISSIVE,NOT_REVIEWED,0850c3f3-9935-46b6-9b5d-8ed297065bfc,eee990dc-434c-4688-8911-4d9dd9eac1f0,14b0b50b-acd2-4fc8-ac65-3b15f9e58260
 3320,Netty/Codec/Compression,4.2.22.Final,Direct Dependency,Apache License 2.0,PERMISSIVE,NOT_REVIEWED,71bad883-4c1d-4b87-99f3-c310af919377,14858247-a3c1-43fe-a54b-a10993af7c29,7cae335f-1193-421e-92f1-8802b4243e93
 3321,Netty/TomcatNative [OpenSSL - Classes],2.0.86.Final,Direct Dependency,Apache License 2.0,PERMISSIVE,NOT_REVIEWED,51ad849f-4561-4fd8-a57a-efecd9590147,3def2516-a760-4a9a-a53a-82a8636622b3,7cae335f-1193-421e-92f1-8802b4243e93
-3322,OpenTelemetry Java,1.68.0,Manually Added,Apache License 2.0,PERMISSIVE,NOT_REVIEWED,05ed4529-aa07-4519-b97d-607759bacad5,3ef28c74-e48f-4c0d-8c51-97fe610104d4,7cae335f-1193-421e-92f1-8802b4243e93
+3322,OpenTelemetry Java,1.69.1,Direct Dependency,Apache License 2.0,PERMISSIVE,NOT_REVIEWED,05ed4529-aa07-4519-b97d-607759bacad5,dce45b85-06b9-4e36-a4de-0ddff34d946d,7cae335f-1193-421e-92f1-8802b4243e93
 3323,OpenTelemetry Operations Java,0.33.0,Direct Dependency,Apache License 2.0,PERMISSIVE,NOT_REVIEWED,be4235fd-bf8e-4cde-92d9-efa79764f9a8,b0e41a26-8894-41c0-b25b-29b875b34de7,7cae335f-1193-421e-92f1-8802b4243e93
 3324,PostCSS,7.0.39,Transitive Dependency,MIT License,PERMISSIVE,NOT_REVIEWED,2563deaf-6f65-4939-b50e-712d29fe7b4b,7eef9051-5c38-41c5-aa0b-39fc0a4fa598,ad705c59-6893-4980-bdbf-0837f1823cc4
 3325,PostCSS,8.4.38,Transitive Dependency,MIT License,PERMISSIVE,NOT_REVIEWED,2563deaf-6f65-4939-b50e-712d29fe7b4b,c90c9520-4e9b-4ca9-a3b8-27d90844f923,ad705c59-6893-4980-bdbf-0837f1823cc4
