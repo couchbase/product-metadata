@@ -337,9 +337,9 @@
 335,Metrics Core,3.2.4,Direct Dependency,Apache License 2.0,PERMISSIVE,NOT_REVIEWED,c55ce524-78b7-48ed-b071-7c6c7c085bae,9dc12686-3367-4488-ba0e-6e44b6841879,7cae335f-1193-421e-92f1-8802b4243e93
 336,Microsoft Azure Netty HTTP Client Library,1.18.0,Direct Dependency,MIT License,PERMISSIVE,NOT_REVIEWED,b38c85ac-f1f4-451c-85d4-a947892c7829,2997881d-4124-4ef5-ad2d-4a95c7c5eeb1,ad705c59-6893-4980-bdbf-0837f1823cc4
 337,Microsoft Azure SDK for Key Vault,1.2.4,Direct Dependency,MIT License,PERMISSIVE,NOT_REVIEWED,6d18ca9e-5591-44a1-acf8-998dcde9dab2,edba40d9-1441-47ad-a4c0-2081165db1f6,ad705c59-6893-4980-bdbf-0837f1823cc4
-338,Microsoft Azure client library for File Storage Data Lake,12.30.2,Manually Added,MIT License,PERMISSIVE,NOT_REVIEWED,73ddd538-5dd6-4666-af8d-0b45b1e211f8,8ecf89f6-886f-4308-9382-dae74575a9b7,ad705c59-6893-4980-bdbf-0837f1823cc4
-339,Microsoft Azure common module for Storage,12.36.2,Manually Added,MIT License,PERMISSIVE,NOT_REVIEWED,3f77a470-c549-45ea-a4c9-4924fee700d6,5aafbdab-d57a-4c7c-bd8d-55e09b1de636,ad705c59-6893-4980-bdbf-0837f1823cc4
-340,Microsoft Azure internal Avro module for Storage,12.22.2,Manually Added,MIT License,PERMISSIVE,NOT_REVIEWED,0fd52f45-583a-4a0f-aaa5-b00c10812201,97925aa4-fa7b-477a-a385-1e317b89a41d,ad705c59-6893-4980-bdbf-0837f1823cc4
+338,Microsoft Azure client library for File Storage Data Lake,12.30.3,Direct Dependency,MIT License,PERMISSIVE,NOT_REVIEWED,73ddd538-5dd6-4666-af8d-0b45b1e211f8,e6537e88-4e5f-4141-b508-333e91db1fb2,ad705c59-6893-4980-bdbf-0837f1823cc4
+339,Microsoft Azure common module for Storage,12.36.3,Direct Dependency,MIT License,PERMISSIVE,NOT_REVIEWED,3f77a470-c549-45ea-a4c9-4924fee700d6,ef1b96ca-b985-4478-b913-8e8f0be0343e,ad705c59-6893-4980-bdbf-0837f1823cc4
+340,Microsoft Azure internal Avro module for Storage,12.22.3,Direct Dependency,MIT License,PERMISSIVE,NOT_REVIEWED,0fd52f45-583a-4a0f-aaa5-b00c10812201,1a9a37c2-c9a6-4f22-9b6f-b1184ebc9a89,ad705c59-6893-4980-bdbf-0837f1823cc4
 341,NYTimes-gziphandler,20170623-snapshot-56545f4a,Transitive Dependency,Apache License 2.0,PERMISSIVE,NOT_REVIEWED,3b83fcf8-5107-4c98-ad71-58e9e83fcb95,85b415d7-49b9-4ef2-a37b-c2c2fc24bb62,7cae335f-1193-421e-92f1-8802b4243e93
 342,Netty/Codec/Http3,4.2.22.Final,Direct Dependency,Apache License 2.0,PERMISSIVE,NOT_REVIEWED,c5fb647f-0b8b-45cd-b76c-ab59e813eb1c,9da59c4e-6825-4ee1-92f9-c6dce9ccdc63,7cae335f-1193-421e-92f1-8802b4243e93
 343,Netty/Handler/Ssl/Ocsp,4.2.22.Final,Direct Dependency,Apache License 2.0,PERMISSIVE,NOT_REVIEWED,73ee0226-c030-4b80-b697-4dfc9a92188c,12b5ea3d-32ba-41c3-a1a0-753785a7286b,7cae335f-1193-421e-92f1-8802b4243e93
@@ -425,7 +425,7 @@
 423,asynckit,0.4.0,Transitive Dependency,MIT License,PERMISSIVE,NOT_REVIEWED,43342b9f-3356-4797-9722-ee80bf3cd217,72a38dfa-4b4b-4b49-a621-5da57d3a0831,ad705c59-6893-4980-bdbf-0837f1823cc4
 424,at-least-node,1.0.0,Transitive Dependency,ISC License,PERMISSIVE,NOT_REVIEWED,a9dbf3f6-ed6c-4dfb-80d7-358591cac32a,cb30bcd6-4273-44a6-aaa6-ad9d6d2242d0,14b0b50b-acd2-4fc8-ac65-3b15f9e58260
 425,aws-lambda-go,v1.13.3,Direct Dependency,(The Modified MIT License AND Apache License 2.0),PERMISSIVE,NOT_REVIEWED,65cce23c-04f2-4787-8809-399783e0e7c1,f80e7271-6f26-4a7c-8cfc-0182043fe9ea,"965db28b-4b1e-463e-b3a0-4a74eee00041,7cae335f-1193-421e-92f1-8802b4243e93"
-426,azure-storage-blob,12.37.2,Manually Added,MIT License,PERMISSIVE,NOT_REVIEWED,f37e5764-cc73-4f21-a037-4c481a16b92b,e44fc7b5-df5f-4acd-ae52-522f65ab8a74,ad705c59-6893-4980-bdbf-0837f1823cc4
+426,azure-storage-blob,12.37.3,Direct Dependency,MIT License,PERMISSIVE,NOT_REVIEWED,f37e5764-cc73-4f21-a037-4c481a16b92b,7ada07ac-8893-4f52-8868-4c2c6f73f096,ad705c59-6893-4980-bdbf-0837f1823cc4
 427,babel-loader,8.2.5,Transitive Dependency,MIT License,PERMISSIVE,NOT_REVIEWED,29deb452-ea27-44f9-9659-b63beeb41fc4,375a694a-ef25-45a9-a4d4-f4ac14ae70c1,ad705c59-6893-4980-bdbf-0837f1823cc4
 428,babel-plugin-macros,3.1.0,Transitive Dependency,MIT License,PERMISSIVE,NOT_REVIEWED,49f9ed33-b65a-40d1-97b1-6da20b70268e,f3ed5e76-374d-476c-9f68-8c35ef0424fe,ad705c59-6893-4980-bdbf-0837f1823cc4
 429,babel-plugin-polyfill-corejs3,0.6.0,Transitive Dependency,MIT License,PERMISSIVE,NOT_REVIEWED,d26110e5-da40-4b7e-b006-fbe22d37bb39,bee0111e-ec46-48f5-8f0f-ac2d04a7ae62,ad705c59-6893-4980-bdbf-0837f1823cc4
@@ -1887,7 +1887,7 @@
 1885,Log4J Commons Logging Bridge,2.26.1,Direct Dependency,Apache License 2.0,PERMISSIVE,NOT_REVIEWED,49903db1-49a3-4670-b893-4a3502a0ab5f,a13b9625-89e3-4d38-a0cf-dcd06d292215,7cae335f-1193-421e-92f1-8802b4243e93
 1886,Microsoft Azure Java JSON Library,1.5.1,Direct Dependency,MIT License,PERMISSIVE,NOT_REVIEWED,0e247ea6-cb6f-4e97-a9f0-27780afe1944,692827cb-7224-42c1-be7d-027bb81ae508,ad705c59-6893-4980-bdbf-0837f1823cc4
 1887,Microsoft Azure Java XML Library,1.2.1,Direct Dependency,MIT License,PERMISSIVE,NOT_REVIEWED,d2f4722f-f2bc-4570-987e-f8b674886638,7a18154b-77b2-4f6b-86e8-8b0c71293b22,ad705c59-6893-4980-bdbf-0837f1823cc4
-1888,Microsoft Azure client library for Identity,1.19.0,Manually Added,MIT License,PERMISSIVE,NOT_REVIEWED,ea2ea544-c9a7-474a-8858-a33e9208fd91,39b8713c-faad-4ee4-954c-156c8c547d5d,ad705c59-6893-4980-bdbf-0837f1823cc4
+1888,Microsoft Azure client library for Identity,1.19.1,Direct Dependency,MIT License,PERMISSIVE,NOT_REVIEWED,ea2ea544-c9a7-474a-8858-a33e9208fd91,d20c6c95-e21f-49a2-9fa6-8bfa93e3a886,ad705c59-6893-4980-bdbf-0837f1823cc4
 1889,Microsoft Windows Azure Storage Client SDK,8.6.6,Direct Dependency,Apache License 2.0,PERMISSIVE,NOT_REVIEWED,93af8347-87ff-4080-955f-9f0acd4ecf42,f128ebf4-ffa9-4ccb-b8b2-acbc5f4b1ea9,7cae335f-1193-421e-92f1-8802b4243e93
 1890,Microsoft-go-winio,v0.6.1,Transitive Dependency,MIT License,PERMISSIVE,NOT_REVIEWED,e94932a8-acd0-4201-8c1d-8d0a669da04a,366f30b8-0df2-4073-b2d8-a44c336301a8,ad705c59-6893-4980-bdbf-0837f1823cc4
 1891,Microsoft-go-winio,v0.6.2,Transitive Dependency,MIT License,PERMISSIVE,NOT_REVIEWED,e94932a8-acd0-4201-8c1d-8d0a669da04a,10367c57-0f4e-4140-a18b-7bafc11dffc6,ad705c59-6893-4980-bdbf-0837f1823cc4
