@@ -288,7 +288,7 @@
 286,Golang Protobuf,v1.5.4,Transitive Dependency,"BSD 3-clause ""New"" or ""Revised"" License",PERMISSIVE,NOT_REVIEWED,faa9ce60-ee56-4f4a-b55c-b33fae6c61f4,587ad155-8a4a-421d-bab4-c08687b09136,3d238144-44e6-450e-b523-3defbdaed9dc
 287,Golang Protobuf,v1.5.4,Direct Dependency,"BSD 3-clause ""New"" or ""Revised"" License",PERMISSIVE,NOT_REVIEWED,faa9ce60-ee56-4f4a-b55c-b33fae6c61f4,587ad155-8a4a-421d-bab4-c08687b09136,3d238144-44e6-450e-b523-3defbdaed9dc
 288,Gonum numerical packages,v0.17.0,Transitive Dependency,"BSD 3-clause ""New"" or ""Revised"" License",PERMISSIVE,NOT_REVIEWED,879774a9-557b-4d1d-b77f-c718702f5590,9b4c2601-c496-4637-b77c-aee2623a430b,3d238144-44e6-450e-b523-3defbdaed9dc
-289,Google Cloud Core,2.82.0,Manually Added,Apache License 2.0,PERMISSIVE,NOT_REVIEWED,62482e64-0ded-4252-8fe9-aa59e45be427,af3de948-a2d9-4298-9a87-c58542a2bc81,7cae335f-1193-421e-92f1-8802b4243e93
+289,Google Cloud Core,2.84.0,Direct Dependency,Apache License 2.0,PERMISSIVE,NOT_REVIEWED,62482e64-0ded-4252-8fe9-aa59e45be427,a6de1cbb-5638-49ac-8960-56b93bc4ec3c,7cae335f-1193-421e-92f1-8802b4243e93
 290,GoogleCloudPlatform/cloudsql-proxy,v1.37.13,Transitive Dependency,Apache License 2.0,PERMISSIVE,NOT_REVIEWED,587b499c-7739-41ea-8c5d-ade065915afc,0899dbed-dc4f-40b7-a610-47cf75c45fca,7cae335f-1193-421e-92f1-8802b4243e93
 291,GoogleCloudPlatform/cloudsql-proxy,v1.37.6,Transitive Dependency,Apache License 2.0,PERMISSIVE,NOT_REVIEWED,587b499c-7739-41ea-8c5d-ade065915afc,5a21f572-673c-4394-a1f1-2b3220ec52e4,7cae335f-1193-421e-92f1-8802b4243e93
 292,Googleuuid,v1.6.0,Direct Dependency,"BSD 3-clause ""New"" or ""Revised"" License",PERMISSIVE,NOT_REVIEWED,54fe5fe0-f88f-4c83-988d-59e9fc584133,1a0a8d11-0a35-4597-bf9b-a72841b742b2,3d238144-44e6-450e-b523-3defbdaed9dc
@@ -302,7 +302,7 @@
 300,JSON for Modern Cpp,3.11.3,Manually Added,MIT License,PERMISSIVE,NOT_REVIEWED,7355d1e8-3e81-447c-a726-fa23a3541ac2,9d624f94-c22a-485b-bd11-5150107799af,ad705c59-6893-4980-bdbf-0837f1823cc4
 301,JSpecify annotations,1.0.0,Direct Dependency,Apache License 2.0,PERMISSIVE,NOT_REVIEWED,7e7f9b3b-83a6-4496-8182-b45538f9d5a8,49a188b8-b059-404b-9cab-b27b48e65f06,7cae335f-1193-421e-92f1-8802b4243e93
 302,Jackson 2 extensions to the Google HTTP Client Library for Java.,2.2.0,Manually Added,Apache License 2.0,PERMISSIVE,NOT_REVIEWED,46122256-f4a9-45c9-a091-8ccee2262276,058c1f54-01e7-4990-9927-c3bef0df37af,7cae335f-1193-421e-92f1-8802b4243e93
-303,Jackson-Datatype-JSR310,2.23.0,Manually Added,Apache License 2.0,PERMISSIVE,NOT_REVIEWED,69a1f40e-2423-412c-98e3-869fa0919e37,7b10395c-9c58-4b02-b32c-b9bae4f7c3d1,7cae335f-1193-421e-92f1-8802b4243e93
+303,Jackson-Datatype-JSR310,2.23.1,Direct Dependency,Apache License 2.0,PERMISSIVE,NOT_REVIEWED,69a1f40e-2423-412c-98e3-869fa0919e37,7da7a0a8-7a0e-4003-827b-3cd4bcb7c222,7cae335f-1193-421e-92f1-8802b4243e93
 304,Jackson-module-Afterburner,2.21.9,Direct Dependency,Apache License 2.0,PERMISSIVE,NOT_REVIEWED,eea33624-c4cb-4c71-8ef7-767642d1d611,8620c836-49fc-476d-b626-4b89effa9eef,7cae335f-1193-421e-92f1-8802b4243e93
 305,Jakarta Activation API,1.2.1,Direct Dependency,"BSD 3-clause ""New"" or ""Revised"" License",PERMISSIVE,NOT_REVIEWED,fcc6905e-b4c4-4e41-ae1e-0ed870ba706b,f3146f1e-1432-41c7-9bb9-9c82375cec5c,3d238144-44e6-450e-b523-3defbdaed9dc
 306,Java Native Access (JNA),5.19.1,Direct Dependency,(GNU Lesser General Public License v2.1 or later OR Apache License 2.0),"PERMISSIVE,WEAK_RECIPROCAL",NOT_REVIEWED,7e64c5f7-ceb0-4a7c-85e7-d9c840b5ee6e,78b8261c-65f4-4ecc-a51c-e91df7672630,"7cae335f-1193-421e-92f1-8802b4243e93,cff110eb-f85c-445c-9d3b-00a04b7f4cf0"
@@ -323,9 +323,9 @@
 321,Metrics Core,3.2.4,Direct Dependency,Apache License 2.0,PERMISSIVE,NOT_REVIEWED,c55ce524-78b7-48ed-b071-7c6c7c085bae,9dc12686-3367-4488-ba0e-6e44b6841879,7cae335f-1193-421e-92f1-8802b4243e93
 322,Microsoft Azure Netty HTTP Client Library,1.18.0,Direct Dependency,MIT License,PERMISSIVE,NOT_REVIEWED,b38c85ac-f1f4-451c-85d4-a947892c7829,2997881d-4124-4ef5-ad2d-4a95c7c5eeb1,ad705c59-6893-4980-bdbf-0837f1823cc4
 323,Microsoft Azure SDK for Key Vault,1.2.4,Direct Dependency,MIT License,PERMISSIVE,NOT_REVIEWED,6d18ca9e-5591-44a1-acf8-998dcde9dab2,edba40d9-1441-47ad-a4c0-2081165db1f6,ad705c59-6893-4980-bdbf-0837f1823cc4
-324,Microsoft Azure client library for File Storage Data Lake,12.30.2,Manually Added,MIT License,PERMISSIVE,NOT_REVIEWED,73ddd538-5dd6-4666-af8d-0b45b1e211f8,8ecf89f6-886f-4308-9382-dae74575a9b7,ad705c59-6893-4980-bdbf-0837f1823cc4
-325,Microsoft Azure common module for Storage,12.36.2,Manually Added,MIT License,PERMISSIVE,NOT_REVIEWED,3f77a470-c549-45ea-a4c9-4924fee700d6,5aafbdab-d57a-4c7c-bd8d-55e09b1de636,ad705c59-6893-4980-bdbf-0837f1823cc4
-326,Microsoft Azure internal Avro module for Storage,12.22.2,Manually Added,MIT License,PERMISSIVE,NOT_REVIEWED,0fd52f45-583a-4a0f-aaa5-b00c10812201,97925aa4-fa7b-477a-a385-1e317b89a41d,ad705c59-6893-4980-bdbf-0837f1823cc4
+324,Microsoft Azure client library for File Storage Data Lake,12.30.3,Direct Dependency,MIT License,PERMISSIVE,NOT_REVIEWED,73ddd538-5dd6-4666-af8d-0b45b1e211f8,e6537e88-4e5f-4141-b508-333e91db1fb2,ad705c59-6893-4980-bdbf-0837f1823cc4
+325,Microsoft Azure common module for Storage,12.36.3,Direct Dependency,MIT License,PERMISSIVE,NOT_REVIEWED,3f77a470-c549-45ea-a4c9-4924fee700d6,ef1b96ca-b985-4478-b913-8e8f0be0343e,ad705c59-6893-4980-bdbf-0837f1823cc4
+326,Microsoft Azure internal Avro module for Storage,12.22.3,Direct Dependency,MIT License,PERMISSIVE,NOT_REVIEWED,0fd52f45-583a-4a0f-aaa5-b00c10812201,1a9a37c2-c9a6-4f22-9b6f-b1184ebc9a89,ad705c59-6893-4980-bdbf-0837f1823cc4
 327,NYTimes-gziphandler,20170623-snapshot-56545f4a,Transitive Dependency,Apache License 2.0,PERMISSIVE,NOT_REVIEWED,3b83fcf8-5107-4c98-ad71-58e9e83fcb95,85b415d7-49b9-4ef2-a37b-c2c2fc24bb62,7cae335f-1193-421e-92f1-8802b4243e93
 328,Netty/Codec/Classes/Quic,4.2.22.Final,Direct Dependency,Apache License 2.0,PERMISSIVE,NOT_REVIEWED,5af952b3-b737-4826-a315-f9ec18dd7191,6f3c5387-9680-4597-90ee-8d2ec3d29ac7,7cae335f-1193-421e-92f1-8802b4243e93
 329,Netty/Codec/Http3,4.2.22.Final,Direct Dependency,Apache License 2.0,PERMISSIVE,NOT_REVIEWED,c5fb647f-0b8b-45cd-b76c-ab59e813eb1c,9da59c4e-6825-4ee1-92f9-c6dce9ccdc63,7cae335f-1193-421e-92f1-8802b4243e93
@@ -408,7 +408,7 @@
 406,asynckit,0.4.0,Transitive Dependency,MIT License,PERMISSIVE,NOT_REVIEWED,43342b9f-3356-4797-9722-ee80bf3cd217,72a38dfa-4b4b-4b49-a621-5da57d3a0831,ad705c59-6893-4980-bdbf-0837f1823cc4
 407,at-least-node,1.0.0,Transitive Dependency,ISC License,PERMISSIVE,NOT_REVIEWED,a9dbf3f6-ed6c-4dfb-80d7-358591cac32a,cb30bcd6-4273-44a6-aaa6-ad9d6d2242d0,14b0b50b-acd2-4fc8-ac65-3b15f9e58260
 408,aws-lambda-go,v1.13.3,Direct Dependency,(The Modified MIT License AND Apache License 2.0),PERMISSIVE,NOT_REVIEWED,65cce23c-04f2-4787-8809-399783e0e7c1,f80e7271-6f26-4a7c-8cfc-0182043fe9ea,"965db28b-4b1e-463e-b3a0-4a74eee00041,7cae335f-1193-421e-92f1-8802b4243e93"
-409,azure-storage-blob,12.37.2,Manually Added,MIT License,PERMISSIVE,NOT_REVIEWED,f37e5764-cc73-4f21-a037-4c481a16b92b,e44fc7b5-df5f-4acd-ae52-522f65ab8a74,ad705c59-6893-4980-bdbf-0837f1823cc4
+409,azure-storage-blob,12.37.3,Direct Dependency,MIT License,PERMISSIVE,NOT_REVIEWED,f37e5764-cc73-4f21-a037-4c481a16b92b,7ada07ac-8893-4f52-8868-4c2c6f73f096,ad705c59-6893-4980-bdbf-0837f1823cc4
 410,babel-loader,8.2.5,Transitive Dependency,MIT License,PERMISSIVE,NOT_REVIEWED,29deb452-ea27-44f9-9659-b63beeb41fc4,375a694a-ef25-45a9-a4d4-f4ac14ae70c1,ad705c59-6893-4980-bdbf-0837f1823cc4
 411,babel-plugin-macros,3.1.0,Transitive Dependency,MIT License,PERMISSIVE,NOT_REVIEWED,49f9ed33-b65a-40d1-97b1-6da20b70268e,f3ed5e76-374d-476c-9f68-8c35ef0424fe,ad705c59-6893-4980-bdbf-0837f1823cc4
 412,babel-plugin-polyfill-corejs3,0.6.0,Transitive Dependency,MIT License,PERMISSIVE,NOT_REVIEWED,d26110e5-da40-4b7e-b006-fbe22d37bb39,bee0111e-ec46-48f5-8f0f-ac2d04a7ae62,ad705c59-6893-4980-bdbf-0837f1823cc4
@@ -418,48 +418,48 @@
 416,babel-traverse,7.9.5,Transitive Dependency,MIT License,PERMISSIVE,NOT_REVIEWED,bd2652a3-74ea-44a9-8889-f3e98aa4dfa0,17016c3d-9942-4e2a-b68e-2cd8fd69e9f6,ad705c59-6893-4980-bdbf-0837f1823cc4
 417,beorn7-perks,v1.0.1,Transitive Dependency,MIT License,PERMISSIVE,NOT_REVIEWED,a160fd2a-ab2a-4d35-8243-5bed42557272,9a891f96-ef74-4ef0-ae30-a33f42945b10,ad705c59-6893-4980-bdbf-0837f1823cc4
 418,beorn7-perks,v1.0.1,Transitive Dependency,MIT License,PERMISSIVE,NOT_REVIEWED,a160fd2a-ab2a-4d35-8243-5bed42557272,9a891f96-ef74-4ef0-ae30-a33f42945b10,ad705c59-6893-4980-bdbf-0837f1823cc4
-419,bits-and-blooms/bitset,v1.22.0,Transitive Dependency,"BSD 3-clause ""New"" or ""Revised"" License",PERMISSIVE,NOT_REVIEWED,046d0c1f-5955-49dc-91cb-29c8c9f49f26,109c194f-ec13-4ab5-aa80-d842318c2ffa,3d238144-44e6-450e-b523-3defbdaed9dc
-420,blackfriday,2.0.1,Direct Dependency,"BSD 2-clause ""Simplified"" License",PERMISSIVE,NOT_REVIEWED,5efc4af3-2eda-490e-9cb9-4d39fc8f6184,a028ccf7-b1f4-435d-be6e-53e84d2c5d63,cc875133-df38-4806-9921-473e0ef01a87
-421,blackfriday,v1.5.2,Direct Dependency,"BSD 3-clause ""New"" or ""Revised"" License",PERMISSIVE,NOT_REVIEWED,5efc4af3-2eda-490e-9cb9-4d39fc8f6184,a410f4a1-bee7-4401-a360-7b33d39f04e9,3d238144-44e6-450e-b523-3defbdaed9dc
-422,blackfriday,v2.1.0,Transitive Dependency,"BSD 2-clause ""Simplified"" License",PERMISSIVE,NOT_REVIEWED,5efc4af3-2eda-490e-9cb9-4d39fc8f6184,f84ebf99-4802-4ca2-9b92-84fd2b86c656,cc875133-df38-4806-9921-473e0ef01a87
-423,blevesearch-segment,v0.9.1,Transitive Dependency,Apache License 2.0,PERMISSIVE,NOT_REVIEWED,8faa776a-76df-4d35-9882-81b33695014e,9d8a9b80-294e-4e52-ac90-dc68851a6935,7cae335f-1193-421e-92f1-8802b4243e93
-424,blevesearch/bleve-mapping-ui,v0.0.0,Files Modified,Apache License 2.0,PERMISSIVE,NOT_REVIEWED,85b9e23f-f8e1-4184-97be-40777f309359,5684dc40-ed33-47b8-b245-d2c02a1efd5b,7cae335f-1193-421e-92f1-8802b4243e93
-425,blevesearch/bleve-mapping-ui,v0.7.0,Direct Dependency,Apache License 2.0,PERMISSIVE,NOT_REVIEWED,85b9e23f-f8e1-4184-97be-40777f309359,3bd80b71-4bd7-44ff-89db-78dbb282f735,7cae335f-1193-421e-92f1-8802b4243e93
-426,blevesearch/geo,v0.2.4,Transitive Dependency,Apache License 2.0,PERMISSIVE,NOT_REVIEWED,96c049ad-00c5-40ae-9039-51a8bc82923b,d450e7e6-e8e9-40c8-8421-eb53133ac020,7cae335f-1193-421e-92f1-8802b4243e93
-427,blevesearch/gtreap,v0.1.1,Transitive Dependency,MIT License,PERMISSIVE,NOT_REVIEWED,99d44401-5963-44e6-a2c8-4cc9d45b196c,a12992a7-3d35-401b-8ed0-eddaf5a635d7,ad705c59-6893-4980-bdbf-0837f1823cc4
-428,blevesearch/stempel,v0.2.0,Transitive Dependency,Apache License 2.0,PERMISSIVE,NOT_REVIEWED,b35c3316-95a4-4400-95ec-b158fc40e714,4b1bb9ac-e620-4101-85c9-8f012854bd42,7cae335f-1193-421e-92f1-8802b4243e93
-429,blevesearch/upsidedown_store_api,v1.0.2,Transitive Dependency,Apache License 2.0,PERMISSIVE,NOT_REVIEWED,e382bdc1-d468-40a3-8ee0-a4eebd5005e6,df76e322-66f2-402a-8e10-795acf675a6e,7cae335f-1193-421e-92f1-8802b4243e93
-430,body-parser,1.20.3,Transitive Dependency,MIT License,PERMISSIVE,NOT_REVIEWED,1e02638b-1f8e-47a7-bb89-b05ba6e0bfc9,13f728b8-3939-43c1-84b4-d7b8a56ba2e2,ad705c59-6893-4980-bdbf-0837f1823cc4
-431,boolbase,1.0.0,Transitive Dependency,ISC License,PERMISSIVE,NOT_REVIEWED,65111b81-8fa3-4e30-bc50-15c8002f5748,5038ddf3-e36f-4569-8e21-448708c83d9d,14b0b50b-acd2-4fc8-ac65-3b15f9e58260
-432,browser-process-hrtime,1.0.0,Transitive Dependency,"BSD 2-clause ""Simplified"" License",PERMISSIVE,NOT_REVIEWED,a19c13f2-9d8b-462a-ad38-573f189b1cf6,b1160389-fa73-4044-b743-4cc7b773a5d9,cc875133-df38-4806-9921-473e0ef01a87
-433,browserify/resolve,1.22.1,Transitive Dependency,MIT License,PERMISSIVE,NOT_REVIEWED,8602b937-e64a-4676-8c00-f66111ec2301,e7640df3-3d15-4569-936c-b064d20b34ce,ad705c59-6893-4980-bdbf-0837f1823cc4
-434,browserify/resolve,2.0.0-next.4,Transitive Dependency,MIT License,PERMISSIVE,NOT_REVIEWED,8602b937-e64a-4676-8c00-f66111ec2301,da0b321e-1832-419a-8793-a6e7398b901d,ad705c59-6893-4980-bdbf-0837f1823cc4
-435,browserify/resolve,v1.17.0,Transitive Dependency,MIT License,PERMISSIVE,NOT_REVIEWED,8602b937-e64a-4676-8c00-f66111ec2301,163a1ebe-77fb-4e78-b7c8-8bb7dcac1036,ad705c59-6893-4980-bdbf-0837f1823cc4
-436,bs-logger,0.2.6,Transitive Dependency,MIT License,PERMISSIVE,NOT_REVIEWED,92c97712-e2a6-4359-947d-5f5d42e86dac,ab5e333e-6719-4495-b81a-39de2d124f86,ad705c59-6893-4980-bdbf-0837f1823cc4
-437,btree,v1.0.1,Transitive Dependency,Apache License 2.0,PERMISSIVE,NOT_REVIEWED,8ae647a1-bdf4-48a5-a491-32142c77f6e0,ea312469-ee65-45ae-8cb1-928aed285253,7cae335f-1193-421e-92f1-8802b4243e93
-438,btree,v1.1.3,Transitive Dependency,Apache License 2.0,PERMISSIVE,NOT_REVIEWED,8ae647a1-bdf4-48a5-a491-32142c77f6e0,2d6a90b1-8ead-4e39-b7e6-ac1a0a0a445d,7cae335f-1193-421e-92f1-8802b4243e93
-439,builtin-modules,3.1.0,Transitive Dependency,MIT License,PERMISSIVE,NOT_REVIEWED,f8fb08e1-b946-4427-aaf1-0e684042bcc4,2ed1fff9-689e-4d38-b179-f241ad49b407,ad705c59-6893-4980-bdbf-0837f1823cc4
-440,builtin-modules,3.3.0,Transitive Dependency,MIT License,PERMISSIVE,NOT_REVIEWED,f8fb08e1-b946-4427-aaf1-0e684042bcc4,dfed5db8-5014-4bd3-94dc-1d593c0e6912,ad705c59-6893-4980-bdbf-0837f1823cc4
-441,bytes.js,3.0.0,Transitive Dependency,MIT License,PERMISSIVE,NOT_REVIEWED,f19400ed-0354-4616-aa6a-524365a21d92,6ee9f00e-a4dd-476d-8f46-639daeee9065,ad705c59-6893-4980-bdbf-0837f1823cc4
-442,bytes.js,3.1.2,Transitive Dependency,MIT License,PERMISSIVE,NOT_REVIEWED,f19400ed-0354-4616-aa6a-524365a21d92,7d06f361-2671-47e6-b50a-2e47428ada1e,ad705c59-6893-4980-bdbf-0837f1823cc4
-443,cacache,15.0.0,Transitive Dependency,ISC License,PERMISSIVE,NOT_REVIEWED,d788f65b-9c15-4e28-ac83-7d75e46827de,2230e899-0379-4325-b053-ad2dd6fadc10,14b0b50b-acd2-4fc8-ac65-3b15f9e58260
-444,cacheable-lookup,2.0.1,Transitive Dependency,MIT License,PERMISSIVE,NOT_REVIEWED,009c4e29-dd44-491f-b71b-63f608df476e,09de0fdb-f74c-4b4a-96e4-cadd498a9727,ad705c59-6893-4980-bdbf-0837f1823cc4
-445,cacheable-request,7.0.1,Transitive Dependency,MIT License,PERMISSIVE,NOT_REVIEWED,e7b092f0-6bd2-4775-99e1-2a3caadd0900,70df40d9-d9d9-4974-8d43-7c81e3fc6519,ad705c59-6893-4980-bdbf-0837f1823cc4
-446,camelcase,5.3.1,Transitive Dependency,MIT License,PERMISSIVE,NOT_REVIEWED,eecb2820-e7dd-4383-b33c-b8da20163a75,44ad08fc-9c5e-4192-bcea-82e45e0788aa,ad705c59-6893-4980-bdbf-0837f1823cc4
+419,big.js,5.2.2,Transitive Dependency,MIT License,PERMISSIVE,NOT_REVIEWED,0764eae2-a948-418c-b32e-3e9b7436c0ed,e107d1f2-02eb-4272-8955-60beb11c6912,ad705c59-6893-4980-bdbf-0837f1823cc4
+420,bits-and-blooms/bitset,v1.22.0,Transitive Dependency,"BSD 3-clause ""New"" or ""Revised"" License",PERMISSIVE,NOT_REVIEWED,046d0c1f-5955-49dc-91cb-29c8c9f49f26,109c194f-ec13-4ab5-aa80-d842318c2ffa,3d238144-44e6-450e-b523-3defbdaed9dc
+421,blackfriday,2.0.1,Direct Dependency,"BSD 2-clause ""Simplified"" License",PERMISSIVE,NOT_REVIEWED,5efc4af3-2eda-490e-9cb9-4d39fc8f6184,a028ccf7-b1f4-435d-be6e-53e84d2c5d63,cc875133-df38-4806-9921-473e0ef01a87
+422,blackfriday,v1.5.2,Direct Dependency,"BSD 3-clause ""New"" or ""Revised"" License",PERMISSIVE,NOT_REVIEWED,5efc4af3-2eda-490e-9cb9-4d39fc8f6184,a410f4a1-bee7-4401-a360-7b33d39f04e9,3d238144-44e6-450e-b523-3defbdaed9dc
+423,blackfriday,v2.1.0,Transitive Dependency,"BSD 2-clause ""Simplified"" License",PERMISSIVE,NOT_REVIEWED,5efc4af3-2eda-490e-9cb9-4d39fc8f6184,f84ebf99-4802-4ca2-9b92-84fd2b86c656,cc875133-df38-4806-9921-473e0ef01a87
+424,blevesearch-segment,v0.9.1,Transitive Dependency,Apache License 2.0,PERMISSIVE,NOT_REVIEWED,8faa776a-76df-4d35-9882-81b33695014e,9d8a9b80-294e-4e52-ac90-dc68851a6935,7cae335f-1193-421e-92f1-8802b4243e93
+425,blevesearch/bleve-mapping-ui,v0.0.0,Files Modified,Apache License 2.0,PERMISSIVE,NOT_REVIEWED,85b9e23f-f8e1-4184-97be-40777f309359,5684dc40-ed33-47b8-b245-d2c02a1efd5b,7cae335f-1193-421e-92f1-8802b4243e93
+426,blevesearch/bleve-mapping-ui,v0.7.0,Direct Dependency,Apache License 2.0,PERMISSIVE,NOT_REVIEWED,85b9e23f-f8e1-4184-97be-40777f309359,3bd80b71-4bd7-44ff-89db-78dbb282f735,7cae335f-1193-421e-92f1-8802b4243e93
+427,blevesearch/geo,v0.2.4,Transitive Dependency,Apache License 2.0,PERMISSIVE,NOT_REVIEWED,96c049ad-00c5-40ae-9039-51a8bc82923b,d450e7e6-e8e9-40c8-8421-eb53133ac020,7cae335f-1193-421e-92f1-8802b4243e93
+428,blevesearch/gtreap,v0.1.1,Transitive Dependency,MIT License,PERMISSIVE,NOT_REVIEWED,99d44401-5963-44e6-a2c8-4cc9d45b196c,a12992a7-3d35-401b-8ed0-eddaf5a635d7,ad705c59-6893-4980-bdbf-0837f1823cc4
+429,blevesearch/stempel,v0.2.0,Transitive Dependency,Apache License 2.0,PERMISSIVE,NOT_REVIEWED,b35c3316-95a4-4400-95ec-b158fc40e714,4b1bb9ac-e620-4101-85c9-8f012854bd42,7cae335f-1193-421e-92f1-8802b4243e93
+430,blevesearch/upsidedown_store_api,v1.0.2,Transitive Dependency,Apache License 2.0,PERMISSIVE,NOT_REVIEWED,e382bdc1-d468-40a3-8ee0-a4eebd5005e6,df76e322-66f2-402a-8e10-795acf675a6e,7cae335f-1193-421e-92f1-8802b4243e93
+431,body-parser,1.20.3,Transitive Dependency,MIT License,PERMISSIVE,NOT_REVIEWED,1e02638b-1f8e-47a7-bb89-b05ba6e0bfc9,13f728b8-3939-43c1-84b4-d7b8a56ba2e2,ad705c59-6893-4980-bdbf-0837f1823cc4
+432,boolbase,1.0.0,Transitive Dependency,ISC License,PERMISSIVE,NOT_REVIEWED,65111b81-8fa3-4e30-bc50-15c8002f5748,5038ddf3-e36f-4569-8e21-448708c83d9d,14b0b50b-acd2-4fc8-ac65-3b15f9e58260
+433,browser-process-hrtime,1.0.0,Transitive Dependency,"BSD 2-clause ""Simplified"" License",PERMISSIVE,NOT_REVIEWED,a19c13f2-9d8b-462a-ad38-573f189b1cf6,b1160389-fa73-4044-b743-4cc7b773a5d9,cc875133-df38-4806-9921-473e0ef01a87
+434,browserify/resolve,1.22.1,Transitive Dependency,MIT License,PERMISSIVE,NOT_REVIEWED,8602b937-e64a-4676-8c00-f66111ec2301,e7640df3-3d15-4569-936c-b064d20b34ce,ad705c59-6893-4980-bdbf-0837f1823cc4
+435,browserify/resolve,2.0.0-next.4,Transitive Dependency,MIT License,PERMISSIVE,NOT_REVIEWED,8602b937-e64a-4676-8c00-f66111ec2301,da0b321e-1832-419a-8793-a6e7398b901d,ad705c59-6893-4980-bdbf-0837f1823cc4
+436,browserify/resolve,v1.17.0,Transitive Dependency,MIT License,PERMISSIVE,NOT_REVIEWED,8602b937-e64a-4676-8c00-f66111ec2301,163a1ebe-77fb-4e78-b7c8-8bb7dcac1036,ad705c59-6893-4980-bdbf-0837f1823cc4
+437,bs-logger,0.2.6,Transitive Dependency,MIT License,PERMISSIVE,NOT_REVIEWED,92c97712-e2a6-4359-947d-5f5d42e86dac,ab5e333e-6719-4495-b81a-39de2d124f86,ad705c59-6893-4980-bdbf-0837f1823cc4
+438,btree,v1.0.1,Transitive Dependency,Apache License 2.0,PERMISSIVE,NOT_REVIEWED,8ae647a1-bdf4-48a5-a491-32142c77f6e0,ea312469-ee65-45ae-8cb1-928aed285253,7cae335f-1193-421e-92f1-8802b4243e93
+439,btree,v1.1.3,Transitive Dependency,Apache License 2.0,PERMISSIVE,NOT_REVIEWED,8ae647a1-bdf4-48a5-a491-32142c77f6e0,2d6a90b1-8ead-4e39-b7e6-ac1a0a0a445d,7cae335f-1193-421e-92f1-8802b4243e93
+440,builtin-modules,3.1.0,Transitive Dependency,MIT License,PERMISSIVE,NOT_REVIEWED,f8fb08e1-b946-4427-aaf1-0e684042bcc4,2ed1fff9-689e-4d38-b179-f241ad49b407,ad705c59-6893-4980-bdbf-0837f1823cc4
+441,builtin-modules,3.3.0,Transitive Dependency,MIT License,PERMISSIVE,NOT_REVIEWED,f8fb08e1-b946-4427-aaf1-0e684042bcc4,dfed5db8-5014-4bd3-94dc-1d593c0e6912,ad705c59-6893-4980-bdbf-0837f1823cc4
+442,bytes.js,3.0.0,Transitive Dependency,MIT License,PERMISSIVE,NOT_REVIEWED,f19400ed-0354-4616-aa6a-524365a21d92,6ee9f00e-a4dd-476d-8f46-639daeee9065,ad705c59-6893-4980-bdbf-0837f1823cc4
+443,bytes.js,3.1.2,Transitive Dependency,MIT License,PERMISSIVE,NOT_REVIEWED,f19400ed-0354-4616-aa6a-524365a21d92,7d06f361-2671-47e6-b50a-2e47428ada1e,ad705c59-6893-4980-bdbf-0837f1823cc4
+444,cacache,15.0.0,Transitive Dependency,ISC License,PERMISSIVE,NOT_REVIEWED,d788f65b-9c15-4e28-ac83-7d75e46827de,2230e899-0379-4325-b053-ad2dd6fadc10,14b0b50b-acd2-4fc8-ac65-3b15f9e58260
+445,cacheable-lookup,2.0.1,Transitive Dependency,MIT License,PERMISSIVE,NOT_REVIEWED,009c4e29-dd44-491f-b71b-63f608df476e,09de0fdb-f74c-4b4a-96e4-cadd498a9727,ad705c59-6893-4980-bdbf-0837f1823cc4
+446,cacheable-request,7.0.1,Transitive Dependency,MIT License,PERMISSIVE,NOT_REVIEWED,e7b092f0-6bd2-4775-99e1-2a3caadd0900,70df40d9-d9d9-4974-8d43-7c81e3fc6519,ad705c59-6893-4980-bdbf-0837f1823cc4
 447,camelcase,5.3.1,Transitive Dependency,MIT License,PERMISSIVE,NOT_REVIEWED,eecb2820-e7dd-4383-b33c-b8da20163a75,44ad08fc-9c5e-4192-bcea-82e45e0788aa,ad705c59-6893-4980-bdbf-0837f1823cc4
-448,camelcase,6.3.0,Transitive Dependency,MIT License,PERMISSIVE,NOT_REVIEWED,eecb2820-e7dd-4383-b33c-b8da20163a75,e7351cbc-20cc-4cf6-bf4c-301070f4eec9,ad705c59-6893-4980-bdbf-0837f1823cc4
-449,caniuse-api,3.0.0,Transitive Dependency,MIT License,PERMISSIVE,NOT_REVIEWED,8c5c370b-e186-4455-b819-82662a1d2338,56f66dc8-0bc9-4ec5-9dbf-1e293da7e07c,ad705c59-6893-4980-bdbf-0837f1823cc4
-450,cbdeps::prometheus,2.53.5,Manually Added,Unknown License,UNKNOWN,NOT_REVIEWED,02047c89-7a83-4481-8444-21e225ef33f2,3d7c75e1-8898-456e-95a7-a1e8d5f664dd,00000000-0010-0000-0000-000000000000
-451,cenkalti/backoff,v2.2.1,Direct Dependency,MIT License,PERMISSIVE,NOT_REVIEWED,6f94ff16-df86-48dd-82bf-10cbe747809f,3abf5e4a-4fec-49d4-b68f-7a7d3fca6da8,ad705c59-6893-4980-bdbf-0837f1823cc4
-452,cenkalti/backoff,v4.3.0,Transitive Dependency,MIT License,PERMISSIVE,NOT_REVIEWED,6f94ff16-df86-48dd-82bf-10cbe747809f,5aa93dd6-ef51-4c07-8eee-a908a50d5e5b,ad705c59-6893-4980-bdbf-0837f1823cc4
+448,camelcase,5.3.1,Transitive Dependency,MIT License,PERMISSIVE,NOT_REVIEWED,eecb2820-e7dd-4383-b33c-b8da20163a75,44ad08fc-9c5e-4192-bcea-82e45e0788aa,ad705c59-6893-4980-bdbf-0837f1823cc4
+449,camelcase,6.3.0,Transitive Dependency,MIT License,PERMISSIVE,NOT_REVIEWED,eecb2820-e7dd-4383-b33c-b8da20163a75,e7351cbc-20cc-4cf6-bf4c-301070f4eec9,ad705c59-6893-4980-bdbf-0837f1823cc4
+450,caniuse-api,3.0.0,Transitive Dependency,MIT License,PERMISSIVE,NOT_REVIEWED,8c5c370b-e186-4455-b819-82662a1d2338,56f66dc8-0bc9-4ec5-9dbf-1e293da7e07c,ad705c59-6893-4980-bdbf-0837f1823cc4
+451,cbdeps::prometheus,2.53.5,Manually Added,Unknown License,UNKNOWN,NOT_REVIEWED,02047c89-7a83-4481-8444-21e225ef33f2,3d7c75e1-8898-456e-95a7-a1e8d5f664dd,00000000-0010-0000-0000-000000000000
+452,cenkalti/backoff,v2.2.1,Direct Dependency,MIT License,PERMISSIVE,NOT_REVIEWED,6f94ff16-df86-48dd-82bf-10cbe747809f,3abf5e4a-4fec-49d4-b68f-7a7d3fca6da8,ad705c59-6893-4980-bdbf-0837f1823cc4
 453,cenkalti/backoff,v4.3.0,Transitive Dependency,MIT License,PERMISSIVE,NOT_REVIEWED,6f94ff16-df86-48dd-82bf-10cbe747809f,5aa93dd6-ef51-4c07-8eee-a908a50d5e5b,ad705c59-6893-4980-bdbf-0837f1823cc4
-454,cenkalti/backoff,v5.0.3,Transitive Dependency,MIT License,PERMISSIVE,NOT_REVIEWED,6f94ff16-df86-48dd-82bf-10cbe747809f,91a23895-4a45-4dc0-8221-b3a80115f466,ad705c59-6893-4980-bdbf-0837f1823cc4
-455,census-ecosystem/opencensus-go-exporter-aws,20230502-snapshot-15967c81,Transitive Dependency,Apache License 2.0,PERMISSIVE,NOT_REVIEWED,907fa065-e8e9-4dd5-be7d-8cbbbb530a72,ce64455c-9e0b-4b92-a1f2-bc9b3838ac15,7cae335f-1193-421e-92f1-8802b4243e93
-456,cheerio,1.0.0-rc.12,Transitive Dependency,MIT License,PERMISSIVE,NOT_REVIEWED,9a5fef7d-a509-48de-a5d7-10e840b833a9,e82fdfac-bb45-426f-b047-e577954199e1,ad705c59-6893-4980-bdbf-0837f1823cc4
-457,chzyer/logex,v1.1.10,Direct Dependency,MIT License,PERMISSIVE,NOT_REVIEWED,adae0448-b8ec-4eff-858f-2c71c568791b,e71b6a76-2ef9-470b-89c0-7ea981223335,ad705c59-6893-4980-bdbf-0837f1823cc4
-458,ci-info,3.4.0,Transitive Dependency,MIT License,PERMISSIVE,NOT_REVIEWED,89e21154-e5ae-4329-b266-1ef8ebb0165a,77c3aca4-cd0f-46ad-99ec-188e0696dd17,ad705c59-6893-4980-bdbf-0837f1823cc4
-459,circonus-labs/circonusllhist,v0.1.3,Transitive Dependency,"BSD 3-clause ""New"" or ""Revised"" License",PERMISSIVE,NOT_REVIEWED,2b77c760-61dd-4ecf-bb72-dd4098ca4e53,c066be56-2deb-4e64-ba4e-7a3b0c068261,3d238144-44e6-450e-b523-3defbdaed9dc
-460,cjs-module-lexer,1.2.2,Transitive Dependency,MIT License,PERMISSIVE,NOT_REVIEWED,40c37aee-e024-4202-8ed2-3fe692028cb6,71737c9d-bd67-4ac8-8da9-45be84bc8ee0,ad705c59-6893-4980-bdbf-0837f1823cc4
+454,cenkalti/backoff,v4.3.0,Transitive Dependency,MIT License,PERMISSIVE,NOT_REVIEWED,6f94ff16-df86-48dd-82bf-10cbe747809f,5aa93dd6-ef51-4c07-8eee-a908a50d5e5b,ad705c59-6893-4980-bdbf-0837f1823cc4
+455,cenkalti/backoff,v5.0.3,Transitive Dependency,MIT License,PERMISSIVE,NOT_REVIEWED,6f94ff16-df86-48dd-82bf-10cbe747809f,91a23895-4a45-4dc0-8221-b3a80115f466,ad705c59-6893-4980-bdbf-0837f1823cc4
+456,census-ecosystem/opencensus-go-exporter-aws,20230502-snapshot-15967c81,Transitive Dependency,Apache License 2.0,PERMISSIVE,NOT_REVIEWED,907fa065-e8e9-4dd5-be7d-8cbbbb530a72,ce64455c-9e0b-4b92-a1f2-bc9b3838ac15,7cae335f-1193-421e-92f1-8802b4243e93
+457,cheerio,1.0.0-rc.12,Transitive Dependency,MIT License,PERMISSIVE,NOT_REVIEWED,9a5fef7d-a509-48de-a5d7-10e840b833a9,e82fdfac-bb45-426f-b047-e577954199e1,ad705c59-6893-4980-bdbf-0837f1823cc4
+458,chzyer/logex,v1.1.10,Direct Dependency,MIT License,PERMISSIVE,NOT_REVIEWED,adae0448-b8ec-4eff-858f-2c71c568791b,e71b6a76-2ef9-470b-89c0-7ea981223335,ad705c59-6893-4980-bdbf-0837f1823cc4
+459,ci-info,3.4.0,Transitive Dependency,MIT License,PERMISSIVE,NOT_REVIEWED,89e21154-e5ae-4329-b266-1ef8ebb0165a,77c3aca4-cd0f-46ad-99ec-188e0696dd17,ad705c59-6893-4980-bdbf-0837f1823cc4
+460,circonus-labs/circonusllhist,v0.1.3,Transitive Dependency,"BSD 3-clause ""New"" or ""Revised"" License",PERMISSIVE,NOT_REVIEWED,2b77c760-61dd-4ecf-bb72-dd4098ca4e53,c066be56-2deb-4e64-ba4e-7a3b0c068261,3d238144-44e6-450e-b523-3defbdaed9dc
 461,clean-stack,2.2.0,Transitive Dependency,MIT License,PERMISSIVE,NOT_REVIEWED,cf6e64a7-b597-4758-bc79-51aec9e497ce,9ac41c05-3d70-496f-91bc-2f18e16f8339,ad705c59-6893-4980-bdbf-0837f1823cc4
 462,cli-cursor,2.1.0,Transitive Dependency,MIT License,PERMISSIVE,NOT_REVIEWED,086f28cb-78b2-4d6b-904e-c917b3980032,61602978-0e64-4f4f-92a1-4acb54d69784,ad705c59-6893-4980-bdbf-0837f1823cc4
 463,client9/misspell,v0.3.4,Direct Dependency,"(MIT License AND BSD 3-clause ""New"" or ""Revised"" License)",PERMISSIVE,NOT_REVIEWED,c7a98b03-bec3-4b84-aff9-12928aa06fe0,35685644-f800-40ae-8813-931a5b8379ce,"3d238144-44e6-450e-b523-3defbdaed9dc,ad705c59-6893-4980-bdbf-0837f1823cc4"
@@ -653,7 +653,7 @@
 651,errcheck,v1.5.0-alpha,Transitive Dependency,MIT License,PERMISSIVE,NOT_REVIEWED,747d6c9f-bc63-4e7d-8e1d-8d1cb73c4ceb,acd8d828-c88c-4634-960c-2f53b622d6ac,ad705c59-6893-4980-bdbf-0837f1823cc4
 652,errno,0.1.7,Transitive Dependency,MIT License,PERMISSIVE,NOT_REVIEWED,ba7ed82f-97e8-4656-be26-0aac7dfaf568,affa7cc7-4a0f-4c59-9f2f-8a08eff42c28,ad705c59-6893-4980-bdbf-0837f1823cc4
 653,error-prone annotations,2.52.0,Direct Dependency,Apache License 2.0,PERMISSIVE,NOT_REVIEWED,40efa0ac-10f0-46c5-a8a8-6f627b3fd59c,7c6cc0bd-1b96-4975-9b83-a0dfaac415f4,7cae335f-1193-421e-92f1-8802b4243e93
-654,error-prone annotations,2.53.0,Manually Added,Apache License 2.0,PERMISSIVE,NOT_REVIEWED,40efa0ac-10f0-46c5-a8a8-6f627b3fd59c,74dca1db-0940-4a98-9277-0034a26c0422,7cae335f-1193-421e-92f1-8802b4243e93
+654,error-prone annotations,2.54.0,Direct Dependency,Apache License 2.0,PERMISSIVE,NOT_REVIEWED,40efa0ac-10f0-46c5-a8a8-6f627b3fd59c,e13d2189-28a8-4b4b-a274-4dfcd28f8dc8,7cae335f-1193-421e-92f1-8802b4243e93
 655,es-abstract,1.17.6,Transitive Dependency,MIT License,PERMISSIVE,NOT_REVIEWED,d4278c8c-b973-402a-b31d-46af2621769c,78823d0f-3112-4568-9158-da25da46f7c3,ad705c59-6893-4980-bdbf-0837f1823cc4
 656,es-abstract,1.20.3,Transitive Dependency,MIT License,PERMISSIVE,NOT_REVIEWED,d4278c8c-b973-402a-b31d-46af2621769c,7ab96b29-47b7-482e-b0ac-253cea9bf087,ad705c59-6893-4980-bdbf-0837f1823cc4
 657,es-array-method-boxes-properly,1.0.0,Transitive Dependency,MIT License,PERMISSIVE,NOT_REVIEWED,d1e6445a-e6da-4f44-8e07-5c5e421fc471,ae2a7dd1-73e3-4335-8f0e-d357efbf1869,ad705c59-6893-4980-bdbf-0837f1823cc4
@@ -1041,8 +1041,8 @@
 1039,jackson-annotations,2.23,Direct Dependency,Apache License 2.0,PERMISSIVE,NOT_REVIEWED,d5b90213-52f8-4429-b3c7-ed582af929d2,5e30f0fc-1245-4108-a7a6-769abe018ddc,7cae335f-1193-421e-92f1-8802b4243e93
 1040,jackson-core,1.9.14-atlassian-6,Direct Dependency,(GNU Lesser General Public License v2.1 or later OR Apache License 2.0),"PERMISSIVE,WEAK_RECIPROCAL",NOT_REVIEWED,4c08d575-40e5-4778-acd6-b76230f3a895,8176df46-d301-4cb9-a771-0aa5a80d32ba,"7cae335f-1193-421e-92f1-8802b4243e93,cff110eb-f85c-445c-9d3b-00a04b7f4cf0"
 1041,jackson-core,2.21.9,Direct Dependency,Apache License 2.0,PERMISSIVE,NOT_REVIEWED,4c08d575-40e5-4778-acd6-b76230f3a895,41428c73-4282-4c19-b0f8-b3d86556fe41,7cae335f-1193-421e-92f1-8802b4243e93
-1042,jackson-core,2.23.0,Manually Added,Apache License 2.0,PERMISSIVE,NOT_REVIEWED,4c08d575-40e5-4778-acd6-b76230f3a895,1a54f6e4-1925-4309-952d-3f98927bda58,7cae335f-1193-421e-92f1-8802b4243e93
-1043,jackson-dataformat-xml,2.23.0,Manually Added,Apache License 2.0,PERMISSIVE,NOT_REVIEWED,cf1cb7a7-c423-49fe-8089-d6be5f6f68c9,6332bf5c-6cf2-44b6-b9b4-d1f329211ad1,7cae335f-1193-421e-92f1-8802b4243e93
+1042,jackson-core,2.23.1,Direct Dependency,Apache License 2.0,PERMISSIVE,NOT_REVIEWED,4c08d575-40e5-4778-acd6-b76230f3a895,9afa0106-bdd3-496e-a3d0-3687092d7367,7cae335f-1193-421e-92f1-8802b4243e93
+1043,jackson-dataformat-xml,2.23.1,Direct Dependency,Apache License 2.0,PERMISSIVE,NOT_REVIEWED,cf1cb7a7-c423-49fe-8089-d6be5f6f68c9,30c1f16f-6b45-4fa3-8ccd-9f858c592452,7cae335f-1193-421e-92f1-8802b4243e93
 1044,jake,10.8.5,Transitive Dependency,Apache License 2.0,PERMISSIVE,NOT_REVIEWED,213c6ce1-fd64-42e3-aea5-97510ebd2cdc,17c86258-8045-4111-afde-53f5400815c2,7cae335f-1193-421e-92f1-8802b4243e93
 1045,jbcrypt,0.4,Direct Dependency,ISC License,PERMISSIVE,NOT_REVIEWED,0e605e55-53f9-475e-8b41-ea157d93ebd2,397e90b8-134b-42bb-a0f5-19e0675ab52d,14b0b50b-acd2-4fc8-ac65-3b15f9e58260
 1046,jemalloc,5.2.1,Manually Added,"BSD 2-clause ""Simplified"" License",PERMISSIVE,NOT_REVIEWED,2504dce9-b1c9-4037-9b03-8a222d9a1570,97f943a4-ce54-4be8-a057-0dc21278248c,cc875133-df38-4806-9921-473e0ef01a87
@@ -1868,18 +1868,18 @@
 1866,Esprima,4.0.1,Transitive Dependency,"BSD 2-clause ""Simplified"" License",PERMISSIVE,NOT_REVIEWED,930ff051-071e-42df-8486-a96100d2f071,2f9f8b70-2b26-430d-85c1-1d9fac0338b2,cc875133-df38-4806-9921-473e0ef01a87
 1867,Esprima,4.0.1,Transitive Dependency,"BSD 2-clause ""Simplified"" License",PERMISSIVE,NOT_REVIEWED,930ff051-071e-42df-8486-a96100d2f071,2f9f8b70-2b26-430d-85c1-1d9fac0338b2,cc875133-df38-4806-9921-473e0ef01a87
 1868,Flogger System Backend,0.7.1,Direct Dependency,Apache License 2.0,PERMISSIVE,NOT_REVIEWED,484ba09e-2c27-41be-979c-feec2871f77b,519e7e61-dfaa-4188-a61f-0103a1aa362f,7cae335f-1193-421e-92f1-8802b4243e93
-1869,GAX (Google Api eXtensions),2.92.0,Manually Added,"BSD 3-clause ""New"" or ""Revised"" License",PERMISSIVE,NOT_REVIEWED,4570c08f-13cc-4e18-822e-d824c2958f7d,299fcef3-7d26-4603-8a03-adcde33a45aa,3d238144-44e6-450e-b523-3defbdaed9dc
+1869,GAX (Google Api eXtensions),2.94.0,Direct Dependency,"BSD 3-clause ""New"" or ""Revised"" License",PERMISSIVE,NOT_REVIEWED,4570c08f-13cc-4e18-822e-d824c2958f7d,c3f24581-0701-421f-89ba-e9931b26c13b,3d238144-44e6-450e-b523-3defbdaed9dc
 1870,GNU Objective-C++ Compiler,13.2.0,Manually Added,GNU General Public License v3.0 w/GCC Runtime Library exception,RECIPROCAL,REVIEWED,044f7df2-dcec-4354-b11c-b8c5798f2fa1,58cbd2b5-a003-49fd-ada9-d2cbbb767d15,3a5d4424-557d-49fa-9416-71c06026fe07
 1871,Go Testify,v1.10.0,Direct Dependency,MIT License,PERMISSIVE,NOT_REVIEWED,5271cd46-d193-4af5-b2c2-50a07751f580,a38ebf4c-4f3a-43eb-97db-bc15d0a76224,ad705c59-6893-4980-bdbf-0837f1823cc4
 1872,Go Testify,v1.11.1,Direct Dependency,MIT License,PERMISSIVE,NOT_REVIEWED,5271cd46-d193-4af5-b2c2-50a07751f580,c42f85e0-6129-469d-9469-b152982010c2,ad705c59-6893-4980-bdbf-0837f1823cc4
 1873,Go Testify,v1.12.1,Direct Dependency,MIT License,PERMISSIVE,NOT_REVIEWED,5271cd46-d193-4af5-b2c2-50a07751f580,4915ba1e-2878-407e-a8c5-3fe19d0e7686,ad705c59-6893-4980-bdbf-0837f1823cc4
 1874,Golint,20180702-snapshot-06c8688d,Direct Dependency,"BSD 3-clause ""New"" or ""Revised"" License",PERMISSIVE,NOT_REVIEWED,bb522269-d782-4f0f-bdfe-555fbee403f0,b2a2dd9f-4633-4c35-9074-fae62e2d9a48,3d238144-44e6-450e-b523-3defbdaed9dc
-1875,Google API Common,2.75.0,Manually Added,"BSD 3-clause ""New"" or ""Revised"" License",PERMISSIVE,NOT_REVIEWED,a5d8e1f5-bc8d-4e0c-890b-113fbd86ade9,f73ed98e-12f5-40a1-b895-e34cd39d235e,3d238144-44e6-450e-b523-3defbdaed9dc
+1875,Google API Common,2.77.0,Direct Dependency,"BSD 3-clause ""New"" or ""Revised"" License",PERMISSIVE,NOT_REVIEWED,a5d8e1f5-bc8d-4e0c-890b-113fbd86ade9,7f15d62b-e93e-4ee9-9f26-6ccfd8904a81,3d238144-44e6-450e-b523-3defbdaed9dc
 1876,Google Android Annotations Library,4.1.1.4,Direct Dependency,Apache License 2.0,PERMISSIVE,NOT_REVIEWED,20a0dd58-8d5a-4bb4-b4ec-eab519b874db,930706c2-3fd5-4287-b368-b42aaf24918f,7cae335f-1193-421e-92f1-8802b4243e93
 1877,Google App Engine extensions to the Google HTTP Client Library for Java.,2.2.0,Manually Added,Apache License 2.0,PERMISSIVE,NOT_REVIEWED,0a9cffc0-d645-4549-80b0-0ac2c0da2031,389adaec-cd88-49df-9f81-f907452e4b2e,7cae335f-1193-421e-92f1-8802b4243e93
-1878,Google Auth Library for Java,1.59.0,Manually Added,"BSD 3-clause ""New"" or ""Revised"" License",PERMISSIVE,NOT_REVIEWED,bd222a6a-9b55-4dab-9d5a-b856a0af5f61,33cc4500-13d1-4aa0-9d23-950e6b083ed8,3d238144-44e6-450e-b523-3defbdaed9dc
-1879,Google Cloud Monitoring,3.105.0,Manually Added,Apache License 2.0,PERMISSIVE,NOT_REVIEWED,48ce7452-8b17-43f6-b194-9b499ee76964,0bbe70be-34db-4fa6-a557-ceaf3184fc41,7cae335f-1193-421e-92f1-8802b4243e93
-1880,Google Cloud Storage,2.80.0,Manually Added,Apache License 2.0,PERMISSIVE,NOT_REVIEWED,a8248f94-c476-4e28-aaaa-7443e9c5b2af,8e751877-52ff-4a9b-a6c3-f9e7d1640e85,7cae335f-1193-421e-92f1-8802b4243e93
+1878,Google Auth Library for Java,1.61.0,Direct Dependency,"BSD 3-clause ""New"" or ""Revised"" License",PERMISSIVE,NOT_REVIEWED,bd222a6a-9b55-4dab-9d5a-b856a0af5f61,9fcc5931-e6d8-4d1c-bf59-e7973f099cbd,3d238144-44e6-450e-b523-3defbdaed9dc
+1879,Google Cloud Monitoring,3.107.0,Direct Dependency,Apache License 2.0,PERMISSIVE,NOT_REVIEWED,48ce7452-8b17-43f6-b194-9b499ee76964,e937d992-bf06-421d-baa5-0f7bc18dcaa2,7cae335f-1193-421e-92f1-8802b4243e93
+1880,Google Cloud Storage,2.82.0,Direct Dependency,Apache License 2.0,PERMISSIVE,NOT_REVIEWED,a8248f94-c476-4e28-aaaa-7443e9c5b2af,18e73d8f-3e2c-4e53-8ad4-c3d7199c4636,7cae335f-1193-421e-92f1-8802b4243e93
 1881,Google HTTP Client Library for Java,2.2.0,Manually Added,Apache License 2.0,PERMISSIVE,NOT_REVIEWED,01bdf555-79c6-46ff-989a-9e8c4709cc62,14c58b9f-531b-483b-8285-65419d122955,7cae335f-1193-421e-92f1-8802b4243e93
 1882,Google Logger,0.7.1,Direct Dependency,Apache License 2.0,PERMISSIVE,NOT_REVIEWED,e773fc8f-987f-4940-b453-339e6babfe4f,48982d15-eead-4cac-a7ea-2175bfc67daf,7cae335f-1193-421e-92f1-8802b4243e93
 1883,GoogleCloudPlatform/opentelemetry-operations-go,detectors/gcp/v1.27.0,Transitive Dependency,Apache License 2.0,PERMISSIVE,NOT_REVIEWED,f40d086c-df23-490a-90c3-5749af956f63,e98a2f2c-0a6a-46e5-90c2-5e2c9208df04,7cae335f-1193-421e-92f1-8802b4243e93
@@ -1909,7 +1909,7 @@
 1907,Log4J Commons Logging Bridge,2.26.1,Direct Dependency,Apache License 2.0,PERMISSIVE,NOT_REVIEWED,49903db1-49a3-4670-b893-4a3502a0ab5f,a13b9625-89e3-4d38-a0cf-dcd06d292215,7cae335f-1193-421e-92f1-8802b4243e93
 1908,Microsoft Azure Java JSON Library,1.5.1,Direct Dependency,MIT License,PERMISSIVE,NOT_REVIEWED,0e247ea6-cb6f-4e97-a9f0-27780afe1944,692827cb-7224-42c1-be7d-027bb81ae508,ad705c59-6893-4980-bdbf-0837f1823cc4
 1909,Microsoft Azure Java XML Library,1.2.1,Direct Dependency,MIT License,PERMISSIVE,NOT_REVIEWED,d2f4722f-f2bc-4570-987e-f8b674886638,7a18154b-77b2-4f6b-86e8-8b0c71293b22,ad705c59-6893-4980-bdbf-0837f1823cc4
-1910,Microsoft Azure client library for Identity,1.19.0,Manually Added,MIT License,PERMISSIVE,NOT_REVIEWED,ea2ea544-c9a7-474a-8858-a33e9208fd91,39b8713c-faad-4ee4-954c-156c8c547d5d,ad705c59-6893-4980-bdbf-0837f1823cc4
+1910,Microsoft Azure client library for Identity,1.19.1,Direct Dependency,MIT License,PERMISSIVE,NOT_REVIEWED,ea2ea544-c9a7-474a-8858-a33e9208fd91,d20c6c95-e21f-49a2-9fa6-8bfa93e3a886,ad705c59-6893-4980-bdbf-0837f1823cc4
 1911,Microsoft Windows Azure Storage Client SDK,8.6.6,Direct Dependency,Apache License 2.0,PERMISSIVE,NOT_REVIEWED,93af8347-87ff-4080-955f-9f0acd4ecf42,f128ebf4-ffa9-4ccb-b8b2-acbc5f4b1ea9,7cae335f-1193-421e-92f1-8802b4243e93
 1912,Microsoft-go-winio,v0.6.1,Transitive Dependency,MIT License,PERMISSIVE,NOT_REVIEWED,e94932a8-acd0-4201-8c1d-8d0a669da04a,366f30b8-0df2-4073-b2d8-a44c336301a8,ad705c59-6893-4980-bdbf-0837f1823cc4
 1913,Microsoft-go-winio,v0.6.2,Transitive Dependency,MIT License,PERMISSIVE,NOT_REVIEWED,e94932a8-acd0-4201-8c1d-8d0a669da04a,10367c57-0f4e-4140-a18b-7bafc11dffc6,ad705c59-6893-4980-bdbf-0837f1823cc4
@@ -1928,8 +1928,8 @@
 1926,Prometheus Java Simpleclient,0.16.0,Direct Dependency,Apache License 2.0,PERMISSIVE,NOT_REVIEWED,d1e3f92a-1b37-4aa2-99e9-ee579ecab98f,ce026a03-8c4c-49f8-80c7-64ce508882b0,7cae335f-1193-421e-92f1-8802b4243e93
 1927,Prometheus Java Span Context Supplier - OpenTelemetry,0.16.0,Direct Dependency,Apache License 2.0,PERMISSIVE,NOT_REVIEWED,c587b8da-b129-4885-9841-d48b5502c580,bd6f8af3-6551-4366-8af0-def3d62febc1,7cae335f-1193-421e-92f1-8802b4243e93
 1928,Proto Google Common Protos,2.48.0,Direct Dependency,Apache License 2.0,PERMISSIVE,NOT_REVIEWED,bcb4fb16-c588-440e-873f-e1fb57f06033,4a479d3c-dc61-4e7d-99cc-faa3eb3ba324,7cae335f-1193-421e-92f1-8802b4243e93
-1929,Proto Google Common Protos,2.83.0,Manually Added,Apache License 2.0,PERMISSIVE,NOT_REVIEWED,bcb4fb16-c588-440e-873f-e1fb57f06033,5853febf-3739-4cbd-932d-a18e2afec8f2,7cae335f-1193-421e-92f1-8802b4243e93
-1930,Protocol Buffer Java Util Package,4.36.2,Manually Added,"BSD 3-clause ""New"" or ""Revised"" License",PERMISSIVE,NOT_REVIEWED,eeb69b86-71ee-4578-b82a-15726248b259,d5ce217b-a3d1-478b-84b0-797b37db3912,3d238144-44e6-450e-b523-3defbdaed9dc
+1929,Proto Google Common Protos,2.85.0,Direct Dependency,Apache License 2.0,PERMISSIVE,NOT_REVIEWED,bcb4fb16-c588-440e-873f-e1fb57f06033,08b1c1c1-107c-43ca-a036-8880a810f412,7cae335f-1193-421e-92f1-8802b4243e93
+1930,Protocol Buffer Java Util Package,4.37.1,Direct Dependency,"BSD 3-clause ""New"" or ""Revised"" License",PERMISSIVE,NOT_REVIEWED,eeb69b86-71ee-4578-b82a-15726248b259,98efc6ee-c07b-4ac2-bc40-4b13c8cc3662,3d238144-44e6-450e-b523-3defbdaed9dc
 1931,Punycode.js,2.1.1,Transitive Dependency,MIT License,PERMISSIVE,NOT_REVIEWED,d2a5d612-5215-4b64-a9f3-88b94570677b,06525991-81d6-4c41-82f5-721fa976d19a,ad705c59-6893-4980-bdbf-0837f1823cc4
 1932,Punycode.js,2.1.1,Transitive Dependency,MIT License,PERMISSIVE,NOT_REVIEWED,d2a5d612-5215-4b64-a9f3-88b94570677b,06525991-81d6-4c41-82f5-721fa976d19a,ad705c59-6893-4980-bdbf-0837f1823cc4
 1933,Punycode.js,2.3.1,Transitive Dependency,MIT License,PERMISSIVE,NOT_REVIEWED,d2a5d612-5215-4b64-a9f3-88b94570677b,448017d5-2031-4b97-b89e-99115edef2a0,ad705c59-6893-4980-bdbf-0837f1823cc4
@@ -2090,50 +2090,50 @@
 2088,benbjohnson-clock,v1.3.5,Transitive Dependency,MIT License,PERMISSIVE,NOT_REVIEWED,409a80e3-62ed-4c60-9a9c-d29b744ca497,03732e28-2c79-4dfe-83d7-89408f642685,ad705c59-6893-4980-bdbf-0837f1823cc4
 2089,bgentry-speakeasy,0.1.0,Transitive Dependency,Apache License 2.0,PERMISSIVE,NOT_REVIEWED,ad66a430-c251-4e76-9f51-29c7916fc324,6a1ff730-b208-4bf0-b0c2-30019069156b,7cae335f-1193-421e-92f1-8802b4243e93
 2090,bgentry-speakeasy,0.1.0,Transitive Dependency,Apache License 2.0,PERMISSIVE,NOT_REVIEWED,ad66a430-c251-4e76-9f51-29c7916fc324,6a1ff730-b208-4bf0-b0c2-30019069156b,7cae335f-1193-421e-92f1-8802b4243e93
-2091,big.js,5.2.2,Transitive Dependency,MIT License,PERMISSIVE,NOT_REVIEWED,adf3829f-0fdd-46fa-bdbe-373f300c72ff,bb8fdf88-dc6a-4518-9ba3-a2086e75a606,ad705c59-6893-4980-bdbf-0837f1823cc4
-2092,binary-extensions,v2.2.0,Transitive Dependency,MIT License,PERMISSIVE,NOT_REVIEWED,3fa2abd2-94f5-45c1-9af9-b50a539711bd,89207637-d9e5-4dda-94d5-13ac70a9c964,ad705c59-6893-4980-bdbf-0837f1823cc4
-2093,blevesearch-go-porterstemmer,v1.0.3,Transitive Dependency,MIT License,PERMISSIVE,NOT_REVIEWED,e6c8db90-6806-4bb4-8082-b9dbebe112a1,29cf0605-12a9-4ac8-b393-173a776ebab2,ad705c59-6893-4980-bdbf-0837f1823cc4
-2094,blevesearch/bleve_index_api,v1.3.0,Direct Dependency,Apache License 2.0,PERMISSIVE,NOT_REVIEWED,a296fd1a-92bc-4d58-9f7e-87bb99a2fe00,a370ec6f-8da8-4da7-94db-381863882964,7cae335f-1193-421e-92f1-8802b4243e93
-2095,blevesearch/mmap-go,v1.0.4,Transitive Dependency,"BSD 3-clause ""New"" or ""Revised"" License",PERMISSIVE,NOT_REVIEWED,8bb1bc20-8620-4b95-ab65-1c28ad565c33,fabeef83-160d-41e6-938e-1d907e70c3ae,3d238144-44e6-450e-b523-3defbdaed9dc
-2096,blevesearch/scorch_segment_api,v2.4.0,Transitive Dependency,Apache License 2.0,PERMISSIVE,NOT_REVIEWED,4a7e576b-8e1f-44d7-8f2e-ecccc3d82171,0f5659f5-46e5-4205-882d-9d941beb6ae6,7cae335f-1193-421e-92f1-8802b4243e93
-2097,blevesearch/snowballstem,v0.9.0,Transitive Dependency,"BSD 3-clause ""New"" or ""Revised"" License",PERMISSIVE,NOT_REVIEWED,fced2be5-9647-4dfa-bf94-323c59681ef7,7a98adfa-6fcd-4d08-a1ca-3b1cc2d16c01,3d238144-44e6-450e-b523-3defbdaed9dc
-2098,bonjour-service,1.0.14,Transitive Dependency,MIT License,PERMISSIVE,NOT_REVIEWED,13a3debe-e441-4b44-b630-34cea9c5093d,e422ea24-d482-4bfd-9dee-e510d9e83a7d,ad705c59-6893-4980-bdbf-0837f1823cc4
-2099,brace-expansion,1.1.12,Transitive Dependency,MIT License,PERMISSIVE,NOT_REVIEWED,359c18ec-ccec-40f9-8a12-2190783a4e22,b4bb3d72-5adc-445c-a3e9-dd85d84e66f3,ad705c59-6893-4980-bdbf-0837f1823cc4
-2100,brace-expansion,1.1.15,Transitive Dependency,MIT License,PERMISSIVE,NOT_REVIEWED,359c18ec-ccec-40f9-8a12-2190783a4e22,6b367799-5fdd-44c5-9d2a-18385417b157,ad705c59-6893-4980-bdbf-0837f1823cc4
-2101,brace-expansion,2.0.2,Transitive Dependency,MIT License,PERMISSIVE,NOT_REVIEWED,359c18ec-ccec-40f9-8a12-2190783a4e22,33babc24-49db-4eb6-89a0-a6d63bb66ef1,ad705c59-6893-4980-bdbf-0837f1823cc4
-2102,brace-expansion,2.0.3,Transitive Dependency,MIT License,PERMISSIVE,NOT_REVIEWED,359c18ec-ccec-40f9-8a12-2190783a4e22,5058caa5-2d19-4857-b118-4629d24d9aed,ad705c59-6893-4980-bdbf-0837f1823cc4
-2103,braces,3.0.3,Transitive Dependency,MIT License,PERMISSIVE,NOT_REVIEWED,34b0d62d-0d29-4007-8673-b94e1d8ee5d9,c6d3c5b5-8b0d-4b6f-88b0-36c48711576d,ad705c59-6893-4980-bdbf-0837f1823cc4
-2104,browserslist,4.12.0,Transitive Dependency,MIT License,PERMISSIVE,NOT_REVIEWED,9eea7663-0e97-49ac-be62-3611fae23cf2,3580bf95-2ca2-494c-9728-07c5c8aad2dd,ad705c59-6893-4980-bdbf-0837f1823cc4
-2105,browserslist,4.25.1,Transitive Dependency,MIT License,PERMISSIVE,NOT_REVIEWED,9eea7663-0e97-49ac-be62-3611fae23cf2,b7cac7b0-d857-4cf1-8899-17b14619219c,ad705c59-6893-4980-bdbf-0837f1823cc4
-2106,buger/jsonparser,v1.1.2,Direct Dependency,MIT License,PERMISSIVE,NOT_REVIEWED,827395ac-124a-4627-b961-5b162cecc542,a9855658-be17-45fa-8b3b-86f6ce86bbb9,ad705c59-6893-4980-bdbf-0837f1823cc4
-2107,builtins,1.0.3,Transitive Dependency,MIT License,PERMISSIVE,NOT_REVIEWED,e742292d-48c1-4623-b77e-95549d20f028,f7bdff7f-b2cf-44d4-b64b-d4cbdbc9cf1b,ad705c59-6893-4980-bdbf-0837f1823cc4
-2108,call-bind,1.0.2,Transitive Dependency,MIT License,PERMISSIVE,NOT_REVIEWED,0be00fdf-95d8-4b55-917b-ed39b0ffa9f1,1a86803f-0082-4648-9538-b111d18cd660,ad705c59-6893-4980-bdbf-0837f1823cc4
-2109,call-bind-apply-helpers,1.0.2,Transitive Dependency,MIT License,PERMISSIVE,NOT_REVIEWED,ef68e7d2-fd28-436a-954e-929fc1b30fa6,162b38a0-ed7e-4f6d-8d52-14db535c0c67,ad705c59-6893-4980-bdbf-0837f1823cc4
-2110,call-bound,1.0.4,Transitive Dependency,MIT License,PERMISSIVE,NOT_REVIEWED,a7f1d30c-069f-44a8-adf2-140c2e70f72b,ae1b8473-6526-4c8c-b2f5-11fd68529174,ad705c59-6893-4980-bdbf-0837f1823cc4
+2091,binary-extensions,v2.2.0,Transitive Dependency,MIT License,PERMISSIVE,NOT_REVIEWED,3fa2abd2-94f5-45c1-9af9-b50a539711bd,89207637-d9e5-4dda-94d5-13ac70a9c964,ad705c59-6893-4980-bdbf-0837f1823cc4
+2092,blevesearch-go-porterstemmer,v1.0.3,Transitive Dependency,MIT License,PERMISSIVE,NOT_REVIEWED,e6c8db90-6806-4bb4-8082-b9dbebe112a1,29cf0605-12a9-4ac8-b393-173a776ebab2,ad705c59-6893-4980-bdbf-0837f1823cc4
+2093,blevesearch/bleve_index_api,v1.3.0,Direct Dependency,Apache License 2.0,PERMISSIVE,NOT_REVIEWED,a296fd1a-92bc-4d58-9f7e-87bb99a2fe00,a370ec6f-8da8-4da7-94db-381863882964,7cae335f-1193-421e-92f1-8802b4243e93
+2094,blevesearch/mmap-go,v1.0.4,Transitive Dependency,"BSD 3-clause ""New"" or ""Revised"" License",PERMISSIVE,NOT_REVIEWED,8bb1bc20-8620-4b95-ab65-1c28ad565c33,fabeef83-160d-41e6-938e-1d907e70c3ae,3d238144-44e6-450e-b523-3defbdaed9dc
+2095,blevesearch/scorch_segment_api,v2.4.0,Transitive Dependency,Apache License 2.0,PERMISSIVE,NOT_REVIEWED,4a7e576b-8e1f-44d7-8f2e-ecccc3d82171,0f5659f5-46e5-4205-882d-9d941beb6ae6,7cae335f-1193-421e-92f1-8802b4243e93
+2096,blevesearch/snowballstem,v0.9.0,Transitive Dependency,"BSD 3-clause ""New"" or ""Revised"" License",PERMISSIVE,NOT_REVIEWED,fced2be5-9647-4dfa-bf94-323c59681ef7,7a98adfa-6fcd-4d08-a1ca-3b1cc2d16c01,3d238144-44e6-450e-b523-3defbdaed9dc
+2097,bonjour-service,1.0.14,Transitive Dependency,MIT License,PERMISSIVE,NOT_REVIEWED,13a3debe-e441-4b44-b630-34cea9c5093d,e422ea24-d482-4bfd-9dee-e510d9e83a7d,ad705c59-6893-4980-bdbf-0837f1823cc4
+2098,brace-expansion,1.1.12,Transitive Dependency,MIT License,PERMISSIVE,NOT_REVIEWED,359c18ec-ccec-40f9-8a12-2190783a4e22,b4bb3d72-5adc-445c-a3e9-dd85d84e66f3,ad705c59-6893-4980-bdbf-0837f1823cc4
+2099,brace-expansion,1.1.15,Transitive Dependency,MIT License,PERMISSIVE,NOT_REVIEWED,359c18ec-ccec-40f9-8a12-2190783a4e22,6b367799-5fdd-44c5-9d2a-18385417b157,ad705c59-6893-4980-bdbf-0837f1823cc4
+2100,brace-expansion,2.0.2,Transitive Dependency,MIT License,PERMISSIVE,NOT_REVIEWED,359c18ec-ccec-40f9-8a12-2190783a4e22,33babc24-49db-4eb6-89a0-a6d63bb66ef1,ad705c59-6893-4980-bdbf-0837f1823cc4
+2101,brace-expansion,2.0.3,Transitive Dependency,MIT License,PERMISSIVE,NOT_REVIEWED,359c18ec-ccec-40f9-8a12-2190783a4e22,5058caa5-2d19-4857-b118-4629d24d9aed,ad705c59-6893-4980-bdbf-0837f1823cc4
+2102,braces,3.0.3,Transitive Dependency,MIT License,PERMISSIVE,NOT_REVIEWED,34b0d62d-0d29-4007-8673-b94e1d8ee5d9,c6d3c5b5-8b0d-4b6f-88b0-36c48711576d,ad705c59-6893-4980-bdbf-0837f1823cc4
+2103,browserslist,4.12.0,Transitive Dependency,MIT License,PERMISSIVE,NOT_REVIEWED,9eea7663-0e97-49ac-be62-3611fae23cf2,3580bf95-2ca2-494c-9728-07c5c8aad2dd,ad705c59-6893-4980-bdbf-0837f1823cc4
+2104,browserslist,4.25.1,Transitive Dependency,MIT License,PERMISSIVE,NOT_REVIEWED,9eea7663-0e97-49ac-be62-3611fae23cf2,b7cac7b0-d857-4cf1-8899-17b14619219c,ad705c59-6893-4980-bdbf-0837f1823cc4
+2105,buger/jsonparser,v1.1.2,Direct Dependency,MIT License,PERMISSIVE,NOT_REVIEWED,827395ac-124a-4627-b961-5b162cecc542,a9855658-be17-45fa-8b3b-86f6ce86bbb9,ad705c59-6893-4980-bdbf-0837f1823cc4
+2106,builtins,1.0.3,Transitive Dependency,MIT License,PERMISSIVE,NOT_REVIEWED,e742292d-48c1-4623-b77e-95549d20f028,f7bdff7f-b2cf-44d4-b64b-d4cbdbc9cf1b,ad705c59-6893-4980-bdbf-0837f1823cc4
+2107,call-bind,1.0.2,Transitive Dependency,MIT License,PERMISSIVE,NOT_REVIEWED,0be00fdf-95d8-4b55-917b-ed39b0ffa9f1,1a86803f-0082-4648-9538-b111d18cd660,ad705c59-6893-4980-bdbf-0837f1823cc4
+2108,call-bind-apply-helpers,1.0.2,Transitive Dependency,MIT License,PERMISSIVE,NOT_REVIEWED,ef68e7d2-fd28-436a-954e-929fc1b30fa6,162b38a0-ed7e-4f6d-8d52-14db535c0c67,ad705c59-6893-4980-bdbf-0837f1823cc4
+2109,call-bound,1.0.4,Transitive Dependency,MIT License,PERMISSIVE,NOT_REVIEWED,a7f1d30c-069f-44a8-adf2-140c2e70f72b,ae1b8473-6526-4c8c-b2f5-11fd68529174,ad705c59-6893-4980-bdbf-0837f1823cc4
+2110,callsites,3.1.0,Transitive Dependency,MIT License,PERMISSIVE,NOT_REVIEWED,4137d1da-aa46-490a-aa4b-8b54603248ee,f1651c75-d57e-4268-ba6e-e06b794c7641,ad705c59-6893-4980-bdbf-0837f1823cc4
 2111,callsites,3.1.0,Transitive Dependency,MIT License,PERMISSIVE,NOT_REVIEWED,4137d1da-aa46-490a-aa4b-8b54603248ee,f1651c75-d57e-4268-ba6e-e06b794c7641,ad705c59-6893-4980-bdbf-0837f1823cc4
-2112,callsites,3.1.0,Transitive Dependency,MIT License,PERMISSIVE,NOT_REVIEWED,4137d1da-aa46-490a-aa4b-8b54603248ee,f1651c75-d57e-4268-ba6e-e06b794c7641,ad705c59-6893-4980-bdbf-0837f1823cc4
-2113,camelcase-css,2.0.1,Transitive Dependency,MIT License,PERMISSIVE,NOT_REVIEWED,d03494bc-c8f0-42db-bc64-4a4148be011d,6e2774d2-9c83-4e0d-b02b-ca7cb7d310bf,ad705c59-6893-4980-bdbf-0837f1823cc4
-2114,caniuse-lite,1.0.30001726,Transitive Dependency,Creative Commons Attribution 4.0,PERMISSIVE,NOT_REVIEWED,a359727a-7220-4e0d-b819-e1b7f5953e92,31f09970-d630-41fb-88ec-b4124027d25b,27e99305-0410-4234-a7a5-e7efa1801cfd
-2115,caniuse-lite,v1.0.30001048,Transitive Dependency,Creative Commons Attribution 4.0,PERMISSIVE,NOT_REVIEWED,a359727a-7220-4e0d-b819-e1b7f5953e92,b9749126-4d5b-443b-bde0-03aa5d4ce551,27e99305-0410-4234-a7a5-e7efa1801cfd
-2116,casbin/casbin,v2.37.0,Transitive Dependency,Apache License 2.0,PERMISSIVE,NOT_REVIEWED,063ee906-ae58-4ad5-b98c-c30ebf53d93f,8e520a67-4563-43ab-8796-f2ceb9b31813,7cae335f-1193-421e-92f1-8802b4243e93
-2117,case-sensitive-paths-webpack-plugin,2.4.0,Transitive Dependency,MIT License,PERMISSIVE,NOT_REVIEWED,0a93d0b9-af90-4aa0-94aa-d202e5064efc,9e547818-3b7f-4e18-824d-b2faa984b6c8,ad705c59-6893-4980-bdbf-0837f1823cc4
-2118,cespare/xxhash,v2.3.0,Transitive Dependency,MIT License,PERMISSIVE,NOT_REVIEWED,49651356-8651-4b8e-9eba-a245f6d236a9,6f908056-e919-4f42-a240-ec807e6e9a67,ad705c59-6893-4980-bdbf-0837f1823cc4
-2119,cespare/xxhash,v2.3.0,Direct Dependency,MIT License,PERMISSIVE,NOT_REVIEWED,49651356-8651-4b8e-9eba-a245f6d236a9,6f908056-e919-4f42-a240-ec807e6e9a67,ad705c59-6893-4980-bdbf-0837f1823cc4
-2120,chalkansi-regex,4.1.0,Transitive Dependency,MIT License,PERMISSIVE,NOT_REVIEWED,8d080f9e-677a-4203-b72d-1edf330e5a1c,62f2b37c-220c-405c-8fb1-5fcfc593d3ed,ad705c59-6893-4980-bdbf-0837f1823cc4
-2121,chalkansi-regex,5.0.0,Transitive Dependency,MIT License,PERMISSIVE,NOT_REVIEWED,8d080f9e-677a-4203-b72d-1edf330e5a1c,39e0b995-cf35-4213-89e0-77f684912076,ad705c59-6893-4980-bdbf-0837f1823cc4
-2122,chalkansi-regex,5.0.1,Transitive Dependency,MIT License,PERMISSIVE,NOT_REVIEWED,8d080f9e-677a-4203-b72d-1edf330e5a1c,379e0b70-62c1-4edc-9eb4-4815e4512496,ad705c59-6893-4980-bdbf-0837f1823cc4
-2123,change-case,4.1.2,Transitive Dependency,MIT License,PERMISSIVE,NOT_REVIEWED,9db8d3c2-5d93-41a7-9fda-171b6847e8df,37e61932-e418-49ca-922a-31fb2ef4c124,ad705c59-6893-4980-bdbf-0837f1823cc4
-2124,char-regex,1.0.2,Transitive Dependency,MIT License,PERMISSIVE,NOT_REVIEWED,a9081f8c-f7d3-47a4-be9f-d6784655d862,e3bcf46e-eee5-42a1-9c23-003388d05c2e,ad705c59-6893-4980-bdbf-0837f1823cc4
-2125,char-regex,2.0.1,Transitive Dependency,MIT License,PERMISSIVE,NOT_REVIEWED,a9081f8c-f7d3-47a4-be9f-d6784655d862,f1256634-7eb0-4d5a-bf12-6d3f45df05b1,ad705c59-6893-4980-bdbf-0837f1823cc4
-2126,check-types.js,11.1.2,Transitive Dependency,MIT License,PERMISSIVE,NOT_REVIEWED,dc57d1c6-d176-49cb-ba2b-dbc9af349b6c,0939f1ab-e088-4f15-ba96-7cadd4d32014,ad705c59-6893-4980-bdbf-0837f1823cc4
-2127,cheerio-select,2.1.0,Transitive Dependency,"BSD 2-clause ""Simplified"" License",PERMISSIVE,NOT_REVIEWED,c29ff247-5785-4b2e-bca9-e70261fa0a41,27d9c6b4-983d-49f1-a84e-27ba5a96aa08,cc875133-df38-4806-9921-473e0ef01a87
-2128,chokidar,3.5.3,Transitive Dependency,MIT License,PERMISSIVE,NOT_REVIEWED,5a5a96cc-0e99-4d66-8169-8d7974f40b35,2b0be568-bc37-4ca1-992f-85b6796e1945,ad705c59-6893-4980-bdbf-0837f1823cc4
-2129,chokidar,4.0.3,Transitive Dependency,MIT License,PERMISSIVE,NOT_REVIEWED,5a5a96cc-0e99-4d66-8169-8d7974f40b35,af95f2d1-e404-4c58-997f-4b194bb10cdd,ad705c59-6893-4980-bdbf-0837f1823cc4
-2130,chownr,1.1.4,Transitive Dependency,ISC License,PERMISSIVE,NOT_REVIEWED,a0d5c298-9bcc-43fa-9042-3a6ca1b603e3,3a936687-1172-42ce-8ccf-ba8b42c50f97,14b0b50b-acd2-4fc8-ac65-3b15f9e58260
-2131,chrisdickinson/raf,3.4.1,Transitive Dependency,MIT License,PERMISSIVE,NOT_REVIEWED,352f9cba-8c5d-42b3-b868-04ead6b27d6a,21ca7886-eb28-4d07-8295-8e6752d84644,ad705c59-6893-4980-bdbf-0837f1823cc4
-2132,chzyer-readline,v1.5.1,Transitive Dependency,MIT License,PERMISSIVE,NOT_REVIEWED,d5e4c2f2-57d8-42c8-9d2b-1005a280a405,f4e773cc-9027-4854-9d88-799d7e3568e2,ad705c59-6893-4980-bdbf-0837f1823cc4
-2133,cilium/ebpf,v0.11.0,Transitive Dependency,MIT License,PERMISSIVE,NOT_REVIEWED,3c887e5c-743d-4bf7-a34c-eaf4871f817c,677c3050-c6c8-486e-bded-949c181e98f6,ad705c59-6893-4980-bdbf-0837f1823cc4
-2134,circonus-labs/circonus-gometrics,v2.3.1,Transitive Dependency,"BSD 3-clause ""New"" or ""Revised"" License",PERMISSIVE,NOT_REVIEWED,399ef22d-cdcf-4ea2-9b7d-1228b346fdb9,de8f3c26-1d6a-46ff-ba88-e669a0d1a00c,3d238144-44e6-450e-b523-3defbdaed9dc
+2112,camelcase-css,2.0.1,Transitive Dependency,MIT License,PERMISSIVE,NOT_REVIEWED,d03494bc-c8f0-42db-bc64-4a4148be011d,6e2774d2-9c83-4e0d-b02b-ca7cb7d310bf,ad705c59-6893-4980-bdbf-0837f1823cc4
+2113,caniuse-lite,1.0.30001726,Transitive Dependency,Creative Commons Attribution 4.0,PERMISSIVE,NOT_REVIEWED,a359727a-7220-4e0d-b819-e1b7f5953e92,31f09970-d630-41fb-88ec-b4124027d25b,27e99305-0410-4234-a7a5-e7efa1801cfd
+2114,caniuse-lite,v1.0.30001048,Transitive Dependency,Creative Commons Attribution 4.0,PERMISSIVE,NOT_REVIEWED,a359727a-7220-4e0d-b819-e1b7f5953e92,b9749126-4d5b-443b-bde0-03aa5d4ce551,27e99305-0410-4234-a7a5-e7efa1801cfd
+2115,casbin/casbin,v2.37.0,Transitive Dependency,Apache License 2.0,PERMISSIVE,NOT_REVIEWED,063ee906-ae58-4ad5-b98c-c30ebf53d93f,8e520a67-4563-43ab-8796-f2ceb9b31813,7cae335f-1193-421e-92f1-8802b4243e93
+2116,case-sensitive-paths-webpack-plugin,2.4.0,Transitive Dependency,MIT License,PERMISSIVE,NOT_REVIEWED,0a93d0b9-af90-4aa0-94aa-d202e5064efc,9e547818-3b7f-4e18-824d-b2faa984b6c8,ad705c59-6893-4980-bdbf-0837f1823cc4
+2117,cespare/xxhash,v2.3.0,Transitive Dependency,MIT License,PERMISSIVE,NOT_REVIEWED,49651356-8651-4b8e-9eba-a245f6d236a9,6f908056-e919-4f42-a240-ec807e6e9a67,ad705c59-6893-4980-bdbf-0837f1823cc4
+2118,cespare/xxhash,v2.3.0,Direct Dependency,MIT License,PERMISSIVE,NOT_REVIEWED,49651356-8651-4b8e-9eba-a245f6d236a9,6f908056-e919-4f42-a240-ec807e6e9a67,ad705c59-6893-4980-bdbf-0837f1823cc4
+2119,chalkansi-regex,4.1.0,Transitive Dependency,MIT License,PERMISSIVE,NOT_REVIEWED,8d080f9e-677a-4203-b72d-1edf330e5a1c,62f2b37c-220c-405c-8fb1-5fcfc593d3ed,ad705c59-6893-4980-bdbf-0837f1823cc4
+2120,chalkansi-regex,5.0.0,Transitive Dependency,MIT License,PERMISSIVE,NOT_REVIEWED,8d080f9e-677a-4203-b72d-1edf330e5a1c,39e0b995-cf35-4213-89e0-77f684912076,ad705c59-6893-4980-bdbf-0837f1823cc4
+2121,chalkansi-regex,5.0.1,Transitive Dependency,MIT License,PERMISSIVE,NOT_REVIEWED,8d080f9e-677a-4203-b72d-1edf330e5a1c,379e0b70-62c1-4edc-9eb4-4815e4512496,ad705c59-6893-4980-bdbf-0837f1823cc4
+2122,change-case,4.1.2,Transitive Dependency,MIT License,PERMISSIVE,NOT_REVIEWED,9db8d3c2-5d93-41a7-9fda-171b6847e8df,37e61932-e418-49ca-922a-31fb2ef4c124,ad705c59-6893-4980-bdbf-0837f1823cc4
+2123,char-regex,1.0.2,Transitive Dependency,MIT License,PERMISSIVE,NOT_REVIEWED,a9081f8c-f7d3-47a4-be9f-d6784655d862,e3bcf46e-eee5-42a1-9c23-003388d05c2e,ad705c59-6893-4980-bdbf-0837f1823cc4
+2124,char-regex,2.0.1,Transitive Dependency,MIT License,PERMISSIVE,NOT_REVIEWED,a9081f8c-f7d3-47a4-be9f-d6784655d862,f1256634-7eb0-4d5a-bf12-6d3f45df05b1,ad705c59-6893-4980-bdbf-0837f1823cc4
+2125,check-types.js,11.1.2,Transitive Dependency,MIT License,PERMISSIVE,NOT_REVIEWED,dc57d1c6-d176-49cb-ba2b-dbc9af349b6c,0939f1ab-e088-4f15-ba96-7cadd4d32014,ad705c59-6893-4980-bdbf-0837f1823cc4
+2126,cheerio-select,2.1.0,Transitive Dependency,"BSD 2-clause ""Simplified"" License",PERMISSIVE,NOT_REVIEWED,c29ff247-5785-4b2e-bca9-e70261fa0a41,27d9c6b4-983d-49f1-a84e-27ba5a96aa08,cc875133-df38-4806-9921-473e0ef01a87
+2127,chokidar,3.5.3,Transitive Dependency,MIT License,PERMISSIVE,NOT_REVIEWED,5a5a96cc-0e99-4d66-8169-8d7974f40b35,2b0be568-bc37-4ca1-992f-85b6796e1945,ad705c59-6893-4980-bdbf-0837f1823cc4
+2128,chokidar,4.0.3,Transitive Dependency,MIT License,PERMISSIVE,NOT_REVIEWED,5a5a96cc-0e99-4d66-8169-8d7974f40b35,af95f2d1-e404-4c58-997f-4b194bb10cdd,ad705c59-6893-4980-bdbf-0837f1823cc4
+2129,chownr,1.1.4,Transitive Dependency,ISC License,PERMISSIVE,NOT_REVIEWED,a0d5c298-9bcc-43fa-9042-3a6ca1b603e3,3a936687-1172-42ce-8ccf-ba8b42c50f97,14b0b50b-acd2-4fc8-ac65-3b15f9e58260
+2130,chrisdickinson/raf,3.4.1,Transitive Dependency,MIT License,PERMISSIVE,NOT_REVIEWED,352f9cba-8c5d-42b3-b868-04ead6b27d6a,21ca7886-eb28-4d07-8295-8e6752d84644,ad705c59-6893-4980-bdbf-0837f1823cc4
+2131,chzyer-readline,v1.5.1,Transitive Dependency,MIT License,PERMISSIVE,NOT_REVIEWED,d5e4c2f2-57d8-42c8-9d2b-1005a280a405,f4e773cc-9027-4854-9d88-799d7e3568e2,ad705c59-6893-4980-bdbf-0837f1823cc4
+2132,cilium/ebpf,v0.11.0,Transitive Dependency,MIT License,PERMISSIVE,NOT_REVIEWED,3c887e5c-743d-4bf7-a34c-eaf4871f817c,677c3050-c6c8-486e-bded-949c181e98f6,ad705c59-6893-4980-bdbf-0837f1823cc4
+2133,circonus-labs/circonus-gometrics,v2.3.1,Transitive Dependency,"BSD 3-clause ""New"" or ""Revised"" License",PERMISSIVE,NOT_REVIEWED,399ef22d-cdcf-4ea2-9b7d-1228b346fdb9,de8f3c26-1d6a-46ff-ba88-e669a0d1a00c,3d238144-44e6-450e-b523-3defbdaed9dc
+2134,cjs-module-lexer,1.2.2,Transitive Dependency,MIT License,PERMISSIVE,NOT_REVIEWED,40c37aee-e024-4202-8ed2-3fe692028cb6,71737c9d-bd67-4ac8-8da9-45be84bc8ee0,ad705c59-6893-4980-bdbf-0837f1823cc4
 2135,classnames,2.3.2,Transitive Dependency,MIT License,PERMISSIVE,NOT_REVIEWED,31f01f40-86da-4a43-bf3a-d7448a3b8850,bf96a0e4-6793-44a1-af3f-f84fe9742d26,ad705c59-6893-4980-bdbf-0837f1823cc4
 2136,clean-css,5.3.1,Transitive Dependency,MIT License,PERMISSIVE,NOT_REVIEWED,d66119c7-8c55-469e-b466-0ae17d347628,46337481-667a-4568-8350-3e2d73ef3b54,ad705c59-6893-4980-bdbf-0837f1823cc4
 2137,cli-spinners,2.3.0,Transitive Dependency,MIT License,PERMISSIVE,NOT_REVIEWED,6753bbf0-e082-497c-9c75-7ff571b02351,c5e7356e-ddfb-4472-9e55-07800cfa664a,ad705c59-6893-4980-bdbf-0837f1823cc4
@@ -2151,7 +2151,7 @@
 2149,color-name,1.1.4,Transitive Dependency,MIT License,PERMISSIVE,NOT_REVIEWED,68b85420-e2ba-4f55-96e5-05836e663a21,67e179f4-6338-40a8-a485-ef29c6590aef,ad705c59-6893-4980-bdbf-0837f1823cc4
 2150,colord,2.9.3,Transitive Dependency,MIT License,PERMISSIVE,NOT_REVIEWED,72d3e04f-8a2c-4b2d-833c-1b6657684d99,ec0cc492-a14c-4ff1-b59c-770e2fdca073,ad705c59-6893-4980-bdbf-0837f1823cc4
 2151,colorette,2.0.20,Transitive Dependency,MIT License,PERMISSIVE,NOT_REVIEWED,6ceb0c1e-abbd-4060-900d-0a172935555f,838ca5eb-0d23-4d1d-9b62-47a91cce0bec,ad705c59-6893-4980-bdbf-0837f1823cc4
-2152,com.google.api.grpc:proto-google-cloud-monitoring-v3,3.105.0,Manually Added,Apache License 2.0,PERMISSIVE,NOT_REVIEWED,9b4cd5a8-a727-4c68-87e7-7502b28efb2d,97edff0f-8e65-49ad-a5af-136999488c77,7cae335f-1193-421e-92f1-8802b4243e93
+2152,com.google.api.grpc:proto-google-cloud-monitoring-v3,3.107.0,Direct Dependency,Apache License 2.0,PERMISSIVE,NOT_REVIEWED,9b4cd5a8-a727-4c68-87e7-7502b28efb2d,c6b25c66-7737-4f8e-b600-ddb840630ebc,7cae335f-1193-421e-92f1-8802b4243e93
 2153,combined-stream,1.0.8,Transitive Dependency,MIT License,PERMISSIVE,NOT_REVIEWED,433e80c2-6c56-457c-80e3-2f3fa573ec8a,77685b17-bdfd-48ad-bd72-318e01ea1f66,ad705c59-6893-4980-bdbf-0837f1823cc4
 2154,common-tags,1.8.2,Transitive Dependency,MIT License,PERMISSIVE,NOT_REVIEWED,e690bd50-0f80-4bf4-b6f6-fc63938e099e,5049b626-1290-43db-9921-e071e7bf2da1,ad705c59-6893-4980-bdbf-0837f1823cc4
 2155,connect-history-api-fallback,2.0.0,Transitive Dependency,MIT License,PERMISSIVE,NOT_REVIEWED,79d1338d-5b8d-4d03-b681-096cf836fd2f,d87126aa-ca5f-4931-80eb-1a2ae5e1be18,ad705c59-6893-4980-bdbf-0837f1823cc4
@@ -2320,7 +2320,7 @@
 2318,functional-red-black-tree,1.0.1,Transitive Dependency,MIT License,PERMISSIVE,NOT_REVIEWED,3852b65a-438c-45cc-838f-7c48c739b5f3,e2739fdc-e121-4de9-b0dd-575cc42aa16c,ad705c59-6893-4980-bdbf-0837f1823cc4
 2319,functions-have-names,1.2.3,Transitive Dependency,MIT License,PERMISSIVE,NOT_REVIEWED,33b5c1b2-9a66-4b4e-b0bc-2f7c4d8375c9,4fd90f17-3bd0-4ce1-aa76-892cddd5a85c,ad705c59-6893-4980-bdbf-0837f1823cc4
 2320,fxamacker/cbor,2.7.0,Transitive Dependency,Expat License,PERMISSIVE,NOT_REVIEWED,d756bd71-85f8-41ee-b720-ab99901fb161,9b8d9b73-d47c-48b2-8e06-2d5a8581c107,19bd4215-a4d4-4ffe-8e54-fcd9558d4e96
-2321,gapic-google-cloud-storage-v2,2.80.0,Manually Added,Apache License 2.0,PERMISSIVE,NOT_REVIEWED,084fd37e-3252-46bd-a280-0fab769a1a95,637e7d35-cebb-44b3-8a10-17ddb6d36982,7cae335f-1193-421e-92f1-8802b4243e93
+2321,gapic-google-cloud-storage-v2,2.82.0,Direct Dependency,Apache License 2.0,PERMISSIVE,NOT_REVIEWED,084fd37e-3252-46bd-a280-0fab769a1a95,ff79262f-1a77-43bc-8350-b37e5f5dc614,7cae335f-1193-421e-92f1-8802b4243e93
 2322,gcs-connector.jar,hadoop3-2.2.36,Direct Dependency,Apache License 2.0,PERMISSIVE,NOT_REVIEWED,ea4fd653-5ea6-46c4-9d4e-083b106e2ec9,483b37ab-0f88-466a-94ad-bb156f48e98d,7cae335f-1193-421e-92f1-8802b4243e93
 2323,gengo,20240228-snapshot-51d4e06b,Transitive Dependency,Apache License 2.0,PERMISSIVE,NOT_REVIEWED,798f3e61-1eca-4950-9353-81a09fdaed83,54d101d8-7ec2-44f6-bd9e-29607b2d1658,7cae335f-1193-421e-92f1-8802b4243e93
 2324,geocouch,20180430-snapshot-92def13f,"Exact,Files Modified",Apache License 2.0,PERMISSIVE,NOT_REVIEWED,d506b851-0fc2-48dd-8eb5-e5469edae147,62e02380-33e6-44ce-a788-c9d8d810a4ec,7cae335f-1193-421e-92f1-8802b4243e93
@@ -2548,7 +2548,7 @@
 2546,grpc-ecosystem/go-grpc-middleware,20190118-snapshot-f849b544,Direct Dependency,Apache License 2.0,PERMISSIVE,NOT_REVIEWED,da5beda9-dbb4-465b-bfac-bd314fed1fb2,ce323657-53f9-4164-8416-1c19a832b3ab,7cae335f-1193-421e-92f1-8802b4243e93
 2547,grpc-ecosystem/go-grpc-middleware,v1.4.0,Transitive Dependency,Apache License 2.0,PERMISSIVE,NOT_REVIEWED,da5beda9-dbb4-465b-bfac-bd314fed1fb2,041d418e-d3fa-4c89-a0b7-6f9b2a7260f5,7cae335f-1193-421e-92f1-8802b4243e93
 2548,grpc-google-cloud-storage-control-v2,2.44.1,Direct Dependency,Apache License 2.0,PERMISSIVE,NOT_REVIEWED,2909d89f-7801-464b-9176-69a7ef0f5a8e,c630890a-8964-4d3d-9712-700222341873,7cae335f-1193-421e-92f1-8802b4243e93
-2549,grpc-google-cloud-storage-v2,2.80.0,Manually Added,Apache License 2.0,PERMISSIVE,NOT_REVIEWED,8986d58a-5e41-4189-ab78-fcc05c7df940,12ebe2a0-f712-4e5d-b3f5-ef70a27a1892,7cae335f-1193-421e-92f1-8802b4243e93
+2549,grpc-google-cloud-storage-v2,2.82.0,Direct Dependency,Apache License 2.0,PERMISSIVE,NOT_REVIEWED,8986d58a-5e41-4189-ab78-fcc05c7df940,731f2fc1-783c-478b-92a9-696b422708fd,7cae335f-1193-421e-92f1-8802b4243e93
 2550,gud,1.0.0,Transitive Dependency,MIT License,PERMISSIVE,NOT_REVIEWED,7439c5fd-c7ff-4687-a797-b62c44af0632,275b5909-a5bf-4c89-96c5-9c5994f83628,ad705c59-6893-4980-bdbf-0837f1823cc4
 2551,gzip-size,6.0.0,Transitive Dependency,MIT License,PERMISSIVE,NOT_REVIEWED,598bb8cf-fe9d-4b49-b884-8cd15c702e5c,454711f4-a25a-4106-be31-0bdd10023c75,ad705c59-6893-4980-bdbf-0837f1823cc4
 2552,handle-thing,v2.0.1,Transitive Dependency,MIT License,PERMISSIVE,NOT_REVIEWED,41e7366e-2d6b-4de6-b235-290e7ebdbed5,173785dc-8ff9-4057-bacd-533ebdac4abb,ad705c59-6893-4980-bdbf-0837f1823cc4
@@ -2642,8 +2642,8 @@
 2640,istanbul-lib-report,3.0.0,Transitive Dependency,"BSD 3-clause ""New"" or ""Revised"" License",PERMISSIVE,NOT_REVIEWED,16158be4-07a3-44dc-be66-0da795bf5445,2244c4c1-8896-47d4-9997-70cc285b08c3,3d238144-44e6-450e-b523-3defbdaed9dc
 2641,istanbul-lib-source-maps,4.0.1,Transitive Dependency,"BSD 3-clause ""New"" or ""Revised"" License",PERMISSIVE,NOT_REVIEWED,687ed92e-7b55-4638-800d-07d0e7c8b2fb,cf969d7c-6b37-43dc-bfbf-159e920d2703,3d238144-44e6-450e-b523-3defbdaed9dc
 2642,jackson-databind,2.21.9,Direct Dependency,Apache License 2.0,PERMISSIVE,NOT_REVIEWED,ce7ad18a-6e02-4565-a51c-4fc2c5bc7c47,8d75f96d-f6c7-4931-9cb1-66c34ee01e6e,7cae335f-1193-421e-92f1-8802b4243e93
-2643,jackson-databind,2.23.0,Manually Added,Apache License 2.0,PERMISSIVE,NOT_REVIEWED,ce7ad18a-6e02-4565-a51c-4fc2c5bc7c47,ab430978-c2ea-48a4-9d9a-1d8a17307251,7cae335f-1193-421e-92f1-8802b4243e93
-2644,jackson-dataformat-binary,2.23.0,Manually Added,Apache License 2.0,PERMISSIVE,NOT_REVIEWED,d216126e-9670-4663-9027-49bc98e24754,86d5b86a-9c49-4113-957c-23ee1c08731c,7cae335f-1193-421e-92f1-8802b4243e93
+2643,jackson-databind,2.23.1,Direct Dependency,Apache License 2.0,PERMISSIVE,NOT_REVIEWED,ce7ad18a-6e02-4565-a51c-4fc2c5bc7c47,0f2bafc9-b6bd-4634-ba76-28daebdc6fe5,7cae335f-1193-421e-92f1-8802b4243e93
+2644,jackson-dataformat-binary,2.23.1,Direct Dependency,Apache License 2.0,PERMISSIVE,NOT_REVIEWED,d216126e-9670-4663-9027-49bc98e24754,e6a90fd6-a9b2-4de1-9d6b-dbe1f88b2141,7cae335f-1193-421e-92f1-8802b4243e93
 2645,jarcoal/httpmock,v1.3.1,Transitive Dependency,MIT License,PERMISSIVE,NOT_REVIEWED,0c7e10a7-7060-4813-a4a3-5e6a3853c8b3,74e5c44b-55d7-4c26-826a-5ba9a64baffa,ad705c59-6893-4980-bdbf-0837f1823cc4
 2646,javax.annotation API,1.3.2,Direct Dependency,(GNU General Public License v2.0 w/Classpath exception OR Common Development and Distribution License 1.1),"WEAK_RECIPROCAL,RECIPROCAL",REVIEWED,917f4125-99a8-47f1-aeb7-202cc0dfb4f3,12ac545f-b06c-44c8-add4-e7f5098dd069,"dd002c7d-e70a-479f-8af4-798e1b2bbd2d,9b7eb3ce-d64b-4e3e-a6b7-55d4dc798e68"
 2647,jefflau/jest-fetch-mock,3.0.3,Direct Dependency,MIT License,PERMISSIVE,NOT_REVIEWED,8ca045cb-b2b7-4f40-b6d7-c2a6af408304,4ce88fbd-8bcb-4087-b416-37d2f4d8f8df,ad705c59-6893-4980-bdbf-0837f1823cc4
@@ -3003,9 +3003,9 @@
 3001,prop-types,15.8.1,Transitive Dependency,MIT License,PERMISSIVE,NOT_REVIEWED,61ea4c9f-be5c-4c42-8338-64b8ffac6e2f,354eed9d-ed47-41a3-bf6f-010df3d38eea,ad705c59-6893-4980-bdbf-0837f1823cc4
 3002,propagate,2.0.1,Transitive Dependency,MIT License,PERMISSIVE,NOT_REVIEWED,8da48a02-efbd-4ab2-9273-1d66617d51b2,4472de71-f63c-4146-bbcf-a7ba3ee24ef1,ad705c59-6893-4980-bdbf-0837f1823cc4
 3003,proto-google-cloud-storage-control-v2,2.44.1,Direct Dependency,Apache License 2.0,PERMISSIVE,NOT_REVIEWED,2e2e7afa-5116-4f42-8aca-d68df44c4326,2fec30b5-e38a-4708-b2fc-d8fc166a4382,7cae335f-1193-421e-92f1-8802b4243e93
-3004,proto-google-cloud-storage-v2,2.80.0,Manually Added,Apache License 2.0,PERMISSIVE,NOT_REVIEWED,781d3b83-acbf-4421-a2b9-4c9704b796cd,5e51a14f-0a00-47ce-8f22-5d4e397a5c4a,7cae335f-1193-421e-92f1-8802b4243e93
+3004,proto-google-cloud-storage-v2,2.82.0,Direct Dependency,Apache License 2.0,PERMISSIVE,NOT_REVIEWED,781d3b83-acbf-4421-a2b9-4c9704b796cd,95d3303d-dceb-479f-af11-4d3dc27d8fd5,7cae335f-1193-421e-92f1-8802b4243e93
 3005,proto-list,1.2.4,Transitive Dependency,ISC License,PERMISSIVE,NOT_REVIEWED,9e463bec-b6a7-4b62-825e-087bf347641b,937c8f1f-c55a-4fd1-9668-6d15aca52877,14b0b50b-acd2-4fc8-ac65-3b15f9e58260
-3006,protobuf-java,4.36.2,Manually Added,"BSD 3-clause ""New"" or ""Revised"" License",PERMISSIVE,NOT_REVIEWED,e896bf6b-61ee-4ef6-bd8a-c034d78986b7,11cf53b5-3c70-4acf-ace8-e1f365b66a9c,3d238144-44e6-450e-b523-3defbdaed9dc
+3006,protobuf-java,4.37.1,Direct Dependency,"BSD 3-clause ""New"" or ""Revised"" License",PERMISSIVE,NOT_REVIEWED,e896bf6b-61ee-4ef6-bd8a-c034d78986b7,d04718e4-a630-40c1-8a4b-201f7bd642d0,3d238144-44e6-450e-b523-3defbdaed9dc
 3007,prr,1.0.1,Transitive Dependency,MIT License,PERMISSIVE,NOT_REVIEWED,9ce4c2b1-c31e-409c-a19b-87e97b5acf36,7daced9f-5bf7-41c8-9628-5c664cdb1a35,ad705c59-6893-4980-bdbf-0837f1823cc4
 3008,pty,v1.1.1,Direct Dependency,MIT License,PERMISSIVE,NOT_REVIEWED,dffe4812-b2ac-4fda-be17-e4043bf72bc4,203e9cca-bc53-4ad0-be1a-5f7d1fdc5665,ad705c59-6893-4980-bdbf-0837f1823cc4
 3009,pty,v1.1.1,Direct Dependency,MIT License,PERMISSIVE,NOT_REVIEWED,dffe4812-b2ac-4fda-be17-e4043bf72bc4,203e9cca-bc53-4ad0-be1a-5f7d1fdc5665,ad705c59-6893-4980-bdbf-0837f1823cc4
@@ -3322,7 +3322,7 @@
 3320,census-instrumentation/opencensus-go,v0.24.0,Transitive Dependency,Apache License 2.0,PERMISSIVE,NOT_REVIEWED,7552b064-6e97-4096-b2d0-e9d69edf1a5c,3dea518b-b2ca-4d97-b650-406a59265308,7cae335f-1193-421e-92f1-8802b4243e93
 3321,chzyer/test,20190214-snapshot-a1ea475d,Direct Dependency,MIT License,PERMISSIVE,NOT_REVIEWED,281a237d-a061-4914-9781-07eaab906ce1,0a79fab0-2cab-4a25-9c81-0bc8cf1f71b8,ad705c59-6893-4980-bdbf-0837f1823cc4
 3322,cockroachdb/datadriven,20190809-snapshot-80d97fb3,Direct Dependency,Apache License 2.0,PERMISSIVE,NOT_REVIEWED,49bb4d80-4147-48ef-9e42-d1898c35d46b,22b19bc2-6a5a-444d-abff-63367a022d30,7cae335f-1193-421e-92f1-8802b4243e93
-3323,com.google.api.grpc:proto-google-iam-v1,1.78.0,Manually Added,Apache License 2.0,PERMISSIVE,NOT_REVIEWED,4f1c0bae-ff98-4d37-a290-c5fbd129af08,1e6499df-17dc-4ed6-9f79-21fc26425476,7cae335f-1193-421e-92f1-8802b4243e93
+3323,com.google.api.grpc:proto-google-iam-v1,1.80.0,Direct Dependency,Apache License 2.0,PERMISSIVE,NOT_REVIEWED,4f1c0bae-ff98-4d37-a290-c5fbd129af08,2821ab4a-c7c8-4d47-90dc-6d9a91c1783b,7cae335f-1193-421e-92f1-8802b4243e93
 3324,compression,1.7.4,Transitive Dependency,MIT License,PERMISSIVE,NOT_REVIEWED,815a77d9-093f-44e0-8aff-39a7262421f2,86a48bc7-445a-4a7a-b7e2-14f58ec2d145,ad705c59-6893-4980-bdbf-0837f1823cc4
 3325,compute-scroll-into-view,2.0.4,Transitive Dependency,MIT License,PERMISSIVE,NOT_REVIEWED,35809ac7-15d3-4688-acbb-4ec78a24cca8,8fb45330-1864-4a24-8b17-92773bf754d8,ad705c59-6893-4980-bdbf-0837f1823cc4
 3326,core-util-is,1.0.2,Transitive Dependency,MIT License,PERMISSIVE,NOT_REVIEWED,f9c417d0-ee42-4ede-8217-39abbd04a2cf,051ae347-bee9-4065-b1f2-5c0677cba538,ad705c59-6893-4980-bdbf-0837f1823cc4
