@@ -232,7 +232,7 @@
 230,AWS Java SDK :: Core :: Protocols :: Json Utils,2.61.4,Manually Added,Apache License 2.0,PERMISSIVE,NOT_REVIEWED,23acef5f-42fd-43a9-98ff-06d18bb4bd44,c5fab21a-77cf-447d-843c-d9a923a482d2,7cae335f-1193-421e-92f1-8802b4243e93
 231,AWS Java SDK :: HTTP Auth,2.61.4,Manually Added,Apache License 2.0,PERMISSIVE,NOT_REVIEWED,7521b82e-d5a7-4b71-9cc4-ce926c6f2dbb,25fc301c-d6b3-4e0c-8824-16824c218b40,7cae335f-1193-421e-92f1-8802b4243e93
 232,AWS Java SDK :: HTTP Auth AWS,2.61.4,Manually Added,Apache License 2.0,PERMISSIVE,NOT_REVIEWED,bf118599-2692-4f79-a613-2284c50a37e9,d52e01cd-4f1e-4d43-b861-6f35cb875d59,7cae335f-1193-421e-92f1-8802b4243e93
-233,AWS Java SDK :: HTTP Auth Event Stream,2.61.5,Direct Dependency,Apache License 2.0,PERMISSIVE,NOT_REVIEWED,ad998329-f04b-45eb-a7bf-85b68f59a535,77c06a8a-ab08-46bf-8824-b4fdc940f6f2,7cae335f-1193-421e-92f1-8802b4243e93
+233,AWS Java SDK :: HTTP Auth Event Stream,2.61.5,Manually Added,Apache License 2.0,PERMISSIVE,NOT_REVIEWED,ad998329-f04b-45eb-a7bf-85b68f59a535,77c06a8a-ab08-46bf-8824-b4fdc940f6f2,7cae335f-1193-421e-92f1-8802b4243e93
 234,AWS Java SDK :: Retries API,2.61.4,Manually Added,Apache License 2.0,PERMISSIVE,NOT_REVIEWED,a76c02c8-edcb-4bf4-81f5-8a7b8b399259,4d102536-0daf-4a8c-8976-b8531daf818d,7cae335f-1193-421e-92f1-8802b4243e93
 235,AWS Java SDK :: Services :: Amazon S3,2.61.4,Manually Added,Apache License 2.0,PERMISSIVE,NOT_REVIEWED,5376fe3b-cd89-4f05-adb3-6746070617ca,886a20a5-a526-40e0-a2d5-eb619afa39f4,7cae335f-1193-421e-92f1-8802b4243e93
 236,AWS SDK for Go,v1.55.6,Transitive Dependency,Apache License 2.0,PERMISSIVE,NOT_REVIEWED,cf387cd9-100d-43f4-9424-ba60bbfa3ba7,73361320-07f5-4d20-9e17-99041ab47d29,7cae335f-1193-421e-92f1-8802b4243e93
@@ -785,7 +785,7 @@
 783,github.com/munnerz/goautoneg,20191010-snapshot-a7dc8b61,Transitive Dependency,"BSD 3-clause ""New"" or ""Revised"" License",PERMISSIVE,NOT_REVIEWED,c2aa130b-0092-4037-addc-fd1fe1ad68ea,919c470c-9f6a-4eca-a5a5-520eb702ef5d,3d238144-44e6-450e-b523-3defbdaed9dc
 784,github.com/nats-io/nkeys,v0.3.0,Transitive Dependency,Apache License 2.0,PERMISSIVE,NOT_REVIEWED,31f4c193-5bad-4666-bb85-2365273c85e3,dee74242-8035-4c13-929e-38c0be0714e3,7cae335f-1193-421e-92f1-8802b4243e93
 785,github.com/pandatix/go-abnf,v0.5.1,Transitive Dependency,MIT License,PERMISSIVE,NOT_REVIEWED,628a428b-d684-4bd8-97e8-275febf64e53,dfb112a6-4da1-4970-a89d-b0b83ccac771,ad705c59-6893-4980-bdbf-0837f1823cc4
-786,github.com/pandatix/go-abnf,v0.5.5,Transitive Dependency,MIT License,PERMISSIVE,NOT_REVIEWED,628a428b-d684-4bd8-97e8-275febf64e53,60b70fb3-1b65-4984-ad02-a5ccd6afa346,ad705c59-6893-4980-bdbf-0837f1823cc4
+786,github.com/pandatix/go-abnf,v0.6.0,Transitive Dependency,MIT License,PERMISSIVE,NOT_REVIEWED,628a428b-d684-4bd8-97e8-275febf64e53,3cde27f5-79ee-4e57-8436-561d83745b98,ad705c59-6893-4980-bdbf-0837f1823cc4
 787,github.com/power-devops/perfstat,20221212-snapshot-62379fc7,Transitive Dependency,MIT License,PERMISSIVE,NOT_REVIEWED,81259380-9260-4c46-92c6-70e33c8678ff,9e37bd0d-8469-4884-86b7-489129e173dc,ad705c59-6893-4980-bdbf-0837f1823cc4
 788,github.com/prometheus/sigv4,v0.1.0,Manually Added,Apache License 2.0,PERMISSIVE,NOT_REVIEWED,9fa65a0f-bfe4-466a-ab38-0e4f588765d8,7a2100a8-7ec0-4a1a-8e7e-888c353a9001,7cae335f-1193-421e-92f1-8802b4243e93
 789,github.com/redis/go-redis,v9.8.0,Transitive Dependency,"BSD 2-clause ""Simplified"" License",PERMISSIVE,NOT_REVIEWED,22d4b0ed-b156-4803-99ea-ea836b51ca82,4fa3956d-04ab-40db-94ff-8786c053eb18,cc875133-df38-4806-9921-473e0ef01a87
@@ -1167,7 +1167,7 @@
 1165,mongodb/mongo-go-driver,v1.14.0,Transitive Dependency,Apache License 2.0,PERMISSIVE,NOT_REVIEWED,3abd1dbe-0384-45a0-bec1-e351e3cdb55e,a802c158-e874-48dc-bfe4-76867cacb245,7cae335f-1193-421e-92f1-8802b4243e93
 1166,mongodb/mongo-go-driver,v1.14.0,Transitive Dependency,Apache License 2.0,PERMISSIVE,NOT_REVIEWED,3abd1dbe-0384-45a0-bec1-e351e3cdb55e,a802c158-e874-48dc-bfe4-76867cacb245,7cae335f-1193-421e-92f1-8802b4243e93
 1167,move-concurrently,1.0.1,Transitive Dependency,ISC License,PERMISSIVE,NOT_REVIEWED,c489892a-80a5-4d9e-bec4-fa8dac576d25,f661c97c-58f9-4a63-b5a4-24aa6fed75c6,14b0b50b-acd2-4fc8-ac65-3b15f9e58260
-1168,msgpack-core,0.9.12,Direct Dependency,Apache License 2.0,PERMISSIVE,NOT_REVIEWED,ee52babc-d5d9-4148-af37-60c1abfe8aff,09978a8b-1a8e-4e00-9079-8a8d582c9197,7cae335f-1193-421e-92f1-8802b4243e93
+1168,msgpack-core,0.9.12,Manually Added,Apache License 2.0,PERMISSIVE,NOT_REVIEWED,ee52babc-d5d9-4148-af37-60c1abfe8aff,09978a8b-1a8e-4e00-9079-8a8d582c9197,7cae335f-1193-421e-92f1-8802b4243e93
 1169,mwitkow/go-conntrack,20190716-snapshot-2f068394,Direct Dependency,Apache License 2.0,PERMISSIVE,NOT_REVIEWED,9992ac64-95b6-415c-8d99-9849bc4a1072,feaed800-7a77-4c82-948c-1f77c12fa4dc,7cae335f-1193-421e-92f1-8802b4243e93
 1170,mwitkow/go-conntrack,20190716-snapshot-2f068394,Transitive Dependency,Apache License 2.0,PERMISSIVE,NOT_REVIEWED,9992ac64-95b6-415c-8d99-9849bc4a1072,feaed800-7a77-4c82-948c-1f77c12fa4dc,7cae335f-1193-421e-92f1-8802b4243e93
 1171,nanoid,3.3.11,Transitive Dependency,MIT License,PERMISSIVE,NOT_REVIEWED,3b026836-83f9-4d98-92a3-9d40e2d284a1,5ae69064-0108-47d0-ba9f-03b636bdc93a,ad705c59-6893-4980-bdbf-0837f1823cc4
@@ -1422,7 +1422,7 @@
 1420,slice-ansi,4.0.0,Transitive Dependency,MIT License,PERMISSIVE,NOT_REVIEWED,df37af41-5b6e-45b8-aa47-c332fd34618d,e09b0987-0d1f-4dbd-b948-67b3f90c2b2e,ad705c59-6893-4980-bdbf-0837f1823cc4
 1421,sn-2-ui-router-ng2,6.0.1,Direct Dependency,MIT License,PERMISSIVE,NOT_REVIEWED,f1ac2b61-d756-4391-9cc9-b3d713f652f7,352e8e22-a01c-432a-95b2-f682527ad86a,ad705c59-6893-4980-bdbf-0837f1823cc4
 1422,snappy,0.5,Direct Dependency,Apache License 2.0,PERMISSIVE,NOT_REVIEWED,eb1c6940-3f50-4689-bbe8-ffaa17459a52,a9a020c8-35dd-4e4f-a5ac-765d742d533f,7cae335f-1193-421e-92f1-8802b4243e93
-1423,snappy-java,1.1.10.12,Direct Dependency,Apache License 2.0,PERMISSIVE,NOT_REVIEWED,2a30e2d4-f015-41ea-a99d-cc9bf22ef435,cb41f9a4-a49a-4e81-b1eb-5f2159a1ebd1,7cae335f-1193-421e-92f1-8802b4243e93
+1423,snappy-java,1.1.10.12,Manually Added,Apache License 2.0,PERMISSIVE,NOT_REVIEWED,2a30e2d4-f015-41ea-a99d-cc9bf22ef435,cb41f9a4-a49a-4e81-b1eb-5f2159a1ebd1,7cae335f-1193-421e-92f1-8802b4243e93
 1424,snowpackjs/snowpack,1.7.1,Direct Dependency,MIT License,PERMISSIVE,NOT_REVIEWED,b91ae26a-0638-4229-a613-0f1e089bdb60,3652d7ad-4cf1-47a9-b412-ecae9832d0ee,ad705c59-6893-4980-bdbf-0837f1823cc4
 1425,sockjs-node,0.3.24,Transitive Dependency,MIT License,PERMISSIVE,NOT_REVIEWED,77310fa2-8ad7-436e-93a9-e7f0315bc8f0,efa6fa33-e71a-49fb-ba3a-fa3e6e484c1c,ad705c59-6893-4980-bdbf-0837f1823cc4
 1426,soheilhy/cmux,v0.1.4,Direct Dependency,Apache License 2.0,PERMISSIVE,NOT_REVIEWED,2487e8d2-9866-459e-9781-b920592c75d4,eff26a3b-5b08-4dd1-bf7b-79de5ecbc2df,7cae335f-1193-421e-92f1-8802b4243e93
@@ -1899,7 +1899,7 @@
 1897,Netty/Codec/Base,4.2.22.Final,Direct Dependency,Apache License 2.0,PERMISSIVE,NOT_REVIEWED,94f0ecc9-55b5-45c5-b3ca-e2330e2f0ba3,b4d403d8-c3ac-46cd-8f00-611158543c6d,7cae335f-1193-421e-92f1-8802b4243e93
 1898,Netty/Codec/Classes/Quic,4.2.22.Final,Direct Dependency,Apache License 2.0,PERMISSIVE,NOT_REVIEWED,5af952b3-b737-4826-a315-f9ec18dd7191,6f3c5387-9680-4597-90ee-8d2ec3d29ac7,7cae335f-1193-421e-92f1-8802b4243e93
 1899,Netty/Transport/Native/KQueue,4.2.22.Final,Direct Dependency,Apache License 2.0,PERMISSIVE,NOT_REVIEWED,679b893d-5b17-4f01-85e8-e877e8e5d34e,6f97007e-9241-468b-a297-20781b73c65b,7cae335f-1193-421e-92f1-8802b4243e93
-1900,Nimbus-JOSE-JWT,10.11,Manually Added,Apache License 2.0,PERMISSIVE,NOT_REVIEWED,2c2279f6-c9ae-4065-ba0e-affd7aa70321,898807f3-d2d2-4c90-bdf5-843ef8abf7c0,7cae335f-1193-421e-92f1-8802b4243e93
+1900,Nimbus-JOSE-JWT,10.11.1,Direct Dependency,Apache License 2.0,PERMISSIVE,NOT_REVIEWED,2c2279f6-c9ae-4065-ba0e-affd7aa70321,5b8edd0b-80ad-42b6-8ed8-49993c0f758f,7cae335f-1193-421e-92f1-8802b4243e93
 1901,OpenTelemetry Operations Java,0.33.0,Direct Dependency,Apache License 2.0,PERMISSIVE,NOT_REVIEWED,be4235fd-bf8e-4cde-92d9-efa79764f9a8,b0e41a26-8894-41c0-b25b-29b875b34de7,7cae335f-1193-421e-92f1-8802b4243e93
 1902,OpenTracing API,0.31.0,Direct Dependency,Apache License 2.0,PERMISSIVE,NOT_REVIEWED,5773c3b0-8c0c-478d-8b95-7718bde3dcf7,2b17cb84-9116-4856-afe7-8fb2f122384d,7cae335f-1193-421e-92f1-8802b4243e93
 1903,Prometheus Java Simpleclient,0.16.0,Direct Dependency,Apache License 2.0,PERMISSIVE,NOT_REVIEWED,d1e3f92a-1b37-4aa2-99e9-ee579ecab98f,ce026a03-8c4c-49f8-80c7-64ce508882b0,7cae335f-1193-421e-92f1-8802b4243e93
