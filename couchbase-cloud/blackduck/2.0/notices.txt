@@ -3886,7 +3886,7 @@ Azure/azure-sdk-for-go v12.2.0-beta github:azure/azure-sdk-for-go:v12.2.0-beta: 
 
 	cnt := cli.GetContainerReference(containerName(c))
 	c.Assert(cnt.Create(nil), chk.IsNil)
-	defer cnt.Delete(nil)
+	defer cnt.delete(nil)
 
 	(c)
 	rec := cli.client.appendRecorder(c)
@@ -3894,7 +3894,7 @@ Azure/azure-sdk-for-go v12.2.0-beta github:azure/azure-sdk-for-go:v12.2.0-beta: 
 
 	cnt := cli.GetContainerReference(containerName(c))
 	c.Assert(cnt.Create(nil), chk.IsNil)
-	defer cnt.delete(nil)
+	defer cnt.Delete(nil)
 
 	(c)
 	rec := cli.client.appendRecorder(c)
@@ -9017,6 +9017,8 @@ github.com/oasdiff/yaml3 v0.0.16 github:oasdiff/yaml3:v0.0.16: https://github.co
 	No Copyrights found
 github.com/pandatix/go-abnf v0.5.5 github:pandatix/go-abnf:v0.5.5: https://github.com/pandatix/go-abnf
 	No Copyrights found
+github.com/pb33f/go-yaml v0.2.0 github:pb33f/go-yaml:v0.2.0: https://github.com/pb33f/go-yaml
+	No Copyrights found
 github.com/pb33f/libopenapi-validator v0.16.5 github:pb33f/libopenapi-validator:v0.16.5: https://github.com/pb33f/libopenapi-validator
 	No Copyrights found
 github.com/pb33f/ordered-map v2.3.2 github:pb33f/ordered-map:v2.3.2: https://github.com/pb33f/ordered-map
@@ -9098,6 +9100,8 @@ github.com/twitchyliquid64/golang-asm v0.15.1 github:twitchyliquid64/golang-asm:
 	© 2004,2006 Bruce Ellis
 	© 2005-2007 C H Forsyth (forsyth@terzarima.net)
 	© 2009 The Go Authors. All rights reserved.
+github.com/twmb/avro v1.9.0 github:twmb/avro:v1.9.0
+	No Copyrights found
 github.com/vektah/gqlparser v2.5.25 github:vektah/gqlparser:v2.5.25: https://github.com/vektah/gqlparser
 	Copyright (c) 2015, Facebook, Inc. All rights reserved.
 	Copyright (c) 2018 Adam Scarr
@@ -9316,8 +9320,8 @@ General Public Licence, either version 3 of the licence, or (at your
 option) any later version. A copy of the GNU Lesser General Public
 Licence version 3 is included below.
 	All rights reserved.
-	copyright
 	Copyright
+	copyright
 	Copyright &#169; 1989-1994 The Regents of the University of California.
 	Copyright &copy;
 	Copyright (?:(c)
@@ -10325,16 +10329,16 @@ golang.org/x/tools v0.1.1-deprecated unknown: https://pkg.go.dev/golang.org/x/to
 golang.org/x/xerrors 20240902-snapshot-7835f813 long_tail:go.googlesource.com/xerrors#7835f813f4da395c9a1f7c0fe732a63d1c79d331
 	No Copyrights found
 golang/appengine v1.6.8 github:golang/appengine:v1.6.8: http://google.golang.org/appengine
-	Copyright 2011 Google Inc. All Rights Reserved.
 	Copyright 2011 Google Inc. All rights reserved.
+	Copyright 2011 Google Inc. All Rights Reserved.
 	Copyright 2011 The Go Authors. All rights reserved.
-	Copyright 2012 Google Inc. All rights reserved.
 	Copyright 2012 Google Inc. All Rights Reserved.
+	Copyright 2012 Google Inc. All rights reserved.
 	Copyright 2013 Google Inc. All rights reserved.
 	Copyright 2014 Google Inc. All rights reserved.
 	Copyright 2015 Google Inc. All rights reserved.
-	Copyright 2016 Google Inc. All Rights Reserved.
 	Copyright 2016 Google Inc. All rights reserved.
+	Copyright 2016 Google Inc. All Rights Reserved.
 	Copyright 2018 Google LLC. All rights reserved.
 	Copyright 2019 Google Inc. All rights reserved.
 	Copyright 2019 Google Inc. All Rights Reserved.
@@ -12213,6 +12217,8 @@ Permission to use, copy, modify, and/or distribute this software for any
 purpose with or without fee is hereby granted, provided that the above
 copyright notice and this permission notice appear in all copies.
 
+inikep/lzbench v1.3 null: https://github.com/inikep/lzbench
+	No Copyrights found
 inline-style-parser 0.2.7 npmjs:inline-style-parser/0.2.7: https://github.com/remarkablemark/inline-style-parser#readme
 	Copyright (c) 2012 TJ Holowaychuk <tj@vision-media.ca>
 Inquirer.js 8.2.6 npmjs:inquirer/8.2.6: https://github.com/SBoudrias/Inquirer.js
@@ -13762,8 +13768,8 @@ kubernetes-sigs/apiserver-network-proxy konnectivity-client/v0.36.0 github:kuber
 	Copyright 2012 The Go Authors. All rights reserved.
 	Copyright 2012-2015 The Prometheus Authors
 	Copyright 2013 Ernest Micklei. All rights reserved.
-	Copyright 2013 Google Inc. All rights reserved.
 	Copyright 2013 Google Inc. All Rights Reserved.
+	Copyright 2013 Google Inc. All rights reserved.
 	Copyright 2013 Prometheus Team
 	Copyright 2013 sigu-399 ( https://github.com/sigu-399 )
 	Copyright 2013 The Go Authors. All rights reserved.
@@ -13819,8 +13825,8 @@ kubernetes-sigs/apiserver-network-proxy konnectivity-client/v0.36.0 github:kuber
 	Copyright 2020 gRPC authors.
 	Copyright 2020 Intel Corporation.
 	Copyright 2020 The Go Authors. All rights reserved.
-	Copyright 2020 The Kubernetes Authors.
 	copyright 2020 the kubernetes authors.
+	Copyright 2020 The Kubernetes Authors.
 	Copyright 2020 The logr Authors.
 	Copyright 2020 The Prometheus Authors
 	Copyright 2021 Ernest Micklei. All rights reserved.
@@ -13839,8 +13845,8 @@ kubernetes-sigs/apiserver-network-proxy konnectivity-client/v0.36.0 github:kuber
 	Copyright 2023 Google Inc. All rights reserved.
 	Copyright 2023 gRPC authors.
 	Copyright 2023 The Go Authors. All rights reserved.
-	copyright 2023 the kubernetes authors.
 	Copyright 2023 The Kubernetes Authors.
+	copyright 2023 the kubernetes authors.
 	Copyright 2023 The logr Authors.
 	Copyright 2023 The Prometheus Authors
 	Copyright 2024 gRPC authors.
@@ -18987,7 +18993,7 @@ regexpu-core 5.3.2 npmjs:regexpu-core/5.3.2: https://mths.be/regexpu
 	Copyright Mathias Bynens <https://mathiasbynens.be/>
 regjsparser 0.9.1 npmjs:regjsparser/0.9.1: https://github.com/jviereck/regjsparser
 	Copyright (c) Julian Viereck and Contributors, All Rights Reserved.
-regl 2.1.1 null: https://github.com/mikolalysenko/regl#readme
+regl 2.1.2 npmjs:regl/2.1.2: https://github.com/mikolalysenko/regl#readme
 	No Copyrights found
 regl-error2d 2.0.12 npmjs:regl-error2d/2.0.12: https://github.com/dfcreative/regl-error2d#readme
 	(c) 2017 Dima Yv
@@ -19505,8 +19511,8 @@ Sereal 20231009-snapshot-b9187f1a github:Sereal/Sereal:b9187f1a92c6e8e4411e76f5d
 	No Copyrights found
 sergi/go-diff v1.4.0 github:sergi/go-diff:v1.4.0: https://github.com/sergi/go-diff
 	Copyright (c) 2006 Google Inc.
-	Copyright (c) 2012-2016 The go-diff Authors. All rights reserved.
 	Copyright (c) 2012-2016 The go-diff authors. All rights reserved.
+	Copyright (c) 2012-2016 The go-diff Authors. All rights reserved.
 serialize-javascript 6.0.1 npmjs:serialize-javascript/6.0.1: https://github.com/yahoo/serialize-javascript
 	Copyright (c) 2014, Yahoo
 	Copyright 2014 Yahoo
@@ -21782,8 +21788,8 @@ webidl-conversions 7.0.0 npmjs:webidl-conversions/7.0.0: https://github.com/dome
 Webpack 5.107.2 npmjs:webpack/5.107.2: http://github.com/webpack/webpack
 	Copyright JS Foundation and other contributors
 	N/A
-	©","COPY;":
 	©","copy;":
+	©","COPY;":
 Webpack 5.109.2 npmjs:webpack/5.109.2: http://github.com/webpack/webpack
 	No Copyrights found
 webpack-bundle-analyzer 5.3.0 npmjs:webpack-bundle-analyzer/5.3.0: https://github.com/th0r/webpack-bundle-analyzer
