@@ -917,11 +917,11 @@
 915,jsoniter-go,v1.1.12,Transitive Dependency,MIT License,PERMISSIVE,NOT_REVIEWED,7773904d-6f03-42e5-9ce5-3ef396562e35,09b8a499-cf56-4399-b387-6972c1cfcf44,ad705c59-6893-4980-bdbf-0837f1823cc4
 916,jsonpointer,5.0.1,Transitive Dependency,MIT License,PERMISSIVE,NOT_REVIEWED,7e7b308f-f849-43e2-8d3d-74a1fa20c14a,88ace05b-9b30-4596-809e-3e938cb6ca60,ad705c59-6893-4980-bdbf-0837f1823cc4
 917,jstemmer/go-junit-report,v0.9.1,Direct Dependency,MIT License,PERMISSIVE,NOT_REVIEWED,4fa65c30-7b6b-426a-803d-df0b1ece6de4,38c74ca6-c764-47f8-acea-ca3ef7a8152f,ad705c59-6893-4980-bdbf-0837f1823cc4
-918,kafka-avro-serializer,8.4.1,Direct Dependency,Apache License 2.0,PERMISSIVE,NOT_REVIEWED,4337dba6-7127-41cf-9bcd-9a2eef7ae0f4,a04dc2a2-b9ee-490b-9cff-261891aa9a8f,7cae335f-1193-421e-92f1-8802b4243e93
-919,kafka-protobuf-serializer,8.4.1,Direct Dependency,Apache License 2.0,PERMISSIVE,NOT_REVIEWED,a929d677-b327-464b-a31e-10aaaf6b2d1f,34b8f2a2-9452-4ac1-908a-952492b6bb69,7cae335f-1193-421e-92f1-8802b4243e93
-920,kafka-protobuf-types,8.4.1,Direct Dependency,Apache License 2.0,PERMISSIVE,NOT_REVIEWED,1c01142b-bd9e-4571-9432-8dbb48c58bc8,1907be78-74bf-44ce-ada8-f8df39e61bf9,7cae335f-1193-421e-92f1-8802b4243e93
-921,kafka-schema-serializer,8.4.1,Direct Dependency,Apache License 2.0,PERMISSIVE,NOT_REVIEWED,4db2c1ab-3fe2-496c-9543-3a0f3c2254a6,beea5a48-13ff-4cdf-bddf-69b71076c4f0,7cae335f-1193-421e-92f1-8802b4243e93
-922,kafka-schema-types,8.4.1,Direct Dependency,Apache License 2.0,PERMISSIVE,NOT_REVIEWED,043cf42c-c8ac-4e46-9b69-ae295c001739,b4f254a1-4f28-407f-bda1-d640fac08227,7cae335f-1193-421e-92f1-8802b4243e93
+918,kafka-avro-serializer,8.4.1,Manually Added,Apache License 2.0,PERMISSIVE,NOT_REVIEWED,4337dba6-7127-41cf-9bcd-9a2eef7ae0f4,a04dc2a2-b9ee-490b-9cff-261891aa9a8f,7cae335f-1193-421e-92f1-8802b4243e93
+919,kafka-protobuf-serializer,8.4.1,Manually Added,Apache License 2.0,PERMISSIVE,NOT_REVIEWED,a929d677-b327-464b-a31e-10aaaf6b2d1f,34b8f2a2-9452-4ac1-908a-952492b6bb69,7cae335f-1193-421e-92f1-8802b4243e93
+920,kafka-protobuf-types,8.4.1,Manually Added,Apache License 2.0,PERMISSIVE,NOT_REVIEWED,1c01142b-bd9e-4571-9432-8dbb48c58bc8,1907be78-74bf-44ce-ada8-f8df39e61bf9,7cae335f-1193-421e-92f1-8802b4243e93
+921,kafka-schema-serializer,8.4.1,Manually Added,Apache License 2.0,PERMISSIVE,NOT_REVIEWED,4db2c1ab-3fe2-496c-9543-3a0f3c2254a6,beea5a48-13ff-4cdf-bddf-69b71076c4f0,7cae335f-1193-421e-92f1-8802b4243e93
+922,kafka-schema-types,8.4.1,Manually Added,Apache License 2.0,PERMISSIVE,NOT_REVIEWED,043cf42c-c8ac-4e46-9b69-ae295c001739,b4f254a1-4f28-407f-bda1-d640fac08227,7cae335f-1193-421e-92f1-8802b4243e93
 923,keyv,4.0.0,Transitive Dependency,MIT License,PERMISSIVE,NOT_REVIEWED,b02b3c2a-afe6-4d54-8715-b87d46709858,2a71b57e-a002-4b27-87a1-836706170323,ad705c59-6893-4980-bdbf-0837f1823cc4
 924,kisielk-gotool,v1.0.0,Transitive Dependency,"(MIT License AND BSD 3-clause ""New"" or ""Revised"" License)",PERMISSIVE,NOT_REVIEWED,985d9202-8677-4edb-b3b7-c764dc70cfe5,951a8b61-4a6b-47ab-b9ea-1ae884aa7ba5,"3d238144-44e6-450e-b523-3defbdaed9dc,ad705c59-6893-4980-bdbf-0837f1823cc4"
 925,klauspost-compress,v1.17.8,Direct Dependency,"BSD 3-clause ""New"" or ""Revised"" License",PERMISSIVE,NOT_REVIEWED,84c00881-4da6-4b06-b722-1277dc503364,21115298-96f7-407e-a42c-ceb65364594c,3d238144-44e6-450e-b523-3defbdaed9dc
@@ -1779,8 +1779,8 @@
 1777,aws/aws-sdk-go-v2,service/sso/v1.38.1,Transitive Dependency,Apache License 2.0,PERMISSIVE,NOT_REVIEWED,a3b4b398-8875-452a-b3cd-308d80a1c075,4b69b597-ed6d-473a-80de-5cfd79082914,7cae335f-1193-421e-92f1-8802b4243e93
 1778,aws/aws-sdk-go-v2,service/ssooidc/v1.43.1,Transitive Dependency,Apache License 2.0,PERMISSIVE,NOT_REVIEWED,a3b4b398-8875-452a-b3cd-308d80a1c075,d021d6c5-ff3e-491f-b843-c4ac543c5f33,7cae335f-1193-421e-92f1-8802b4243e93
 1779,aws/aws-sdk-go-v2,service/sts/v1.51.1,Transitive Dependency,Apache License 2.0,PERMISSIVE,NOT_REVIEWED,a3b4b398-8875-452a-b3cd-308d80a1c075,d0bbebfc-e522-4026-81ef-bf836dc38c6e,7cae335f-1193-421e-92f1-8802b4243e93
-1780,aws/aws-sdk-go-v2,v1.16.5,Transitive Dependency,Apache License 2.0,PERMISSIVE,NOT_REVIEWED,a3b4b398-8875-452a-b3cd-308d80a1c075,41544b91-84d1-4369-8be4-fb498c10ae87,7cae335f-1193-421e-92f1-8802b4243e93
-1781,aws/aws-sdk-go-v2,v1.41.5,Transitive Dependency,Apache License 2.0,PERMISSIVE,NOT_REVIEWED,a3b4b398-8875-452a-b3cd-308d80a1c075,45be8791-9eb3-4b53-bf06-955c346af904,7cae335f-1193-421e-92f1-8802b4243e93
+1780,aws/aws-sdk-go-v2,v1.16.6,Transitive Dependency,Apache License 2.0,PERMISSIVE,NOT_REVIEWED,a3b4b398-8875-452a-b3cd-308d80a1c075,d1608463-1827-4a12-a31e-6aa1a03b3454,7cae335f-1193-421e-92f1-8802b4243e93
+1781,aws/aws-sdk-go-v2,v1.41.6,Transitive Dependency,Apache License 2.0,PERMISSIVE,NOT_REVIEWED,a3b4b398-8875-452a-b3cd-308d80a1c075,2efdd214-8de3-44c0-bb39-d47ed4f44e2a,7cae335f-1193-421e-92f1-8802b4243e93
 1782,aws/aws-sdk-go-v2,v1.47.1,Transitive Dependency,Apache License 2.0,PERMISSIVE,NOT_REVIEWED,a3b4b398-8875-452a-b3cd-308d80a1c075,82e90783-4744-429e-98d7-d9fed2b4754b,7cae335f-1193-421e-92f1-8802b4243e93
 1783,aws/aws-sdk-go-v2,v1.9.1,Transitive Dependency,Apache License 2.0,PERMISSIVE,NOT_REVIEWED,a3b4b398-8875-452a-b3cd-308d80a1c075,51d12fbd-808b-489a-bbf9-f00dfca21ca3,7cae335f-1193-421e-92f1-8802b4243e93
 1784,axe-core,4.4.3,Transitive Dependency,Mozilla Public License 2.0,WEAK_RECIPROCAL,NOT_REVIEWED,ae68a26a-4f55-427a-987f-9af4352c3ae7,598638c3-74ac-458a-bf2b-a123b860e4bf,ce3dd63e-c569-4cea-986a-46bc5efe9896
@@ -2193,7 +2193,7 @@
 2191,inflight,1.0.6,Transitive Dependency,ISC License,PERMISSIVE,NOT_REVIEWED,218fdc6e-6401-4a1a-b468-044c596c1553,38fd1035-bad6-49d6-902a-0e440aab7999,14b0b50b-acd2-4fc8-ac65-3b15f9e58260
 2192,internal-slot,1.0.3,Transitive Dependency,MIT License,PERMISSIVE,NOT_REVIEWED,02e3b551-7ebe-4ebf-b91f-d7fd141fe3b4,50f1dd62-e41e-49da-9aba-a99568ca1b7d,ad705c59-6893-4980-bdbf-0837f1823cc4
 2193,invariant,2.2.4,Transitive Dependency,MIT License,PERMISSIVE,NOT_REVIEWED,fdcfa95d-0e0c-4d4e-aa72-e45bffe8b89b,1cf2ccff-3b33-4a58-8838-adefc9a1c7f0,ad705c59-6893-4980-bdbf-0837f1823cc4
-2194,io.confluent:common-utils,8.4.1,Direct Dependency,Apache License 2.0,PERMISSIVE,NOT_REVIEWED,d78ce6bc-6378-4d77-9c89-b1f9e82b39ff,eca3dd39-e8b3-4309-add4-1eae6a3b56eb,7cae335f-1193-421e-92f1-8802b4243e93
+2194,io.confluent:common-utils,8.4.1,Manually Added,Apache License 2.0,PERMISSIVE,NOT_REVIEWED,d78ce6bc-6378-4d77-9c89-b1f9e82b39ff,eca3dd39-e8b3-4309-add4-1eae6a3b56eb,7cae335f-1193-421e-92f1-8802b4243e93
 2195,io.grpc:grpc-census,1.86.0,Direct Dependency,Unknown License,UNKNOWN,NOT_REVIEWED,d7c56e85-8a98-4e6c-9ec6-8821213a945d,8e1fe47a-84c4-420a-b5be-43e2cdb9a69d,00000000-0010-0000-0000-000000000000
 2196,io.grpc:grpc-googleapis,1.86.0,Direct Dependency,Unknown License,UNKNOWN,NOT_REVIEWED,7ccbfcc7-4a3c-44e9-bb84-e2a28bd8f813,a5053096-41ef-41de-9a14-7c8e38c8c8e8,00000000-0010-0000-0000-000000000000
 2197,io.grpc:grpc-inprocess,1.86.0,Direct Dependency,Unknown License,UNKNOWN,NOT_REVIEWED,dd7f692d-c705-4008-95c8-de1f28643cbc,e084c466-f729-4498-864e-69586ddeb4f5,00000000-0010-0000-0000-000000000000
@@ -2303,8 +2303,8 @@
 2301,jwt-go,v3.2.0,Direct Dependency,MIT License,PERMISSIVE,NOT_REVIEWED,d12ed85f-09cb-4f26-9c18-d64ccded2b2c,5522d99b-0e02-46e2-84cd-9e97a23b1445,ad705c59-6893-4980-bdbf-0837f1823cc4
 2302,k8s.io/kube-openapi,20240228-snapshot-70dd3763,Transitive Dependency,Apache License 2.0,PERMISSIVE,NOT_REVIEWED,8fa77e97-34b2-443c-9972-31369353e8d9,06d10f4d-bbc2-4663-8b84-c0367220902d,7cae335f-1193-421e-92f1-8802b4243e93
 2303,k8s.io/utils,20230726-snapshot-3b25d923,Transitive Dependency,Apache License 2.0,PERMISSIVE,NOT_REVIEWED,7dacc721-b6f6-4691-9b29-d558a9c5172a,fbb6de44-aef7-436f-93dd-3bdf6c29896c,7cae335f-1193-421e-92f1-8802b4243e93
-2304,kafka-avro-types,8.4.1,Direct Dependency,Apache License 2.0,PERMISSIVE,NOT_REVIEWED,c3c7c4fb-b0cb-4856-aceb-297f0409be33,8eaa4af2-f5ce-4751-a035-745054b17742,7cae335f-1193-421e-92f1-8802b4243e93
-2305,kafka-schema-registry-client,8.4.1,Direct Dependency,Apache License 2.0,PERMISSIVE,NOT_REVIEWED,83ea3509-4bd6-4085-b479-515007799f8e,67f68b39-fc5b-43a3-ba28-dcab4032f931,7cae335f-1193-421e-92f1-8802b4243e93
+2304,kafka-avro-types,8.4.1,Manually Added,Apache License 2.0,PERMISSIVE,NOT_REVIEWED,c3c7c4fb-b0cb-4856-aceb-297f0409be33,8eaa4af2-f5ce-4751-a035-745054b17742,7cae335f-1193-421e-92f1-8802b4243e93
+2305,kafka-schema-registry-client,8.4.1,Manually Added,Apache License 2.0,PERMISSIVE,NOT_REVIEWED,83ea3509-4bd6-4085-b479-515007799f8e,67f68b39-fc5b-43a3-ba28-dcab4032f931,7cae335f-1193-421e-92f1-8802b4243e93
 2306,kaml,0.104.0,Direct Dependency,Apache License 2.0,PERMISSIVE,NOT_REVIEWED,f904e9e4-96d4-41e4-9b43-a253986ce170,08efd29f-d07a-482a-97ef-df5074a330b4,7cae335f-1193-421e-92f1-8802b4243e93
 2307,keybase/go-keychain,v0.0.1,Transitive Dependency,MIT License,PERMISSIVE,NOT_REVIEWED,959f6048-b06b-43ff-b042-13d35c102cbf,5c4d5d5c-a637-48fe-8905-eaa3378e31a6,ad705c59-6893-4980-bdbf-0837f1823cc4
 2308,keybase/go-keychain,v0.0.1,Transitive Dependency,MIT License,PERMISSIVE,NOT_REVIEWED,959f6048-b06b-43ff-b042-13d35c102cbf,5c4d5d5c-a637-48fe-8905-eaa3378e31a6,ad705c59-6893-4980-bdbf-0837f1823cc4
@@ -2695,7 +2695,7 @@
 2693,stack-utils,2.0.5,Transitive Dependency,MIT License,PERMISSIVE,NOT_REVIEWED,b17ad12e-cf25-4ec6-8a70-fd42654d1124,ea7a1b17-d4d5-4fb0-9a74-b0c1c463a38c,ad705c59-6893-4980-bdbf-0837f1823cc4
 2694,statuses,1.5.0,Transitive Dependency,MIT License,PERMISSIVE,NOT_REVIEWED,3f78eb6f-aa7a-4875-bb2c-f8239b4af75a,a259f6de-fd01-4603-ade8-4d165863c9e3,ad705c59-6893-4980-bdbf-0837f1823cc4
 2695,statuses,2.0.1,Transitive Dependency,MIT License,PERMISSIVE,NOT_REVIEWED,3f78eb6f-aa7a-4875-bb2c-f8239b4af75a,022c97bc-dcc7-4e26-9f53-396acef39c1c,ad705c59-6893-4980-bdbf-0837f1823cc4
-2696,stax2-api,4.3.2,Direct Dependency,"BSD 2-clause ""Simplified"" License",PERMISSIVE,NOT_REVIEWED,aff94cc6-8686-4a15-88ec-fa74a623c384,2f0503da-38eb-489c-9bc6-6b40efa4e7b7,cc875133-df38-4806-9921-473e0ef01a87
+2696,stax2-api,4.3.2,Manually Added,"BSD 2-clause ""Simplified"" License",PERMISSIVE,NOT_REVIEWED,aff94cc6-8686-4a15-88ec-fa74a623c384,2f0503da-38eb-489c-9bc6-6b40efa4e7b7,cc875133-df38-4806-9921-473e0ef01a87
 2697,stoewer/go-strcase,v1.3.1,Transitive Dependency,MIT License,PERMISSIVE,NOT_REVIEWED,96a30781-2e45-49f3-8aab-60bc8e5b76ca,78fadac2-e3b1-4889-833c-e0ed930f52c8,ad705c59-6893-4980-bdbf-0837f1823cc4
 2698,streadway/handy,20200128-snapshot-0f66f006,Transitive Dependency,"BSD 2-clause ""Simplified"" License",PERMISSIVE,NOT_REVIEWED,3d1a979e-2ce0-437d-8d00-ff35a283ae70,02008f3c-c746-4f54-b555-684f20831abd,cc875133-df38-4806-9921-473e0ef01a87
 2699,streamich/memfs,3.4.7,Transitive Dependency,The Unlicense,PERMISSIVE,NOT_REVIEWED,361dbfa5-8ef1-4dc8-8c8c-3e5af10575bf,4833fb0a-86f9-455c-a9b7-8de5064af259,57b1f355-a0a0-4f5e-b4dd-019296e4eda6
@@ -2941,7 +2941,7 @@
 2939,josharian/intern,v1.0.0,Transitive Dependency,MIT License,PERMISSIVE,NOT_REVIEWED,252546ce-c26d-4055-9d8a-81d3332fb91b,3748bb19-1073-4535-bca2-74fd8dc8cb4f,ad705c59-6893-4980-bdbf-0837f1823cc4
 2940,jsdiff,5.1.0,Transitive Dependency,"BSD 3-clause ""New"" or ""Revised"" License",PERMISSIVE,NOT_REVIEWED,e30b50ee-5677-469c-a3ac-f825c25360e7,4bdfdde1-deed-4eb6-81bc-ab135f7e4ebb,3d238144-44e6-450e-b523-3defbdaed9dc
 2941,jsx-ast-utils,3.3.3,Transitive Dependency,MIT License,PERMISSIVE,NOT_REVIEWED,e7316952-8573-45e3-bc38-172f43c698f4,2af34980-a374-4c58-bcc0-aec3ed1cbb76,ad705c59-6893-4980-bdbf-0837f1823cc4
-2942,kafka-protobuf-provider,8.4.1,Direct Dependency,(Confluent Community License Version 1.0 OR Apache License 2.0),PERMISSIVE,NOT_REVIEWED,058b8eea-e3f6-4cda-ab55-7b1b60f10562,186dc86d-5034-45af-a228-03e348a46f18,"272e7710-a3cf-443d-af44-acb582ccc537,7cae335f-1193-421e-92f1-8802b4243e93"
+2942,kafka-protobuf-provider,8.4.1,Manually Added,(Confluent Community License Version 1.0 OR Apache License 2.0),PERMISSIVE,NOT_REVIEWED,058b8eea-e3f6-4cda-ab55-7b1b60f10562,186dc86d-5034-45af-a228-03e348a46f18,"272e7710-a3cf-443d-af44-acb582ccc537,7cae335f-1193-421e-92f1-8802b4243e93"
 2943,keyanzhang/identity-obj-proxy,3.0.0,Transitive Dependency,MIT License,PERMISSIVE,NOT_REVIEWED,d870e950-0464-45ca-8351-7930567f33a1,f0ddeedb-ffb3-4c0c-ad9c-9a9b3bf000bc,ad705c59-6893-4980-bdbf-0837f1823cc4
 2944,leven,3.1.0,Transitive Dependency,MIT License,PERMISSIVE,NOT_REVIEWED,0807607d-36c1-4dbd-b257-3e59774952aa,75632ea4-0047-4f53-ba29-ee068d1926a9,ad705c59-6893-4980-bdbf-0837f1823cc4
 2945,leven,3.1.0,Transitive Dependency,MIT License,PERMISSIVE,NOT_REVIEWED,0807607d-36c1-4dbd-b257-3e59774952aa,75632ea4-0047-4f53-ba29-ee068d1926a9,ad705c59-6893-4980-bdbf-0837f1823cc4
